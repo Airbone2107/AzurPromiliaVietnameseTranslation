@@ -3157,7 +3157,7 @@
   {
     "cn": "将1名角色的星赐提升至临阶度XII",
     "jp": "1名のキャラクターの星祝を昇臨度XIIにする",
-    "vi": "Nâng Tinh Chúc của 1 nhân vật lên Độ Thăng Lâm XII"
+    "vi": "Nâng Tinh Chúc của 1 nhân vật lên Bậc Thăng Lâm XII"
   },
   {
     "cn": "五番的临阶",
@@ -3167,7 +3167,7 @@
   {
     "cn": "将5名角色的星赐提升至临阶度XII",
     "jp": "5名のキャラクターの星祝を昇臨度XIIにする",
-    "vi": "Nâng Tinh Chúc của 5 nhân vật lên Độ Thăng Lâm XII"
+    "vi": "Nâng Tinh Chúc của 5 nhân vật lên Bậc Thăng Lâm XII"
   },
   {
     "cn": "十番的临阶",
@@ -3177,7 +3177,7 @@
   {
     "cn": "将10名角色的星赐提升至临阶度XII",
     "jp": "10名のキャラクターの星祝を昇臨度XIIにする",
-    "vi": "Nâng Tinh Chúc của 10 nhân vật lên Độ Thăng Lâm XII"
+    "vi": "Nâng Tinh Chúc của 10 nhân vật lên Bậc Thăng Lâm XII"
   },
   {
     "cn": "100级快乐！",
@@ -7102,7 +7102,7 @@
   {
     "cn": "热血的对决者",
     "jp": "熱血ファイター",
-    "vi": "Đấu Sĩ Nhiệt Huyết"
+    "vi": "Đấu Sĩ Máu Lửa"
   },
   {
     "cn": "百般武艺",
@@ -8637,7 +8637,7 @@
   {
     "cn": "巨石",
     "jp": "巨岩",
-    "vi": "Tảng Đá Khổng Lồ"
+    "vi": "Đá Khổng Lồ"
   },
   {
     "cn": "黑洞",
@@ -17352,7 +17352,7 @@
   {
     "cn": "我叫涂山小玉，是来自青华乡的狐狸，也是涂山氏的后人——虽然在镜花洲的传说故事里大家都称我为守护缘分的狐仙，但要成为真正的大狐仙，我还需要更多的修行…与你的相遇，一定也是命定的因缘吧！",
     "jp": "えっへへ、うちは塗山小玉！\n青華郷は塗山氏の裔に連なる狐だよ！\n\n鏡花州の伝説では、『縁を守る仙狐』とかおーげさな名前で呼ばれちゃってるけど……うちは神仙狐になるために、まだまだまーだ修行中の身！\n\nあんたとの出会いはきっと、運命の縁だね！",
-    "vi": "Hehe, mình là Tushan Xiaoyu!\nLà hồ ly hậu duệ tộc Tushan ở Thanh Hoa Hương đấy!\n\nTrong truyền thuyết ở Jinghua Cape, người ta gọi mình bằng mấy cái danh xưng nghe ghê gớm lắm kiểu như \"Tiên Hồ bảo hộ nhân duyên\", nhưng... để trở thành Thần Tiên Hồ, mình vẫn còn phải tu Luyện dài dàài lắm!\n\nCuộc gặp gỡ với cậu nhất định là duyên phận do trời định rồi!"
+    "vi": "Hehe, mình là Tushan Xiaoyu!\nLà hồ ly hậu duệ tộc Tushan ở Thanh Hoa Hương đấy!\n\nTrong truyền thuyết ở Jinghua Cape, người ta gọi mình bằng mấy cái danh xưng nghe ghê gớm lắm kiểu như \"Tiên Hồ bảo hộ nhân duyên\", nhưng... để trở thành Đại Tiên Hồ, mình vẫn còn phải tu Luyện dài dàài lắm!\n\nCuộc gặp gỡ với cậu nhất định là duyên phận do trời định rồi!"
   },
   {
     "cn": "世间百业，因果相续。",
@@ -24312,7 +24312,7 @@
   {
     "cn": "听说，大狐仙也会传送的法术。",
     "jp": "神仙狐も転移の術を使えるんだって！",
-    "vi": "Nghe bảo Thần Tiên Hồ cũng dùng được thuật dịch chuyển đấy!"
+    "vi": "Nghe bảo Đại Tiên Hồ cũng dùng được thuật dịch chuyển đấy!"
   },
   {
     "cn": "一起去见证新的缘分吧！",
@@ -30977,7 +30977,7 @@
   {
     "cn": "离成为大狐仙更进了一步！",
     "jp": "えっへへ！神仙狐の階段、一段登っちゃったかも！",
-    "vi": "Hì hì! Hình như mình vừa bước thêm một bậc trên con đường thành Thần Tiên Hồ rồi thì phải!"
+    "vi": "Hì hì! Hình như mình vừa bước thêm một bậc trên con đường thành Đại Tiên Hồ rồi thì phải!"
   },
   {
     "cn": "感觉要多长出一条尾巴了…嘿嘿，开玩笑的！",
@@ -31002,7 +31002,7 @@
   {
     "cn": "这样漂亮的衣服，穿上是不是更像大狐仙了？",
     "jp": "こんな綺麗な衣を着たら、神仙狐だって思われちゃうかも！",
-    "vi": "Mặc y phục đẹp thế này, khéo người ta tưởng mình là Thần Tiên Hồ thật luôn ấy!"
+    "vi": "Mặc y phục đẹp thế này, khéo người ta tưởng mình là Đại Tiên Hồ thật luôn ấy!"
   },
   {
     "cn": "嗯，能举起来。",
@@ -36287,7 +36287,7 @@
   {
     "cn": "水霖花",
     "jp": "シーリリィ",
-    "vi": "hoa Bách Hợp Biển"
+    "vi": "Bách Hợp Biển"
   },
   {
     "cn": "食用后全体角色伤害增幅增加8%，持续300秒",
@@ -36512,7 +36512,7 @@
   {
     "cn": "料理材料",
     "jp": "食材",
-    "vi": "Nguyên liệu"
+    "vi": "Thực phẩm"
   },
   {
     "cn": "新鲜的禽肉",
@@ -36932,7 +36932,7 @@
   {
     "cn": "卓越脆心红萝种子",
     "jp": "極上の紅あまダイコンの種",
-    "vi": "Hạt Giống Củ Cải Đỏ Ngọt Thượng Hạng"
+    "vi": "Hạt Củ Cải Đỏ Ngọt Thượng Hạng"
   },
   {
     "cn": "卓越脆心红萝的种子，在农田种植后可收获卓越脆心红萝。\n成熟时间为45分钟。",
@@ -36982,7 +36982,7 @@
   {
     "cn": "卓越新月薯种子",
     "jp": "極上のシンゲツイモの種",
-    "vi": "Hạt Giống Khoai Tân Nguyệt Thượng Hạng"
+    "vi": "Hạt Khoai Tân Nguyệt Thượng Hạng"
   },
   {
     "cn": "卓越新月薯的种子，在农田种植后可收获卓越新月薯。\n成熟时间为60分钟。",
@@ -36992,7 +36992,7 @@
   {
     "cn": "完美新月薯种子",
     "jp": "逸品のシンゲツイモの種",
-    "vi": "Hạt Giống Khoai Tân Nguyệt Tuyệt Phẩm"
+    "vi": "Hạt Khoai Tân Nguyệt Tuyệt Phẩm"
   },
   {
     "cn": "完美新月薯的种子，在农田种植后可收获完美新月薯。\n成熟时间为60分钟。",
@@ -37072,7 +37072,7 @@
   {
     "cn": "优质红茄种子",
     "jp": "上質な潤いトマトの種",
-    "vi": "Hạt Giống Cà Chua Mọng Nước Hảo Hạng"
+    "vi": "Hạt Cà Chua Mọng Nước Hảo Hạng"
   },
   {
     "cn": "优质红茄的种子，在农田种植后可收获优质红茄。\n成熟时间为120分钟。",
@@ -37082,7 +37082,7 @@
   {
     "cn": "卓越红茄种子",
     "jp": "極上の潤いトマトの種",
-    "vi": "Hạt Giống Cà Chua Mọng Nước Thượng Hạng"
+    "vi": "Hạt Cà Chua Mọng Nước Thượng Hạng"
   },
   {
     "cn": "卓越红茄的种子，在农田种植后可收获卓越红茄。\n成熟时间为120分钟。",
@@ -37092,7 +37092,7 @@
   {
     "cn": "完美红茄种子",
     "jp": "逸品の潤いトマトの種",
-    "vi": "Hạt Giống Cà Chua Mọng Nước Tuyệt Phẩm"
+    "vi": "Hạt Cà Chua Mọng Nước Tuyệt Phẩm"
   },
   {
     "cn": "完美红茄的种子，在农田种植后可收获完美红茄。\n成熟时间为120分钟。",
@@ -37102,7 +37102,7 @@
   {
     "cn": "臻品红茄种子",
     "jp": "至高の潤いトマトの種",
-    "vi": "Hạt Giống Cà Chua Mọng Nước Cực Phẩm"
+    "vi": "Hạt Cà Chua Mọng Nước Cực Phẩm"
   },
   {
     "cn": "臻品红茄的种子，在农田种植后可收获臻品红茄。\n成熟时间为120分钟。",
@@ -37232,7 +37232,7 @@
   {
     "cn": "卓越金沙南瓜种子",
     "jp": "極上のキンサカボチャの種",
-    "vi": "Hạt Giống Bí Ngô Cát Vàng Thượng Hạng"
+    "vi": "Hạt Bí Ngô Cát Vàng Thượng Hạng"
   },
   {
     "cn": "卓越金沙南瓜的种子，在农田种植后可收获卓越金沙南瓜。\n成熟时间为240分钟。",
@@ -37242,7 +37242,7 @@
   {
     "cn": "完美金沙南瓜种子",
     "jp": "逸品のキンサカボチャの種",
-    "vi": "Hạt Giống Bí Ngô Cát Vàng Tuyệt Phẩm"
+    "vi": "Hạt Bí Ngô Cát Vàng Tuyệt Phẩm"
   },
   {
     "cn": "完美金沙南瓜的种子，在农田种植后可收获完美金沙南瓜。\n成熟时间为240分钟。",
@@ -39372,7 +39372,7 @@
   {
     "cn": "献给星临者的甜梦",
     "jp": "星臨者に捧げる甘い夢",
-    "vi": "Giấc Mơ Ngọt Ngào Dành Tặng Tinh Lâm Giả"
+    "vi": "Giấc Mơ Ngọt Tặng Tinh Lâm Giả"
   },
   {
     "cn": "送给重要之人的礼物。",
@@ -39387,7 +39387,7 @@
   {
     "cn": "献给星临者的长愿",
     "jp": "星臨者に捧げる長き祈り",
-    "vi": "Lời Cầu Nguyện Dài Lâu Dành Tặng Tinh Lâm Giả"
+    "vi": "Lời Cầu Nguyện Tặng Tinh Lâm Giả"
   },
   {
     "cn": "祝你途径长街时，恰好遇上刚出锅的桃花酥。\n祝你夜雨投宿时，温水已备好洗掉风尘仆仆。\n祝你每一次启程，都恰逢好时节。\n祝你身后常有归路，眼前总有新途。",
@@ -39422,7 +39422,7 @@
   {
     "cn": "卓越红茄汁",
     "jp": "極上の潤いトマトジュース",
-    "vi": "Nước Ép Cà Chua Mọng Nước Thượng Hạng"
+    "vi": "Nước Ép Cà Chua Mọng Thượng Hạng"
   },
   {
     "cn": "食用后全体角色攻击力增加250，攻击力提升5%，持续350秒",
@@ -39432,7 +39432,7 @@
   {
     "cn": "完美红茄汁",
     "jp": "逸品の潤いトマトジュース",
-    "vi": "Nước Ép Cà Chua Mọng Nước Tuyệt Phẩm"
+    "vi": "Nước Ép Cà Chua Mọng Tuyệt Phẩm"
   },
   {
     "cn": "食用后全体角色攻击力增加250，攻击力提升5%，持续375秒",
@@ -39727,7 +39727,7 @@
   {
     "cn": "普通夏露露风味烤串",
     "jp": "普通のシャルル流串焼き",
-    "vi": "Thịt Xiên Nướng Kiểu Charlulu Thường"
+    "vi": "Xiên Nướng Charlulu Thường"
   },
   {
     "cn": "红椒搭配兽肉制成的烤串，大火烧烤后肉香四溢，极具山野风味，饥饿的兽人们都是以十串为单位烤制的，烤少了绝对不够吃。",
@@ -39737,7 +39737,7 @@
   {
     "cn": "优质夏露露风味烤串",
     "jp": "上質なシャルル流串焼き",
-    "vi": "Thịt Xiên Nướng Kiểu Charlulu Hảo Hạng"
+    "vi": "Xiên Nướng Charlulu Hảo Hạng"
   },
   {
     "cn": "食用后全体角色攻击力提升10%，持续325秒",
@@ -39747,7 +39747,7 @@
   {
     "cn": "卓越夏露露风味烤串",
     "jp": "極上のシャルル流串焼き",
-    "vi": "Thịt Xiên Nướng Kiểu Charlulu Thượng Hạng"
+    "vi": "Xiên Nướng Charlulu Thượng Hạng"
   },
   {
     "cn": "食用后全体角色攻击力提升10%，持续350秒",
@@ -39757,7 +39757,7 @@
   {
     "cn": "完美夏露露风味烤串",
     "jp": "逸品のシャルル流串焼き",
-    "vi": "Thịt Xiên Nướng Kiểu Charlulu Tuyệt Phẩm"
+    "vi": "Xiên Nướng Charlulu Tuyệt Phẩm"
   },
   {
     "cn": "食用后全体角色攻击力提升10%，持续375秒",
@@ -39767,7 +39767,7 @@
   {
     "cn": "臻品夏露露风味烤串",
     "jp": "至高のシャルル流串焼き",
-    "vi": "Thịt Xiên Nướng Kiểu Charlulu Cực Phẩm"
+    "vi": "Xiên Nướng Charlulu Cực Phẩm"
   },
   {
     "cn": "食用后全体角色攻击力提升10%，持续400秒",
@@ -39912,7 +39912,7 @@
   {
     "cn": "卓越红萝排骨汤",
     "jp": "極上の紅あまコンソメスープ",
-    "vi": "Súp Trong Củ Cải Đỏ Ngọt Thượng Hạng"
+    "vi": "Súp Củ Cải Đỏ Ngọt Thượng Hạng"
   },
   {
     "cn": "食用后全体角色暴击率提升4%，持续350秒",
@@ -39942,7 +39942,7 @@
   {
     "cn": "普通金麦腿扒千层",
     "jp": "普通の金麦とハムのサンド",
-    "vi": "Bánh Mì Kẹp Giăm Bông Lúa Mạch Vàng Thường"
+    "vi": "Sandwich Giăm Bông Thường"
   },
   {
     "cn": "食用后全体角色超限强度增加100，超限会心率提升8%，持续300秒",
@@ -39957,7 +39957,7 @@
   {
     "cn": "优质金麦腿扒千层",
     "jp": "上質な金麦とハムのサンド",
-    "vi": "Bánh Mì Kẹp Giăm Bông Lúa Mạch Vàng Hảo Hạng"
+    "vi": "Sandwich Giăm Bông Hảo Hạng"
   },
   {
     "cn": "食用后全体角色超限强度增加100，超限会心率提升8%，持续325秒",
@@ -39967,7 +39967,7 @@
   {
     "cn": "卓越金麦腿扒千层",
     "jp": "極上の金麦とハムのサンド",
-    "vi": "Bánh Mì Kẹp Giăm Bông Lúa Mạch Vàng Thượng Hạng"
+    "vi": "Sandwich Giăm Bông Thượng Hạng"
   },
   {
     "cn": "食用后全体角色超限强度增加100，超限会心率提升8%，持续350秒",
@@ -39977,7 +39977,7 @@
   {
     "cn": "完美金麦腿扒千层",
     "jp": "逸品の金麦とハムのサンド",
-    "vi": "Bánh Mì Kẹp Giăm Bông Lúa Mạch Vàng Tuyệt Phẩm"
+    "vi": "Sandwich Giăm Bông Tuyệt Phẩm"
   },
   {
     "cn": "食用后全体角色超限强度增加100，超限会心率提升8%，持续375秒",
@@ -39987,7 +39987,7 @@
   {
     "cn": "臻品金麦腿扒千层",
     "jp": "至高の金麦とハムのサンド",
-    "vi": "Bánh Mì Kẹp Giăm Bông Lúa Mạch Vàng Cực Phẩm"
+    "vi": "Sandwich Giăm Bông Cực Phẩm"
   },
   {
     "cn": "食用后全体角色超限强度增加100，超限会心率提升8%，持续400秒",
@@ -40272,7 +40272,7 @@
   {
     "cn": "卓越南瓜杰克蛋糕",
     "jp": "極上のカボチャ霊のケーキ",
-    "vi": "Bánh Kem Linh Hồn Bí Ngô Thượng Hạng"
+    "vi": "Bánh Kem Hồn Bí Ngô Thượng Hạng"
   },
   {
     "cn": "食用后全体角色防御力增加30，治疗效果提升25%，持续350秒",
@@ -40497,7 +40497,7 @@
   {
     "cn": "璐璐卡爱心药膳(改)",
     "jp": "ルルカの真心薬膳（改）",
-    "vi": "Món Dược Thiện Chân Tình Của Luruka (Cải Tiến)"
+    "vi": "Dược Thiện Chân Tình Luruka (Cải)"
   },
   {
     "cn": "食用后全体角色治疗效果提升4%，持续300秒",
@@ -40567,7 +40567,7 @@
   {
     "cn": "普通星临者素肉丸",
     "jp": "普通の星臨者の野菜肉団子",
-    "vi": "Thịt Viên Rau Củ Của Tinh Lâm Giả Thường"
+    "vi": "Thịt Viên Tinh Lâm Giả Thường"
   },
   {
     "cn": "星临者特制——！由新月薯和其他蔬菜混合制成的料理，模拟了肉的口感，获得兽人们的一致好评，让大地上「生长」出肉类变为可能。",
@@ -40577,22 +40577,22 @@
   {
     "cn": "优质星临者素肉丸",
     "jp": "上質な星臨者の野菜肉団子",
-    "vi": "Thịt Viên Rau Củ Của Tinh Lâm Giả Hảo Hạng"
+    "vi": "Thịt Viên Tinh Lâm Giả Hảo Hạng"
   },
   {
     "cn": "卓越星临者素肉丸",
     "jp": "極上の星臨者の野菜肉団子",
-    "vi": "Thịt Viên Rau Củ Của Tinh Lâm Giả Thượng Hạng"
+    "vi": "Thịt Viên Tinh Lâm Giả Thượng Hạng"
   },
   {
     "cn": "完美星临者素肉丸",
     "jp": "逸品の星臨者の野菜肉団子",
-    "vi": "Thịt Viên Rau Củ Của Tinh Lâm Giả Tuyệt Phẩm"
+    "vi": "Thịt Viên Tinh Lâm Giả Tuyệt Phẩm"
   },
   {
     "cn": "臻品星临者素肉丸",
     "jp": "至高の星臨者の野菜肉団子",
-    "vi": "Thịt Viên Rau Củ Của Tinh Lâm Giả Cực Phẩm"
+    "vi": "Thịt Viên Tinh Lâm Giả Cực Phẩm"
   },
   {
     "cn": "普通红茄蜜",
@@ -40612,7 +40612,7 @@
   {
     "cn": "优质红茄蜜",
     "jp": "上質な蜜焼き潤いトマト",
-    "vi": "Cà Chua Mọng Nước Nướng Mật Hảo Hạng"
+    "vi": "Cà Chua Mọng Nướng Mật Hảo Hạng"
   },
   {
     "cn": "食用后全体角色攻击力增加90，持续325秒",
@@ -40622,7 +40622,7 @@
   {
     "cn": "卓越红茄蜜",
     "jp": "極上の蜜焼き潤いトマト",
-    "vi": "Cà Chua Mọng Nước Nướng Mật Thượng Hạng"
+    "vi": "Cà Chua Mọng Nướng Mật Thượng Hạng"
   },
   {
     "cn": "食用后全体角色攻击力增加90，持续350秒",
@@ -40632,7 +40632,7 @@
   {
     "cn": "完美红茄蜜",
     "jp": "逸品の蜜焼き潤いトマト",
-    "vi": "Cà Chua Mọng Nước Nướng Mật Tuyệt Phẩm"
+    "vi": "Cà Chua Mọng Nướng Mật Tuyệt Phẩm"
   },
   {
     "cn": "食用后全体角色攻击力增加90，持续375秒",
@@ -40642,7 +40642,7 @@
   {
     "cn": "臻品红茄蜜",
     "jp": "至高の蜜焼き潤いトマト",
-    "vi": "Cà Chua Mọng Nước Nướng Mật Cực Phẩm"
+    "vi": "Cà Chua Mọng Nướng Mật Cực Phẩm"
   },
   {
     "cn": "食用后全体角色攻击力增加90，持续400秒",
@@ -40812,7 +40812,7 @@
   {
     "cn": "卓越珍珠薯泥",
     "jp": "極上の真珠ポテトピュレ",
-    "vi": "Khoai Tây Nghiền Trân Châu Thượng Hạng"
+    "vi": "Khoai Nghiền Trân Châu Thượng Hạng"
   },
   {
     "cn": "食用后全体角色攻击力增加350，防御力增加100，持续350秒",
@@ -40822,7 +40822,7 @@
   {
     "cn": "完美珍珠薯泥",
     "jp": "逸品の真珠ポテトピュレ",
-    "vi": "Khoai Tây Nghiền Trân Châu Tuyệt Phẩm"
+    "vi": "Khoai Nghiền Trân Châu Tuyệt Phẩm"
   },
   {
     "cn": "食用后全体角色攻击力增加350，防御力增加100，持续375秒",
@@ -40912,12 +40912,12 @@
   {
     "cn": "卓越蜜汁新月薯",
     "jp": "極上の蜜がけシンゲツイモ",
-    "vi": "Khoai Tân Nguyệt Rưới Mật Thượng Hạng"
+    "vi": "Khoai Tân Nguyệt Mật Thượng Hạng"
   },
   {
     "cn": "完美蜜汁新月薯",
     "jp": "逸品の蜜がけシンゲツイモ",
-    "vi": "Khoai Tân Nguyệt Rưới Mật Tuyệt Phẩm"
+    "vi": "Khoai Tân Nguyệt Mật Tuyệt Phẩm"
   },
   {
     "cn": "臻品蜜汁新月薯",
@@ -41247,7 +41247,7 @@
   {
     "cn": "优质红茄烘蛋",
     "jp": "上質な潤いトマトのオムレツ",
-    "vi": "Trứng Cuộn Cà Chua Mọng Nước Hảo Hạng"
+    "vi": "Trứng Cuộn Cà Chua Mọng Hảo Hạng"
   },
   {
     "cn": "食用后全体角色水属性，光属性伤害增加10%，持续325秒",
@@ -41257,7 +41257,7 @@
   {
     "cn": "卓越红茄烘蛋",
     "jp": "極上の潤いトマトのオムレツ",
-    "vi": "Trứng Cuộn Cà Chua Mọng Nước Thượng Hạng"
+    "vi": "Trứng Cuộn Cà Chua Mọng Thượng Hạng"
   },
   {
     "cn": "食用后全体角色水属性，光属性伤害增加10%，持续350秒",
@@ -41267,7 +41267,7 @@
   {
     "cn": "完美红茄烘蛋",
     "jp": "逸品の潤いトマトのオムレツ",
-    "vi": "Trứng Cuộn Cà Chua Mọng Nước Tuyệt Phẩm"
+    "vi": "Trứng Cuộn Cà Chua Mọng Tuyệt Phẩm"
   },
   {
     "cn": "食用后全体角色水属性，光属性伤害增加10%，持续375秒",
@@ -41277,7 +41277,7 @@
   {
     "cn": "臻品红茄烘蛋",
     "jp": "至高の潤いトマトのオムレツ",
-    "vi": "Trứng Cuộn Cà Chua Mọng Nước Cực Phẩm"
+    "vi": "Trứng Cuộn Cà Chua Mọng Cực Phẩm"
   },
   {
     "cn": "食用后全体角色水属性，光属性伤害增加10%，持续400秒",
@@ -41362,7 +41362,7 @@
   {
     "cn": "卓越金麦奶早餐",
     "jp": "極上の金麦ミルクの朝食",
-    "vi": "Bữa Sáng Sữa Lúa Mạch Vàng Thượng Hạng"
+    "vi": "Bữa Sáng Sữa Lúa Mạch Thượng Hạng"
   },
   {
     "cn": "食用后全体角色治疗效果提升15%，持续350秒",
@@ -41372,7 +41372,7 @@
   {
     "cn": "完美金麦奶早餐",
     "jp": "逸品の金麦ミルクの朝食",
-    "vi": "Bữa Sáng Sữa Lúa Mạch Vàng Tuyệt Phẩm"
+    "vi": "Bữa Sáng Sữa Lúa Mạch Tuyệt Phẩm"
   },
   {
     "cn": "食用后全体角色治疗效果提升15%，持续375秒",
@@ -41597,7 +41597,7 @@
   {
     "cn": "集会所多人副本门票",
     "jp": "集会所マルチクエストチケット",
-    "vi": "Vé Nhiệm Vụ Nhiều Người Chơi Sảnh Hội Tụ"
+    "vi": "Vé Nhiệm Vụ Tổ Đội Sảnh Hội Tụ"
   },
   {
     "cn": "门票",
@@ -41607,7 +41607,7 @@
   {
     "cn": "星律·新芽山谷",
     "jp": "星の律動・芽吹の谷",
-    "vi": "Nhịp Điệu Tinh Tú: Thung Lũng Nảy Mầm"
+    "vi": "Nhịp Tinh Tú: Thung Lũng Nảy Mầm"
   },
   {
     "cn": "用以平衡星脉能量分布的准则。",
@@ -41627,7 +41627,7 @@
   {
     "cn": "星律·弗利斯城邦",
     "jp": "星の律動・都市国家フリス",
-    "vi": "Nhịp Điệu Tinh Tú: Thành Bang Fleece"
+    "vi": "Nhịp Tinh Tú: Thành Bang Fleece"
   },
   {
     "cn": "寒悠悠的弦响",
@@ -43137,7 +43137,7 @@
   {
     "cn": "星赐临阶等级提升时所需的素材。",
     "jp": "星祝の昇臨レベルを上げる際に必要な素材。",
-    "vi": "Nguyên liệu cần thiết để nâng cấp bậc Thăng Lâm của Tinh Chúc."
+    "vi": "Nguyên liệu cần thiết để nâng Bậc Thăng Lâm của Tinh Chúc."
   },
   {
     "cn": "利爪锋刃处闪烁着不同寻常的寒光，它撕裂的似乎不是血肉与甲胄，而是束缚现实的规则。",
@@ -47867,7 +47867,7 @@
   {
     "cn": "制造",
     "jp": "製造",
-    "vi": "Chế Tạo"
+    "vi": "Chế tạo"
   },
   {
     "cn": "装饰",
@@ -47892,7 +47892,7 @@
   {
     "cn": "制作",
     "jp": "製作",
-    "vi": "Chế tạo"
+    "vi": "Chế tác"
   },
   {
     "cn": "伐木",
@@ -48082,7 +48082,7 @@
   {
     "cn": "食材",
     "jp": "食材",
-    "vi": "Nguyên liệu"
+    "vi": "Thực phẩm"
   },
   {
     "cn": "珍品道具",
@@ -51187,7 +51187,7 @@
   {
     "cn": "迷宫哨卫",
     "jp": "メイズキーパー",
-    "vi": "Người Gác Mê Cung"
+    "vi": "Maze Keeper"
   },
   {
     "cn": "在探索龙人时代的遗迹时，有可能会在不曾察觉的情况下被这种构装体悄悄盯上。\n它感应敏锐，行动迅捷，一旦处于劣势，迷宫哨卫还会假装撤退，暗中呼叫其他构装体加入围攻。",
@@ -54912,7 +54912,7 @@
   {
     "cn": "角色星赐临阶度数据异常",
     "jp": "キャラクターの星祝昇臨度データに異常があります。",
-    "vi": "Dữ liệu bậc Thăng Lâm Tinh Chúc của nhân vật bất thường."
+    "vi": "Dữ liệu Bậc Thăng Lâm Tinh Chúc của nhân vật bất thường."
   },
   {
     "cn": "购买未开放",
@@ -58822,7 +58822,7 @@
   {
     "cn": "元素祭坛",
     "jp": "元素祭壇",
-    "vi": "Tế Đàn Nguyên Tố"
+    "vi": "Tế Đàn Ng.Tố"
   },
   {
     "cn": "<color=#3f892e>元素微粒</color>每日产出增加",
@@ -60412,7 +60412,7 @@
   {
     "cn": "金麦腿扒千层",
     "jp": "金麦とハムのサンド",
-    "vi": "Bánh Mì Kẹp Giăm Bông Lúa Mạch Vàng"
+    "vi": "Sandwich Giăm Bông Lúa Vàng"
   },
   {
     "cn": "蛋烧满味",
@@ -60962,7 +60962,7 @@
   {
     "cn": "来自星海的礼赠",
     "jp": "星海の贈りもの",
-    "vi": "Quà Tặng Từ Biển Sao"
+    "vi": "Quà Từ Biển Sao"
   },
   {
     "cn": "01.03-12.25",
@@ -61137,7 +61137,7 @@
   {
     "cn": "在小玉刻苦修行的感召下，「帕莉莉」认可小玉就是了不起的大狐仙了！",
     "jp": "小玉の懸命な修行に心を打たれ、『パリリ』は彼女こそが偉大な神仙狐であると認めた！",
-    "vi": "Cảm động trước nỗ lực tu Luyện hết mình của Xiaoyu, \"Pariri\" đã công nhận cô chính là vị Thần Tiên Hồ vĩ đại!"
+    "vi": "Cảm động trước nỗ lực tu Luyện hết mình của Xiaoyu, \"Pariri\" đã công nhận cô chính là vị Đại Tiên Hồ vĩ đại!"
   },
   {
     "cn": "修习效果提升12%\n情谊助力触发概率提升60%\n情谊助力的修习效果提高15%",
@@ -61172,7 +61172,7 @@
   {
     "cn": "在小玉刻苦修行的感召下，「洛米米」认可小玉就是了不起的大狐仙了！",
     "jp": "小玉の懸命な修行に心を打たれ、『ロミミ』は彼女こそが偉大な神仙狐であると認めた！",
-    "vi": "Cảm động trước nỗ lực tu Luyện hết mình của Xiaoyu, \"Romimi\" đã công nhận cô chính là vị Thần Tiên Hồ vĩ đại!"
+    "vi": "Cảm động trước nỗ lực tu Luyện hết mình của Xiaoyu, \"Romimi\" đã công nhận cô chính là vị Đại Tiên Hồ vĩ đại!"
   },
   {
     "cn": "贝拉",
@@ -61202,7 +61202,7 @@
   {
     "cn": "在小玉刻苦修行的感召下，「贝拉」认可小玉就是了不起的大狐仙了！",
     "jp": "小玉の懸命な修行に心を打たれ、『ベラ』は彼女こそが偉大な神仙狐であると認めた！",
-    "vi": "Cảm động trước nỗ lực tu Luyện hết mình của Xiaoyu, \"Bella\" đã công nhận cô chính là vị Thần Tiên Hồ vĩ đại!"
+    "vi": "Cảm động trước nỗ lực tu Luyện hết mình của Xiaoyu, \"Bella\" đã công nhận cô chính là vị Đại Tiên Hồ vĩ đại!"
   },
   {
     "cn": "修习效果提升35%\n情谊助力触发概率提升60%\n情谊助力的修习效果提高40%\n每次修习额外提升2点「法力」。",
@@ -61242,7 +61242,7 @@
   {
     "cn": "在小玉刻苦修行的感召下，「塞西莉亚」认可小玉就是了不起的大狐仙了！",
     "jp": "小玉の懸命な修行に心を打たれ、『セシリア』は彼女こそが偉大な神仙狐であると認めた！",
-    "vi": "Cảm động trước nỗ lực tu Luyện hết mình của Xiaoyu, \"Cecilia\" đã công nhận cô chính là vị Thần Tiên Hồ vĩ đại!"
+    "vi": "Cảm động trước nỗ lực tu Luyện hết mình của Xiaoyu, \"Cecilia\" đã công nhận cô chính là vị Đại Tiên Hồ vĩ đại!"
   },
   {
     "cn": "修习效果提升12%\n情谊助力触发概率提升60%\n情谊助力的修习效果提高15%\n每次修习额外提升1点「洞察」。",
@@ -61282,7 +61282,7 @@
   {
     "cn": "在小玉刻苦修行的感召下，「伊莎贝拉」认可小玉就是了不起的大狐仙了！",
     "jp": "小玉の懸命な修行に心を打たれ、『イザベラ』は彼女こそが偉大な神仙狐であると認めた！",
-    "vi": "Cảm động trước nỗ lực tu Luyện hết mình của Xiaoyu, \"Isabella\" đã công nhận cô chính là vị Thần Tiên Hồ vĩ đại!"
+    "vi": "Cảm động trước nỗ lực tu Luyện hết mình của Xiaoyu, \"Isabella\" đã công nhận cô chính là vị Đại Tiên Hồ vĩ đại!"
   },
   {
     "cn": "修习效果提升12%\n情谊助力触发概率提升60%\n情谊助力的修习效果提高15%\n每次修习额外提升1点「勇气」。",
@@ -61317,7 +61317,7 @@
   {
     "cn": "在小玉刻苦修行的感召下，「丽兹」认可小玉就是了不起的大狐仙了！",
     "jp": "小玉の懸命な修行に心を打たれ、『リズ』は彼女こそが偉大な神仙狐であると認めた！",
-    "vi": "Cảm động trước nỗ lực tu Luyện hết mình của Xiaoyu, \"Liz\" đã công nhận cô chính là vị Thần Tiên Hồ vĩ đại!"
+    "vi": "Cảm động trước nỗ lực tu Luyện hết mình của Xiaoyu, \"Liz\" đã công nhận cô chính là vị Đại Tiên Hồ vĩ đại!"
   },
   {
     "cn": "汉丽埃塔",
@@ -61352,7 +61352,7 @@
   {
     "cn": "在小玉刻苦修行的感召下，「汉丽埃塔」认可小玉就是了不起的大狐仙了！",
     "jp": "小玉の懸命な修行に心を打たれ、『ハンリエッタ』は彼女こそが偉大な神仙狐であると認めた！",
-    "vi": "Cảm động trước nỗ lực tu Luyện hết mình của Xiaoyu, \"Henrietta\" đã công nhận cô chính là vị Thần Tiên Hồ vĩ đại!"
+    "vi": "Cảm động trước nỗ lực tu Luyện hết mình của Xiaoyu, \"Henrietta\" đã công nhận cô chính là vị Đại Tiên Hồ vĩ đại!"
   },
   {
     "cn": "安妮",
@@ -61387,7 +61387,7 @@
   {
     "cn": "在小玉刻苦修行的感召下，「安妮」认可小玉就是了不起的大狐仙了！",
     "jp": "小玉の懸命な修行に心を打たれ、『アンネ』は彼女こそが偉大な神仙狐であると認めた！",
-    "vi": "Cảm động trước nỗ lực tu Luyện hết mình của Xiaoyu, \"Anne\" đã công nhận cô chính là vị Thần Tiên Hồ vĩ đại!"
+    "vi": "Cảm động trước nỗ lực tu Luyện hết mình của Xiaoyu, \"Anne\" đã công nhận cô chính là vị Đại Tiên Hồ vĩ đại!"
   },
   {
     "cn": "修习效果提升12%\n情谊助力触发概率提升60%\n情谊助力的修习效果提高15%\n每次修习额外提升1点「结缘」。",
@@ -61422,7 +61422,7 @@
   {
     "cn": "在小玉刻苦修行的感召下，「小翠」认可小玉就是了不起的大狐仙了！",
     "jp": "小玉の懸命な修行に心を打たれ、『小翠』は彼女こそが偉大な神仙狐であると認めた！",
-    "vi": "Cảm động trước nỗ lực tu Luyện hết mình của Xiaoyu, \"Tiểu Thúy\" đã công nhận cô chính là vị Thần Tiên Hồ vĩ đại!"
+    "vi": "Cảm động trước nỗ lực tu Luyện hết mình của Xiaoyu, \"Tiểu Thúy\" đã công nhận cô chính là vị Đại Tiên Hồ vĩ đại!"
   },
   {
     "cn": "朱莉安",
@@ -61467,7 +61467,7 @@
   {
     "cn": "在小玉刻苦修行的感召下，「朱莉安」认可小玉就是了不起的大狐仙了！",
     "jp": "小玉の懸命な修行に心を打たれ、『ジュリアン』は彼女こそが偉大な神仙狐であると認めた！",
-    "vi": "Cảm động trước nỗ lực tu Luyện hết mình của Xiaoyu, \"Julian\" đã công nhận cô chính là vị Thần Tiên Hồ vĩ đại!"
+    "vi": "Cảm động trước nỗ lực tu Luyện hết mình của Xiaoyu, \"Julian\" đã công nhận cô chính là vị Đại Tiên Hồ vĩ đại!"
   },
   {
     "cn": "修习效果提升12%\n情谊助力触发概率提升60%\n情谊助力的修习效果提高20%\n与朱莉安一起修习时消耗的体力减少8%。",
@@ -61507,7 +61507,7 @@
   {
     "cn": "在小玉刻苦修行的感召下，「艾米」认可小玉就是了不起的大狐仙了！",
     "jp": "小玉の懸命な修行に心を打たれ、『エイミー』は彼女こそが偉大な神仙狐であると認めた！",
-    "vi": "Cảm động trước nỗ lực tu Luyện hết mình của Xiaoyu, \"Amy\" đã công nhận cô chính là vị Thần Tiên Hồ vĩ đại!"
+    "vi": "Cảm động trước nỗ lực tu Luyện hết mình của Xiaoyu, \"Amy\" đã công nhận cô chính là vị Đại Tiên Hồ vĩ đại!"
   },
   {
     "cn": "修习效果提升12%\n情谊助力触发概率提升60%\n情谊助力的修习效果提高15%\n「勇气」修习的概率增加100%",
@@ -63877,7 +63877,7 @@
   {
     "cn": "「现在弗利斯的居民们都知道，小玉小姐是名副其实的大狐仙了！」",
     "jp": "「フリスのみんなはわかってるよ。小玉さんは、正真正銘の神仙狐だって！」",
-    "vi": "\"Mọi người ở Fleece đều biết cả mà. Chị Xiaoyu chính là Thần Tiên Hồ chính hiệu đấy!\""
+    "vi": "\"Mọi người ở Fleece đều biết cả mà. Chị Xiaoyu chính là Đại Tiên Hồ chính hiệu đấy!\""
   },
   {
     "cn": "修习效果提升20%\n情谊助力触发概率提升40%\n情谊助力的修习效果提高20%。",
@@ -65307,7 +65307,7 @@
   {
     "cn": "向冥冥之中的九尾大狐仙祈祷！",
     "jp": "目に見えない九尾の神仙狐に祈りを捧げる！",
-    "vi": "Cầu nguyện với Cửu Vĩ Thần Tiên Hồ vô hình!"
+    "vi": "Cầu nguyện với Cửu Vĩ Đại Tiên Hồ vô hình!"
   },
   {
     "cn": "法力检定",
@@ -65807,7 +65807,7 @@
   {
     "cn": "可以在新书里加入乐于助人善解人意大狐仙的角色吗？",
     "jp": "新刊に、人助けが好きで気の利く神仙狐のキャラを追加できるかな？",
-    "vi": "Trong tập mới, có thể thêm một nhân vật Thần Tiên Hồ tốt bụng, thích giúp đỡ mọi người không nhỉ?"
+    "vi": "Trong tập mới, có thể thêm một nhân vật Đại Tiên Hồ tốt bụng, thích giúp đỡ mọi người không nhỉ?"
   },
   {
     "cn": "判断古籍是否可靠。",
@@ -67897,7 +67897,7 @@
   {
     "cn": "经过一番捣鼓，寒悠悠成功实现了小玉的愿望，这个可穿戴在头顶的机关会循环大声朗诵「大狐仙驾到！敬请膜拜！」。小玉尝试过一次后，就再也不肯戴了…",
     "jp": "ひとしきりいじくり回した末、寒悠悠は小玉の願いを叶えることに成功した。頭に乗せることのできるそのからくりは、「神仙狐のお通りだ！跪いて拝め！」という文句を、うるさいほど大音量で唱え続ける代物だった。一度試してみた小玉は、それ以来二度と身につけようとはしなかった……",
-    "vi": "Loay hoay mày mò một hồi lâu, Han Youyou cuối cùng cũng thực hiện được mong ước của Xiaoyu. Cỗ máy đội trên đầu đó cứ liên tục gào lên với âm lượng inh ỏi: \"Thần Tiên Hồ giá lâm! Mau quỳ xuống bái lạy!\". Sau một lần đeo thử, Xiaoyu không bao giờ dám đội lại nó lần thứ hai nữa..."
+    "vi": "Loay hoay mày mò một hồi lâu, Han Youyou cuối cùng cũng thực hiện được mong ước của Xiaoyu. Cỗ máy đội trên đầu đó cứ liên tục gào lên với âm lượng inh ỏi: \"Đại Tiên Hồ giá lâm! Mau quỳ xuống bái lạy!\". Sau một lần đeo thử, Xiaoyu không bao giờ dám đội lại nó lần thứ hai nữa..."
   },
   {
     "cn": "寒悠悠表示就算做出这种机关，也需要小玉用机关努力锻炼才行。看来，世上并不存在什么捷径呢…",
@@ -69362,7 +69362,7 @@
   {
     "cn": "自然还是和之前一样，坚定又牢固~似乎…还比之前看得更清晰了一些。小玉盘算着，有空一定要给自己的「结缘」能力起一个符合未来大狐仙身份的厉害名字！",
     "jp": "もちろん、以前と変わらず、固くしっかりと結ばれている……それどころか、以前よりもすこしはっきりと見える気がする。小玉は思いを巡らせる――暇を見つけて、自分の『縁結び』の能力に、将来の神仙狐にふさわしいすごい名前を考えよう！",
-    "vi": "Đương nhiên vẫn bền chặt và vững vàng như trước... thậm chí còn có cảm giác nhìn rõ hơn xưa một chút. Xiaoyu thầm nghĩ — hôm nào rảnh phải nghĩ cho năng lực \"Kết Duyên\" của mình một cái tên thật oách, xứng tầm với Thần Tiên Hồ tương lai mới được!"
+    "vi": "Đương nhiên vẫn bền chặt và vững vàng như trước... thậm chí còn có cảm giác nhìn rõ hơn xưa một chút. Xiaoyu thầm nghĩ — hôm nào rảnh phải nghĩ cho năng lực \"Kết Duyên\" của mình một cái tên thật oách, xứng tầm với Đại Tiên Hồ tương lai mới được!"
   },
   {
     "cn": "小玉看了半天…算了算了，钱财乃身外之物，就算她和尤尼之间没有那么有缘，也不算什么大事…",
@@ -70372,7 +70372,7 @@
   {
     "cn": "和小玉一起帮助大家疏解难题的冒险公会接待员，大狐仙的威名急速传播中！\n枫糖尚未解锁。解锁后1级效果如下：获取4点「枫糖」的初始情谊值。",
     "jp": "小玉と一緒にみんなの悩みを解決する冒険者ギルドの受付係。神仙狐の名声が急速に広まっている！\nメイプルは未解放。解放後のレベル1効果：『メイプル』の初期絆値を4ポイント獲得する。",
-    "vi": "Nhân viên tiếp tân Hiệp Hội Mạo Hiểm cùng Xiaoyu giải quyết nỗi lo của mọi người. Danh tiếng Thần Tiên Hồ đang lan truyền nhanh chóng!\nMaple chưa được mở khóa. Hiệu quả cấp 1 sau khi mở khóa: Nhận 4 điểm Gắn Kết ban đầu với \"Maple\"."
+    "vi": "Nhân viên tiếp tân Hiệp Hội Mạo Hiểm cùng Xiaoyu giải quyết nỗi lo của mọi người. Danh tiếng Đại Tiên Hồ đang lan truyền nhanh chóng!\nMaple chưa được mở khóa. Hiệu quả cấp 1 sau khi mở khóa: Nhận 4 điểm Gắn Kết ban đầu với \"Maple\"."
   },
   {
     "cn": "缤纷巡游团的人气占卜师，时常为忙于修行的千代带来新的灵感。\n获取12点「帕莉莉」的初始协助值。",
@@ -70427,7 +70427,7 @@
   {
     "cn": "和小玉一起帮助大家疏解难题的冒险公会接待员，大狐仙的威名急速传播中！\n获取4点「枫糖」的初始情谊值。",
     "jp": "小玉と一緒にみんなの悩みを解決する冒険者ギルドの受付係。神仙狐の名声が急速に広まっている！\n『メイプル』の初期絆値を4ポイント獲得する。",
-    "vi": "Nhân viên tiếp tân Hiệp Hội Mạo Hiểm cùng Xiaoyu giải quyết nỗi lo của mọi người. Danh tiếng Thần Tiên Hồ đang lan truyền nhanh chóng!\nNhận 4 điểm Gắn Kết ban đầu với \"Maple\"."
+    "vi": "Nhân viên tiếp tân Hiệp Hội Mạo Hiểm cùng Xiaoyu giải quyết nỗi lo của mọi người. Danh tiếng Đại Tiên Hồ đang lan truyền nhanh chóng!\nNhận 4 điểm Gắn Kết ban đầu với \"Maple\"."
   },
   {
     "cn": "热衷睡懒觉的宅女凯伦，或许也能在剑术上为千代指点迷津？\n获取12点「凯伦」的初始协助值。",
@@ -70482,7 +70482,7 @@
   {
     "cn": "和小玉一起帮助大家疏解难题的冒险公会接待员，大狐仙的威名急速传播中！\n获取5点初始结缘属性。\n获取8点「枫糖」的初始情谊值。",
     "jp": "小玉と一緒にみんなの難題を解決してくれる冒険者ギルドの受付嬢。おかげで神仙狐の威名が急速に広まっている！\n初期結縁ステータスを5ポイント獲得する。\n『メイプル』の初期絆値を8ポイント獲得する。",
-    "vi": "Cô tiếp tân Hiệp Hội Mạo Hiểm cùng Xiaoyu giải quyết những nan đề của mọi người. Nhờ vậy mà uy danh Thần Tiên Hồ đang lan truyền nhanh chóng!\nNhận 5 điểm chỉ số Kết Duyên ban đầu.\nNhận 8 điểm Gắn Kết ban đầu với \"Maple\"."
+    "vi": "Cô tiếp tân Hiệp Hội Mạo Hiểm cùng Xiaoyu giải quyết những nan đề của mọi người. Nhờ vậy mà uy danh Đại Tiên Hồ đang lan truyền nhanh chóng!\nNhận 5 điểm chỉ số Kết Duyên ban đầu.\nNhận 8 điểm Gắn Kết ban đầu với \"Maple\"."
   },
   {
     "cn": "与千代交换笔的女士，结识千代后，也愿意为千代夺冠出一份力。\n获取12点「缇娜」的初始协助值。",
@@ -70537,7 +70537,7 @@
   {
     "cn": "和小玉一起帮助大家疏解难题的冒险公会接待员，大狐仙的威名急速传播中！\n获取10点初始结缘属性。\n获取12点「枫糖」的初始情谊值。",
     "jp": "小玉と一緒にみんなの難題を解決してくれる冒険者ギルドの受付嬢。おかげで神仙狐の威名が急速に広まっている！\n初期結縁ステータスを10ポイント獲得する。\n『メイプル』の初期絆値を12ポイント獲得する。",
-    "vi": "Cô tiếp tân Hiệp Hội Mạo Hiểm cùng Xiaoyu giải quyết những nan đề của mọi người. Nhờ vậy mà uy danh Thần Tiên Hồ đang lan truyền nhanh chóng!\nNhận 10 điểm chỉ số Kết Duyên ban đầu.\nNhận 12 điểm Gắn Kết ban đầu với \"Maple\"."
+    "vi": "Cô tiếp tân Hiệp Hội Mạo Hiểm cùng Xiaoyu giải quyết những nan đề của mọi người. Nhờ vậy mà uy danh Đại Tiên Hồ đang lan truyền nhanh chóng!\nNhận 10 điểm chỉ số Kết Duyên ban đầu.\nNhận 12 điểm Gắn Kết ban đầu với \"Maple\"."
   },
   {
     "cn": "单纯善良的伊冬书商，千代从她贩卖的书籍中学到了许多。\n获取12点「柳德米拉」的初始协助值。",
@@ -70592,7 +70592,7 @@
   {
     "cn": "和小玉一起帮助大家疏解难题的冒险公会接待员，大狐仙的威名急速传播中！\n获取15点初始结缘属性。\n获取16点「枫糖」的初始情谊值。",
     "jp": "小玉と一緒にみんなの難題を解決してくれる冒険者ギルドの受付嬢。おかげで神仙狐の威名が急速に広まっている！\n初期結縁ステータスを15ポイント獲得する。\n『メイプル』の初期絆値を16ポイント獲得する。",
-    "vi": "Cô tiếp tân Hiệp Hội Mạo Hiểm cùng Xiaoyu giải quyết những nan đề của mọi người. Nhờ vậy mà uy danh Thần Tiên Hồ đang lan truyền nhanh chóng!\nNhận 15 điểm chỉ số Kết Duyên ban đầu.\nNhận 16 điểm Gắn Kết ban đầu với \"Maple\"."
+    "vi": "Cô tiếp tân Hiệp Hội Mạo Hiểm cùng Xiaoyu giải quyết những nan đề của mọi người. Nhờ vậy mà uy danh Đại Tiên Hồ đang lan truyền nhanh chóng!\nNhận 15 điểm chỉ số Kết Duyên ban đầu.\nNhận 16 điểm Gắn Kết ban đầu với \"Maple\"."
   },
   {
     "cn": "最最厉害、最最英明、永远和小玉并肩作战的星临者！\n获取5点「星临者」的初始情谊值",
@@ -74037,7 +74037,7 @@
   {
     "cn": "星烁锦标赛",
     "jp": "星煌ファイトリーグ",
-    "vi": "Giải Đấu Tinh Hoàng"
+    "vi": "Giải Tinh Hoàng"
   },
   {
     "cn": "星烁",
@@ -74632,7 +74632,7 @@
   {
     "cn": "花会缘结",
     "jp": "花逢ひの縁",
-    "vi": "Duyên Gặp Gỡ Hoa Nở"
+    "vi": "Duyên Hội Hoa Nở"
   },
   {
     "cn": "大赛考核",
@@ -74657,7 +74657,7 @@
   {
     "cn": "通关奖励",
     "jp": "クリア報酬",
-    "vi": "Phần Thưởng Vượt Ải"
+    "vi": "Thưởng Vượt Ải"
   },
   {
     "cn": "星级奖励",
@@ -74677,17 +74677,17 @@
   {
     "cn": "七日签到",
     "jp": "7日間ログインボーナス",
-    "vi": "Quà Đăng Nhập 7 Ngày"
+    "vi": "Đăng Nhập 7 Ngày"
   },
   {
     "cn": "完成签到，可获得<color=#ef903d>四星角色「诺诺」</color>、<color=#ef903d>纯粹忆痕×10</color>、<color=#ef903d>载具「蹦蹦冒险者」</color>等奖励。",
     "jp": "ログインボーナスを受け取ると、<color=#ef903d>★4キャラクター「ノノ」</color>、<color=#ef903d>無垢な痕跡×10</color>、<color=#ef903d>乗りもの「ぴょこぴょこ冒険者」</color>などの報酬を獲得できます。",
-    "vi": "Nhận quà đăng nhập để nhận các phần thưởng như <color=#ef903d>nhân vật ★4 \"Nono\"</color>, <color=#ef903d>Dấu Vết Thuần Khiết ×10</color>, <color=#ef903d>thú cưỡi \"Nhà Thám Hiểm Nhảy Nhót\"</color>, v.v."
+    "vi": "Nhận quà đăng nhập để nhận các phần thưởng như <color=#ef903d>nhân vật ★4 \"Nono\"</color>, <color=#ef903d>Dấu Vết Thuần Khiết ×10</color>, <color=#ef903d>phương tiện \"Nhà Thám Hiểm Nhảy Nhót\"</color>, v.v."
   },
   {
     "cn": "成长任务",
     "jp": "成長クエスト",
-    "vi": "Nhiệm Vụ Trưởng Thành"
+    "vi": "NV Trưởng Thành"
   },
   {
     "cn": "完成任务，可获得<color=#ef903d>五星角色「佩佩」</color>、<color=#ef903d>五星灵子「修行中」</color>、<color=#ef903d>佩佩专属宿舍「佩佩·听竹小筑」</color>等奖励。",
@@ -74952,12 +74952,12 @@
   {
     "cn": "星空奇蛋·载具",
     "jp": "星空の不思議なタマゴ・乗りもの",
-    "vi": "Trứng Kỳ Diệu Bầu Trời Sao - Thú Cưỡi"
+    "vi": "Trứng Kỳ Diệu Bầu Trời Sao - Phương Tiện"
   },
   {
     "cn": "外型参考奇波蛋的载具。比起普通的飘浮奇蛋，星空奇蛋的涂装更为华丽，虽然从性能来说并没有质的飞跃，但谁又能拒绝一架闪闪发光的奇波蛋载具呢？",
     "jp": "キボのタマゴを模した乗りもの。普通の浮遊する不思議なタマゴに比べ、星空の不思議なタマゴの塗装はさらに華やかだ。性能面で大きな飛躍はないものの、キラキラ輝く空飛ぶタマゴの乗りものを、だれが拒めるだろうか？",
-    "vi": "Thú cưỡi mô phỏng hình dáng Trứng Kibo. So với Trứng Kỳ Diệu lơ lửng thông thường, lớp sơn của Trứng Kỳ Diệu Bầu Trời Sao còn lộng lẫy hơn nhiều. Dù tính năng không có bước nhảy vọt lớn, nhưng ai có thể từ chối một quả trứng bay lấp lánh cơ chứ?"
+    "vi": "Phương tiện mô phỏng hình dáng Trứng Kibo. So với Trứng Kỳ Diệu lơ lửng thông thường, lớp sơn của Trứng Kỳ Diệu Bầu Trời Sao còn lộng lẫy hơn nhiều. Dù tính năng không có bước nhảy vọt lớn, nhưng ai có thể từ chối một quả trứng bay lấp lánh cơ chứ?"
   },
   {
     "cn": "永久限购：{0}/{1}",
@@ -82237,7 +82237,7 @@
   {
     "cn": "您获得了<color={highlight}>载具</color>，快去尝试一下吧！",
     "jp": "<color={highlight}>乗りもの</color>を獲得しました。さっそく試してみましょう！",
-    "vi": "Bạn đã nhận được <color={highlight}>thú cưỡi</color>. Hãy thử ngay nào!"
+    "vi": "Bạn đã nhận được <color={highlight}>phương tiện</color>. Hãy thử ngay nào!"
   },
   {
     "cn": "星临者，在这里可以快速找到当前地图中所有奇波对决的<color={highlight}>对决者</color>",
@@ -87117,7 +87117,7 @@
   {
     "cn": "武器台",
     "jp": "武器製作台",
-    "vi": "Bàn Chế Tạo Vũ Khí"
+    "vi": "Bàn Chế Tác Vũ Khí"
   },
   {
     "cn": "一座简单的装备台，足够打造朴素而实用的装备，可以放置在家园中合适的区域。",
@@ -87157,7 +87157,7 @@
   {
     "cn": "防具台",
     "jp": "防具製作台",
-    "vi": "Bàn Chế Tạo Phòng Cụ"
+    "vi": "Bàn Chế Tác Phòng Cụ"
   },
   {
     "cn": "一座简单的防具台，足够打造朴素而实用的装备，可以放置在家园中合适的区域。",
@@ -87497,7 +87497,7 @@
   {
     "cn": "采集建筑",
     "jp": "採集設備",
-    "vi": "Thiết Bị Thu Thập"
+    "vi": "Cơ Sở Thu Thập"
   },
   {
     "cn": "成就建筑",
@@ -88802,7 +88802,7 @@
   {
     "cn": "新月薯",
     "jp": "シンゲツイモ",
-    "vi": "Khoai Tân Nguyệt"
+    "vi": "Khoai T.Nguyệt"
   },
   {
     "cn": "狼椒",
@@ -88812,7 +88812,7 @@
   {
     "cn": "红茄",
     "jp": "潤いトマト",
-    "vi": "Cà Chua Mọng Nước"
+    "vi": "Cà Chua Mọng"
   },
   {
     "cn": "糖心包菜",
@@ -111432,7 +111432,7 @@
   {
     "cn": "<size=26><b>◆活动时间◆</b></size>\n<size=24>永久开放</size>\n\n<size=26><b>◆参与条件◆</b></size>\n<size=24>完成 「初见新芽山谷」任务「与忒拉拉交谈」环节</size>\n\n<size=26><b>◆活动规则◆</b></size>\n<size=24>活动开启后，星结不同的奇波达到目标数量（以「星临图志」中的记录为准），即可领取对应的「乌咪卡」载具奖励。</size>\n",
     "jp": "<size=26><b>◆イベント期間◆</b></size>\n<size=24>常設</size>\n\n<size=26><b>◆参加条件◆</b></size>\n<size=24>クエスト「はじめての芽吹の谷」の「テララと話す」をクリア</size>\n\n<size=26><b>◆イベントルール◆</b></size>\n<size=24>イベント開始後、スターリンクをした異なるキボが目標数に達すると（「キボ図鑑」の記録を基準とします）、対応する乗りもの「ウミィカー」を報酬として受け取ることができます。</size>\n",
-    "vi": "<size=26><b>◆Thời Gian Sự Kiện◆</b></size>\n<size=24>Thường trực</size>\n\n<size=26><b>◆Điều Kiện Tham Gia◆</b></size>\n<size=24>Hoàn thành bước \"Trò chuyện với Terara\" trong nhiệm vụ \"Lần Đầu Đến Thung Lũng Nảy Mầm\"</size>\n\n<size=26><b>◆Quy Tắc Sự Kiện◆</b></size>\n<size=24>Sau khi sự kiện bắt đầu, khi số lượng Kibo khác nhau mà bạn đã thực hiện Tinh Thệ đạt mốc mục tiêu (tính theo ghi nhận trong \"Đồ Giám Kibo\"), bạn sẽ nhận được thú cưỡi tương ứng \"Xe Umii\" làm phần thưởng.</size>\n"
+    "vi": "<size=26><b>◆Thời Gian Sự Kiện◆</b></size>\n<size=24>Thường trực</size>\n\n<size=26><b>◆Điều Kiện Tham Gia◆</b></size>\n<size=24>Hoàn thành bước \"Trò chuyện với Terara\" trong nhiệm vụ \"Lần Đầu Đến Thung Lũng Nảy Mầm\"</size>\n\n<size=26><b>◆Quy Tắc Sự Kiện◆</b></size>\n<size=24>Sau khi sự kiện bắt đầu, khi số lượng Kibo khác nhau mà bạn đã thực hiện Tinh Thệ đạt mốc mục tiêu (tính theo ghi nhận trong \"Đồ Giám Kibo\"), bạn sẽ nhận được phương tiện tương ứng \"Xe Umii\" làm phần thưởng.</size>\n"
   },
   {
     "cn": "<size=26><b>◆活动简介◆</b></size>\n<size=24>冒险者公会正在举办纪念初代领主的「凶兽猎人大赛」，大赛第一名将获得一百万尤尼的丰厚奖励！\n欠下巨额债务的源千代急需这笔奖金，只是，近日才成功拔出「胧影」的她，还无法很好地掌握这把刀的力量…\n为了能全力发挥出「胧影」威力，在大赛中拔得头筹，拜托大老师协助千代一同修行，拿下冠军！</size>\n\n<size=26><b>◆参与条件◆</b></size>\n<size=24>完成「迫近的阴影」任务</size>\n\n<size=26><b>◆活动规则◆</b></size>\n<size=24>活动期间，星临者将协助安排源千代进行居合、制敌、返技、心眼四项技能的修行，帮助源千代成功掌握「胧影」、累积出征积分、拿下大赛冠军。\n修行与游历过程中，千代将获得不同机缘，在狩猎时产生不同效果。\n为源千代选择不同的专注方向，解锁不同结局，获取丰厚奖励。</size>\n\n<size=26><b>◆活动奖励◆</b></size>\n<size=24>※在活动中解锁不同结局，即可获得版本特典灵子「今日风平浪静」与秘虹晶奖励。\n※在活动中完成「大赛任务」，即可获得道具奖励及「流光棱片」，「流光棱片」可在「星光商店」中兑换丰厚奖励。</size>",
@@ -111852,7 +111852,7 @@
   {
     "cn": "提升星赐临阶度",
     "jp": "星祝昇臨度をアップ",
-    "vi": "Tăng Cấp Thăng Lâm Tinh Chúc"
+    "vi": "Tăng Bậc Thăng Lâm Tinh Chúc"
   },
   {
     "cn": "可以在「角色」-「星赐」页面提升角色的星赐等级，提高角色的属性加成、提升角色技能等级",
@@ -114232,12 +114232,12 @@
   {
     "cn": "将1名角色的星赐提升至临阶度IV",
     "jp": "キャラクター1体の星祝を昇臨度IVにする",
-    "vi": "Nâng Tinh Chúc của 1 nhân vật lên Cấp Thăng Lâm IV"
+    "vi": "Nâng Tinh Chúc của 1 nhân vật lên Bậc Thăng Lâm IV"
   },
   {
     "cn": "将1名角色的星赐提升至临阶度VIII",
     "jp": "キャラクター1体の星祝を昇臨度VIIIにする",
-    "vi": "Nâng Tinh Chúc của 1 nhân vật lên Thăng Lâm Độ VIII"
+    "vi": "Nâng Tinh Chúc của 1 nhân vật lên Bậc Thăng Lâm VIII"
   },
   {
     "cn": "星赐临阶·五",
@@ -114247,7 +114247,7 @@
   {
     "cn": "将3名角色的星赐提升至临阶度VIII",
     "jp": "キャラクター3体の星祝を昇臨度VIIIにする",
-    "vi": "Nâng Tinh Chúc của 3 nhân vật lên Thăng Lâm Độ VIII"
+    "vi": "Nâng Tinh Chúc của 3 nhân vật lên Bậc Thăng Lâm VIII"
   },
   {
     "cn": "星赐临阶·六",
@@ -114257,7 +114257,7 @@
   {
     "cn": "将1名角色的星赐提升至临阶度XII",
     "jp": "キャラクター1体の星祝を昇臨度XIIにする",
-    "vi": "Nâng Tinh Chúc của 1 nhân vật lên Thăng Lâm Độ XII"
+    "vi": "Nâng Tinh Chúc của 1 nhân vật lên Bậc Thăng Lâm XII"
   },
   {
     "cn": "星赐临阶·七",
@@ -114267,7 +114267,7 @@
   {
     "cn": "将3名角色的星赐提升至临阶度XII",
     "jp": "キャラクター3体の星祝を昇臨度XIIにする",
-    "vi": "Nâng Tinh Chúc của 3 nhân vật lên Thăng Lâm Độ XII"
+    "vi": "Nâng Tinh Chúc của 3 nhân vật lên Bậc Thăng Lâm XII"
   },
   {
     "cn": "星赐临阶·八",
@@ -114277,7 +114277,7 @@
   {
     "cn": "将5名角色的星赐提升至临阶度XII",
     "jp": "キャラクター5体の星祝を昇臨度XIIにする",
-    "vi": "Nâng Tinh Chúc của 5 nhân vật lên Thăng Lâm Độ XII"
+    "vi": "Nâng Tinh Chúc của 5 nhân vật lên Bậc Thăng Lâm XII"
   },
   {
     "cn": "为任意角色穿戴5件装备",
@@ -115812,7 +115812,7 @@
   {
     "cn": "将3名角色的星赐提升至临阶度IV",
     "jp": "キャラクター3体の星祝を昇臨度IVにする",
-    "vi": "Nâng Tinh Chúc của 3 nhân vật lên Cấp Thăng Lâm IV"
+    "vi": "Nâng Tinh Chúc của 3 nhân vật lên Bậc Thăng Lâm IV"
   },
   {
     "cn": "提升灵子等级·二",
@@ -121482,12 +121482,12 @@
   {
     "cn": "载具·神辉圣蒜鸟",
     "jp": "乗りもの・神輝の聖蒜鳥",
-    "vi": "Thú Cưỡi - Thánh Toán Điểu Thần Huy"
+    "vi": "Phương Tiện - Thánh Toán Điểu Thần Huy"
   },
   {
     "cn": "载具·砂糖面团号",
     "jp": "乗りもの・シュガードウ号",
-    "vi": "Thú Cưỡi - Tàu Sugardew"
+    "vi": "Phương Tiện - Tàu Sugardew"
   },
   {
     "cn": "青荫秘苑",
@@ -121647,7 +121647,7 @@
   {
     "cn": "载具",
     "jp": "乗りもの",
-    "vi": "Thú cưỡi"
+    "vi": "Phương tiện"
   },
   {
     "cn": "追忆观测",
@@ -121857,7 +121857,7 @@
   {
     "cn": "载具上新！",
     "jp": "新規乗りもの",
-    "vi": "Thú Cưỡi Mới"
+    "vi": "Phương Tiện Mới"
   },
   {
     "cn": "电锯螳·像素狂想",
@@ -139387,7 +139387,7 @@
   {
     "cn": "传送点",
     "jp": "ワープポイント",
-    "vi": "Điểm Dịch Chuyển"
+    "vi": "Điểm D.Chuyển"
   },
   {
     "cn": "表情包",
@@ -145482,12 +145482,12 @@
   {
     "cn": "水之灵",
     "jp": "水のアウラ",
-    "vi": "Hào Quang Hệ Thủy"
+    "vi": "Hào Quang Thủy"
   },
   {
     "cn": "火之灵",
     "jp": "火のアウラ",
-    "vi": "Hào Quang Hệ Hỏa"
+    "vi": "Hào Quang Hỏa"
   },
   {
     "cn": "风之灵",
@@ -145507,7 +145507,7 @@
   {
     "cn": "冰之灵",
     "jp": "氷のアウラ",
-    "vi": "Hào Quang Hệ Băng"
+    "vi": "Hào Quang Băng"
   },
   {
     "cn": "光之灵",
@@ -181117,7 +181117,7 @@
   {
     "cn": "海尔温领主",
     "jp": "領主ヘルウェン",
-    "vi": "Lãnh Chúa Helwen"
+    "vi": "L.Chúa Helwen"
   },
   {
     "cn": "贵客，在弗利斯玩得开心吗？",
@@ -187187,7 +187187,7 @@
   {
     "cn": "专心的学徒",
     "jp": "熱心な見習い",
-    "vi": "Học Việc Nhiệt Tình"
+    "vi": "Tập Sự Chăm Chỉ"
   },
   {
     "cn": "粉发狐耳的小姑娘？没见过，弗利斯里有打扮这么夸张的人吗？",
@@ -187207,7 +187207,7 @@
   {
     "cn": "敏锐的佣兵",
     "jp": "勘の鋭い傭兵",
-    "vi": "Lính Đánh Thuê Nhạy Bén"
+    "vi": "L.Thuê Nhạy Bén"
   },
   {
     "cn": "粉发狐耳的小姑娘？我刚才有看到她往酒馆的方向走了，你们在找她？",
@@ -187747,7 +187747,7 @@
   {
     "cn": "飞空艇接待员安卡",
     "jp": "飛空船案内係アンカ",
-    "vi": "Hướng Dẫn Viên Phi Thuyền Anka"
+    "vi": "Lễ Tân Anka"
   },
   {
     "cn": "请放心，金麦穗节期间的安保比之前更加严格，一人一票杜绝偷渡！",
@@ -188087,7 +188087,7 @@
   {
     "cn": "罗吉亚帝国士兵",
     "jp": "ロージア帝国兵士",
-    "vi": "Binh sĩ Đế Quốc Rosier"
+    "vi": "Binh sĩ Rosier"
   },
   {
     "cn": "这艘船是帝国的资产，你们无权干涉！",
@@ -188482,7 +188482,7 @@
   {
     "cn": "商人拉文",
     "jp": "行商ラビン",
-    "vi": "Thương Nhân Rabin"
+    "vi": "T.Nhân Rabin"
   },
   {
     "cn": "到那了我跟庄园主说一声，说不定还能给各位搞点外面买不到的美酒。",
@@ -194132,7 +194132,7 @@
   {
     "cn": "大师挑战接待员",
     "jp": "マスターチャレンジ受付",
-    "vi": "Lễ Tân Thử Thách Đại Sư"
+    "vi": "Lễ Tân Đấu Đ.Sư"
   },
   {
     "cn": "欢迎来到奇波对决协会，金穗之家！",
@@ -194197,7 +194197,7 @@
   {
     "cn": "冷静的对决者",
     "jp": "冷静なファイター",
-    "vi": "Đấu Sĩ Điềm Tĩnh"
+    "vi": "Đấu Sĩ Trầm Ổn"
   },
   {
     "cn": "终于来了，挑战者，我已经等待多时啦。",
@@ -194252,7 +194252,7 @@
   {
     "cn": "热情的对决者",
     "jp": "熱血ファイター",
-    "vi": "Đấu Sĩ Nhiệt Huyết"
+    "vi": "Đấu Sĩ Máu Lửa"
   },
   {
     "cn": "看来你已经完成了第一关的挑战。",
@@ -194377,7 +194377,7 @@
   {
     "cn": "罗吉亚帝国学者",
     "jp": "ロージア帝国の学者",
-    "vi": "Học Giả Đế Quốc Rosier"
+    "vi": "Học Giả Rosier"
   },
   {
     "cn": "虽然这里是弗利斯的奇波对决中心…但是也有人把这里叫做「弗利斯农业协会」",
@@ -194422,7 +194422,7 @@
   {
     "cn": "喜爱植物的少女",
     "jp": "植物が好きな少女",
-    "vi": "Thiếu Nữ Yêu Thực Vật"
+    "vi": "Cô Gái Yêu Cây"
   },
   {
     "cn": "金穗之家的奇波基本都是与植物亲近的奇波。",
@@ -194967,7 +194967,7 @@
   {
     "cn": "巡逻士兵",
     "jp": "見回りの兵士",
-    "vi": "Binh sĩ tuần tra"
+    "vi": "Lính Tuần Tra"
   },
   {
     "cn": "夜间宵禁，不得在外徘徊！请速速回营！",
@@ -195007,7 +195007,7 @@
   {
     "cn": "外向的新兵",
     "jp": "外向的な新兵",
-    "vi": "Tân binh hoạt bát"
+    "vi": "Tân binh cởi mở"
   },
   {
     "cn": "哟！这不是今天迟到的那位？可以啊！",
@@ -195022,7 +195022,7 @@
   {
     "cn": "老实的新兵",
     "jp": "真面目な新兵",
-    "vi": "Tân binh nghiêm túc"
+    "vi": "Tân binh N.Túc"
   },
   {
     "cn": "嘿嘿，以后可得仰仗你了。",
@@ -195882,7 +195882,7 @@
   {
     "cn": "罗吉亚帝国雇员",
     "jp": "ロージア帝国の従業員",
-    "vi": "Nhân Viên Đế Quốc Rosier"
+    "vi": "NV Rosier"
   },
   {
     "cn": "出版商？怎么，你们要出书？",
@@ -195897,7 +195897,7 @@
   {
     "cn": "罗吉亚帝国商人",
     "jp": "ロージア帝国の商人",
-    "vi": "Thương Nhân Đế Quốc Rosier"
+    "vi": "T.Nhân Rosier"
   },
   {
     "cn": "雷克斯先生吗？那可是个大忙人。",
@@ -195912,7 +195912,7 @@
   {
     "cn": "罗吉亚帝国信徒",
     "jp": "ロージア帝国の信者",
-    "vi": "Tín Đồ Đế Quốc Rosier"
+    "vi": "Tín Đồ Rosier"
   },
   {
     "cn": "至光在上，你问谁？",
@@ -196237,7 +196237,7 @@
   {
     "cn": "弗利斯客商",
     "jp": "フリスの行商",
-    "vi": "Thương nhân rong ở Fleece"
+    "vi": "T.Nhân ở Fleece"
   },
   {
     "cn": "嗯？问我在这里干什么？",
@@ -196262,7 +196262,7 @@
   {
     "cn": "驻足张望的人",
     "jp": "辺りを見回している者",
-    "vi": "Người đang nhìn quanh"
+    "vi": "Người ngó quanh"
   },
   {
     "cn": "干嘛？",
@@ -196297,7 +196297,7 @@
   {
     "cn": "可疑的客商",
     "jp": "怪しい行商",
-    "vi": "Thương nhân rong khả nghi"
+    "vi": "T.Nhân khả nghi"
   },
   {
     "cn": "唔…还没看到…",
@@ -209892,7 +209892,7 @@
   {
     "cn": "风车管理员",
     "jp": "風車の管理者",
-    "vi": "Người Quản Lý Cối Xay Gió"
+    "vi": "Quản Lý Cối Xay"
   },
   {
     "cn": "有一帮家伙闯入了风车，还把我的奇波都都劫持了！",
@@ -211102,7 +211102,7 @@
   {
     "cn": "拉鲁的霜刃狼",
     "jp": "ラルのフィンヴォルフ",
-    "vi": "Finnwolf của Ral"
+    "vi": "Finnwolf (Ral)"
   },
   {
     "cn": "米砂。",
@@ -211992,7 +211992,7 @@
   {
     "cn": "此处卡拉玛的浓度…唔，不能冒然进入。",
     "jp": "ここのカルマの濃さ……\nうーん、無理に入らないほうがいいのだ。",
-    "vi": "Nồng độ Nghiệp Lực ở đây...\nHừm, tốt nhất là đừng cố xông vào đấy."
+    "vi": "Nghiệp Lực dày, đừng cố vào!"
   },
   {
     "cn": "祭坛中蕴藏的远古记忆，似乎能与之共鸣……",
@@ -212007,7 +212007,7 @@
   {
     "cn": "鸣哇，什么都看不清，进去肯定会迷路的。",
     "jp": "うぅ～なにも見えないぞ。\n入ったら絶対、迷子になっちゃうのだ。",
-    "vi": "Ưư~ Chẳng thấy gì cả.\nBước vào đó chắc chắn sẽ bị lạc mất thôi."
+    "vi": "Chẳng thấy gì, vào là bị lạc!"
   },
   {
     "cn": "星临者从雕像上感受到三种气息，似乎可以从中选择一位星结伙伴。",
@@ -212022,7 +212022,7 @@
   {
     "cn": "咳咳。。雾气变得好浓…我们还是回去吧。",
     "jp": "コホッ……うぅ、霧がすごく濃くなってきた……\n戻ったほうがいいな。",
-    "vi": "Khụ... ư, sương mù ngày càng dày đặc rồi...\nNên quay lại thôi."
+    "vi": "Khụ, sương dày, quay lại thôi"
   },
   {
     "cn": "忒拉拉等人对突然出现的神秘奇波感到很好奇。",
@@ -212037,7 +212037,7 @@
   {
     "cn": "「谨防息灵随意地面钻孔，爱护土壤根系人人有责！如有发现，请及时清除。」",
     "jp": "「アウラが好き勝手に穴を掘るのを止めなければ。\nこの地の土と根を守る責任は、みなさんにあります！\n発見次第、すみやかに排除を」",
-    "vi": "\"Phải ngăn chặn lũ Linh Khí đào bới lung tung mới được.\nTrách nhiệm bảo vệ đất đai và rễ cây nơi này thuộc về tất cả mọi người!\nHễ phát hiện ra, hãy lập tức xử lý ngay.\""
+    "vi": "Linh Khí đào hố là diệt ngay!"
   },
   {
     "cn": "星临者因狼神雕像昏迷了过去，被璐璐卡用人工呼吸救起……",
@@ -212117,7 +212117,7 @@
   {
     "cn": "咳咳…雾气变得好浓…我们还是回去吧。",
     "jp": "コホッ……うぅ、霧がすごく濃くなってきた……\n戻ったほうがいいな。",
-    "vi": "Khụ... ư, sương mù ngày càng dày đặc rồi...\nNên quay lại thôi."
+    "vi": "Khụ, sương dày, quay lại thôi"
   },
   {
     "cn": "头好晕…这些飘散出来的孢子有毒…",
@@ -212807,7 +212807,7 @@
   {
     "cn": "古代兽人幻影",
     "jp": "古代獣人の幻影",
-    "vi": "Ảo ảnh Thú Nhân cổ đại"
+    "vi": "Ảo ảnh Thú Nhân"
   },
   {
     "cn": "伤口…还疼吗？",
@@ -228472,7 +228472,7 @@
   {
     "cn": "货商",
     "jp": "行商",
-    "vi": "Thương nhân rong"
+    "vi": "Lái Buôn Dạo"
   },
   {
     "cn": "你胡说什么？我的驮驮龙都好好的，你少管闲事。",
@@ -231492,7 +231492,7 @@
   {
     "cn": "是九尾大狐仙！您是来指点我的吗？",
     "jp": "九尾の神仙狐！うちを導きに来てくれたの？",
-    "vi": "Cửu Vĩ Thần Tiên Hồ! Ngài đến để chỉ dẫn cho tôi sao?"
+    "vi": "Cửu Vĩ Đại Tiên Hồ! Ngài đến để chỉ dẫn cho tôi sao?"
   },
   {
     "cn": "世间因缘，玄妙莫测。你自以为看得见众生的「缘」，其实不过是执念生出的幻象。",
@@ -231512,12 +231512,12 @@
   {
     "cn": "哪怕…哪怕你是九尾的大狐仙，只要做出了破坏因缘的事，我也一样要阻止！",
     "jp": "たとえ……たとえあんたが九尾の神仙狐であっても、\nみんなの因縁を壊すなら、うちが止めるよ！",
-    "vi": "Cho dù... cho dù ngươi có là Cửu Vĩ Thần Tiên Hồ đi nữa,\nnếu ngươi phá hoại nhân duyên của mọi người, ta nhất định sẽ ngăn ngươi lại!"
+    "vi": "Cho dù... cho dù ngươi có là Cửu Vĩ Đại Tiên Hồ đi nữa,\nnếu ngươi phá hoại nhân duyên của mọi người, ta nhất định sẽ ngăn ngươi lại!"
   },
   {
     "cn": "我…真的做到了？！少侠！我打败了破坏「缘」的大狐仙！",
     "jp": "ほ……ほんとにやったの！？\nうち、あの『縁』を壊した神仙狐を倒したよ！",
-    "vi": "T-Thật sự làm được rồi sao!?\nMình vừa đánh bại vị Thần Tiên Hồ phá hoại \"Duyên\" kia đấy!"
+    "vi": "T-Thật sự làm được rồi sao!?\nMình vừa đánh bại vị Đại Tiên Hồ phá hoại \"Duyên\" kia đấy!"
   },
   {
     "cn": "不愧是小玉小姐。",
@@ -231552,7 +231552,7 @@
   {
     "cn": "打败了大狐妖、还能吃到美食，今天一定是幸运日——啊！痛痛痛——",
     "jp": "神仙狐を倒して、おいしいものまで！\n今日は間違いなくラッキーデーーあっ！いたたた――",
-    "vi": "Vừa đánh bại Thần Tiên Hồ, lại vừa được ăn ngon!\nHôm nay đúng là ngày may mắn của... Á! Đau quá đi mất..."
+    "vi": "Vừa đánh bại Đại Tiên Hồ, lại vừa được ăn ngon!\nHôm nay đúng là ngày may mắn của... Á! Đau quá đi mất..."
   },
   {
     "cn": "是桃花笺！一定是婆婆来信夸我了~",
@@ -233377,7 +233377,7 @@
   {
     "cn": "我可是…将来会成为守护一方缘分的大狐仙！",
     "jp": "うちは……将来、ひとつの土地の縁を守る神仙狐になるんだよ！",
-    "vi": "Ta... sau này sẽ trở thành Thần Tiên Hồ bảo vệ duyên phận cho cả một vùng đất đấy!"
+    "vi": "Ta... sau này sẽ trở thành Đại Tiên Hồ bảo vệ duyên phận cho cả một vùng đất đấy!"
   },
   {
     "cn": "我怎么会被——「你所扭曲的缘」——",
@@ -235157,7 +235157,7 @@
   {
     "cn": "伊冬游客",
     "jp": "イトーンの観光客",
-    "vi": "Du khách từ Iton"
+    "vi": "Du Khách Iton"
   },
   {
     "cn": "你好，可以给我一张展会的宣传单吗？",
@@ -243527,7 +243527,7 @@
   {
     "cn": "有什么关系嘛！人家本来就是要给狐仙大人的！我不也是未来的大狐仙么～",
     "jp": "い、いいでしょ！もともと仙狐へのお供えだったんだし！\nうちだって将来は神仙狐になるんだもん。",
-    "vi": "Th-Thì có sao đâu chứ! Vốn dĩ đó là đồ cúng cho Tiên Hồ mà!\nTương lai mình cũng sẽ trở thành Thần Tiên Hồ cơ đấy."
+    "vi": "Th-Thì có sao đâu chứ! Vốn dĩ đó là đồ cúng cho Tiên Hồ mà!\nTương lai mình cũng sẽ trở thành Đại Tiên Hồ cơ đấy."
   },
   {
     "cn": "哎哟， {playerName}你不要打岔，先听我讲完嘛！",
@@ -246497,7 +246497,7 @@
   {
     "cn": "小玉小姐已经成为了法力非凡的大狐仙，就连穿越时间都能做到了呢！",
     "jp": "小玉はもう並外れた法力を持つ神仙狐！\n時空を超えることすら、できるようになったんだから！",
-    "vi": "Xiaoyu giờ đã là vị Thần Tiên Hồ mang pháp lực phi phàm rồi!\nĐến cả vượt qua thời không cũng làm được luôn kia mà!"
+    "vi": "Xiaoyu giờ đã là vị Đại Tiên Hồ mang pháp lực phi phàm rồi!\nĐến cả vượt qua thời không cũng làm được luôn kia mà!"
   },
   {
     "cn": "哎呀！少侠你又拿我打趣！",
@@ -246682,7 +246682,7 @@
   {
     "cn": "没错～狐人族修为越高尾巴也就越多！用不了多久我也会和姐姐一样，成为九尾大狐仙呢！",
     "jp": "そうそう、妖狐は法力が高まれば高まるほど、しっぽの本数が増えるの！\nそのうちお姉ちゃんみたいに、九尾の神仙狐になるんだから！",
-    "vi": "Đúng thế, Yêu Hồ càng có pháp lực cao thâm thì số đuôi lại càng nhiều!\nRồi một ngày nào đó mình cũng sẽ trở thành Thần Tiên Hồ chín đuôi giống chị gái thôi!"
+    "vi": "Đúng thế, Yêu Hồ càng có pháp lực cao thâm thì số đuôi lại càng nhiều!\nRồi một ngày nào đó mình cũng sẽ trở thành Đại Tiên Hồ chín đuôi giống chị gái thôi!"
   },
   {
     "cn": "嘻嘻～这一切都是少侠你的功劳！",
@@ -247522,7 +247522,7 @@
   {
     "cn": "什么时候，哪来的…",
     "jp": "いつ、どこで、どうしてそんな称号が？\n聞いたことないんだけど。",
-    "vi": "Danh hiệu đó có từ bao giờ, ở đâu ra thế?\nMình chưa từng nghe qua luôn đấy."
+    "vi": "Từ đâu ra thế? Chưa nghe qua."
   },
   {
     "cn": "怎么？不喜欢吗？这可是我刚才费尽心机才想到的称号。",
@@ -270002,7 +270002,7 @@
   {
     "cn": "理性的羽长老",
     "jp": "理性的な翼人長老",
-    "vi": "Trưởng lão Dực Nhân lý trí"
+    "vi": "Tr.Lão lý trí"
   },
   {
     "cn": "扎哈长老，我认同你身为翼人的骄傲，但眼下族群的存亡已经危在旦夕，就连出生的孩子都已饥肠辘辘。",
@@ -270032,7 +270032,7 @@
   {
     "cn": "保守的羽长老",
     "jp": "保守的な翼人長老",
-    "vi": "Trưởng lão Dực Nhân bảo thủ"
+    "vi": "Tr.Lão bảo thủ"
   },
   {
     "cn": "我支持扎哈长老，我们和夏露露的世仇哪有那么容易化解。",
@@ -284512,7 +284512,7 @@
   {
     "cn": "进化教派司教",
     "jp": "進化教団司教",
-    "vi": "Giám Mục Giáo Đoàn Tiến Hóa"
+    "vi": "Giám Mục G.Đoàn"
   },
   {
     "cn": "呵呵，谁会乖乖把底牌放在明面上。",
@@ -296797,7 +296797,7 @@
   {
     "cn": "嘿嘿，没那么厉害啦，我也只是初出茅庐，我们涂山一族还有位姐姐只要看一眼就能悉知「缘」的因果，那才叫神乎其技呢！",
     "jp": "えへへ、それほどでも。うちはまだまだ修行中の身！\n塗山のお姉ちゃんなんて、ひと目で因果の果てまで見通しちゃうんだから。\nあれこそ神仙狐の術だよ！",
-    "vi": "Hì hì, có gì đâu. Mình vẫn còn đang trong quá trình tu luyện thôi!\nChị gái ở tộc Tushan nhà mình mới đỉnh cơ, chỉ cần liếc mắt một cái là nhìn thấu tận cùng nhân quả luôn.\nĐó mới đúng là pháp thuật của Thần Tiên Hồ!"
+    "vi": "Hì hì, có gì đâu. Mình vẫn còn đang trong quá trình tu luyện thôi!\nChị gái ở tộc Tushan nhà mình mới đỉnh cơ, chỉ cần liếc mắt một cái là nhìn thấu tận cùng nhân quả luôn.\nĐó mới đúng là pháp thuật của Đại Tiên Hồ!"
   },
   {
     "cn": "不过，倒是这位少侠居然能得知这井中玉镯的所在，看来也是身怀绝技呢~",
@@ -312382,7 +312382,7 @@
   {
     "cn": "赤蝎团干部",
     "jp": "赤蠍団の幹部",
-    "vi": "Cán Bộ Băng Bọ Cạp Đỏ"
+    "vi": "C.Bộ Bọ Cạp Đỏ"
   },
   {
     "cn": "终归是，恶人自有恶人磨吗…",
@@ -312757,7 +312757,7 @@
   {
     "cn": "谄媚的跟班",
     "jp": "媚びる手下",
-    "vi": "Tên Tay Sai Nịnh Nọt"
+    "vi": "Tay Sai Nịnh Bợ"
   },
   {
     "cn": "阁下，我们现在该怎么办…",
@@ -312817,7 +312817,7 @@
   {
     "cn": "弗利斯警卫",
     "jp": "フリスの憲兵",
-    "vi": "Hiến Binh Fleece"
+    "vi": "Vệ Binh Fleece"
   },
   {
     "cn": "到此为止了。",
@@ -322467,7 +322467,7 @@
   {
     "cn": "载具轮盘",
     "jp": "乗りものホイール",
-    "vi": "Vòng Chọn Thú Cưỡi"
+    "vi": "Vòng Chọn Phương Tiện"
   },
   {
     "cn": "修改家园名称",
@@ -340047,7 +340047,7 @@
   {
     "cn": "陆行载具",
     "jp": "陸上乗りもの",
-    "vi": "Thú Cưỡi Mặt Đất"
+    "vi": "Phương Tiện Mặt Đất"
   },
   {
     "cn": "三个小伙伴，轻飘飘飞起来。和可爱的奇波一起，在天空中遨游，与云朵来一场轻飘飘的美妙邂逅。",
@@ -340062,7 +340062,7 @@
   {
     "cn": "滑翔载具",
     "jp": "滑空乗りもの",
-    "vi": "Thú Cưỡi Lượn"
+    "vi": "Phương Tiện Lượn"
   },
   {
     "cn": "砂糖面团号",
@@ -340082,7 +340082,7 @@
   {
     "cn": "飞行载具",
     "jp": "飛行乗りもの",
-    "vi": "Thú Cưỡi Bay"
+    "vi": "Phương Tiện Bay"
   },
   {
     "cn": "蹦蹦冒险者",
@@ -340632,7 +340632,7 @@
   {
     "cn": "该奇波处于出战中状态，不可放生",
     "jp": "このキボは出撃中のため、お別れできません。",
-    "vi": "Kibo này đang xuất trận nên không thể thả đi."
+    "vi": "Kibo này đang xuất trận nên không thể chia tay."
   },
   {
     "cn": "0{0}",
@@ -340772,7 +340772,7 @@
   {
     "cn": "该奇波为闪光星彩奇波，是否要选择放生？",
     "jp": "このキボは輝く星彩キボです。本当にお別れしてもよろしいですか？",
-    "vi": "Đây là Kibo Shiny Cosmos. Bạn có chắc chắn muốn thả đi không?"
+    "vi": "Đây là Kibo Shiny Cosmos. Bạn có chắc chắn muốn chia tay không?"
   },
   {
     "cn": "增加",
@@ -343742,7 +343742,7 @@
   {
     "cn": "尚无该类型载具",
     "jp": "この種類の乗りものは所持していません。",
-    "vi": "Bạn không sở hữu loại thú cưỡi này."
+    "vi": "Bạn không sở hữu loại phương tiện này."
   },
   {
     "cn": "快追上寒悠悠！",
@@ -344557,7 +344557,7 @@
   {
     "cn": "今日奇波放生额外奖励已达上限，确认要放生吗？",
     "jp": "本日のキボのお別れ追加報酬が上限に達しました。本当にお別れしますか？",
-    "vi": "Phần thưởng thêm khi thả Kibo hôm nay đã đạt giới hạn. Bạn có chắc chắn muốn thả đi không?"
+    "vi": "Phần thưởng thêm khi chia tay Kibo hôm nay đã đạt giới hạn. Bạn có chắc chắn muốn chia tay không?"
   },
   {
     "cn": "战斗中无法消耗该装备生产配方",
@@ -344762,7 +344762,7 @@
   {
     "cn": "[选项]",
     "jp": "[オプション]",
-    "vi": "[Tùy Chọn]"
+    "vi": "[Lựa chọn]"
   },
   {
     "cn": "是否前往商城，获取更多星虹？",
@@ -346007,7 +346007,7 @@
   {
     "cn": "<临阶度{0}>",
     "jp": "<昇臨度{0}>",
-    "vi": "<Cấp Thăng Lâm {0}>"
+    "vi": "<Bậc Thăng Lâm {0}>"
   },
   {
     "cn": "语音包下载",
@@ -347067,7 +347067,7 @@
   {
     "cn": "临阶等级",
     "jp": "昇臨レベル",
-    "vi": "Cấp Thăng Lâm"
+    "vi": "Bậc Thăng Lâm"
   },
   {
     "cn": "星结卡加成",
@@ -347637,7 +347637,7 @@
   {
     "cn": "临阶度",
     "jp": "昇臨度",
-    "vi": "Độ Thăng Lâm"
+    "vi": "Bậc Thăng Lâm"
   },
   {
     "cn": "日志上传成功",
@@ -347767,7 +347767,7 @@
   {
     "cn": "尚未拥有该载具",
     "jp": "この乗りものはまだ所持していません。",
-    "vi": "Bạn chưa sở hữu thú cưỡi này."
+    "vi": "Bạn chưa sở hữu phương tiện này."
   },
   {
     "cn": "修复石柱",
@@ -350592,7 +350592,7 @@
   {
     "cn": "更改食材",
     "jp": "食材変更",
-    "vi": "Đổi nguyên liệu"
+    "vi": "Đổi thực phẩm"
   },
   {
     "cn": "尚未达成",
@@ -353442,7 +353442,7 @@
   {
     "cn": "前往载具轮盘",
     "jp": "乗りものホイールを開く",
-    "vi": "Mở Vòng Chọn Thú Cưỡi"
+    "vi": "Mở Vòng Chọn Phương Tiện"
   },
   {
     "cn": "360秒内完成挑战",
@@ -356362,7 +356362,7 @@
   {
     "cn": "临阶度提升奖励",
     "jp": "昇臨度上昇報酬",
-    "vi": "Thưởng Tiến Độ Thăng Lâm"
+    "vi": "Thưởng Tăng Bậc Thăng Lâm"
   },
   {
     "cn": "{0}B",
@@ -356997,7 +356997,7 @@
   {
     "cn": "载具使用中",
     "jp": "乗りものを使用中",
-    "vi": "Đang dùng thú cưỡi"
+    "vi": "Đang dùng phương tiện"
   },
   {
     "cn": "无法切换到力竭角色",
@@ -357932,7 +357932,7 @@
   {
     "cn": "卸下载具",
     "jp": "乗りものを外す",
-    "vi": "Gỡ Thú Cưỡi"
+    "vi": "Gỡ Phương Tiện"
   },
   {
     "cn": "资源不足",
@@ -363162,7 +363162,7 @@
   {
     "cn": "商人",
     "jp": "行商",
-    "vi": "Thương nhân rong"
+    "vi": "Lái Buôn Dạo"
   },
   {
     "cn": "任务NPC",
@@ -364287,7 +364287,7 @@
   {
     "cn": "星脉之涡",
     "jp": "星脈の渦",
-    "vi": "Vòng Xoáy Tinh Mạch"
+    "vi": "Xoáy Tinh Mạch"
   },
   {
     "cn": "钓鱼点",
@@ -364297,22 +364297,22 @@
   {
     "cn": "传送阵",
     "jp": "転送ポイント",
-    "vi": "Điểm Dịch Chuyển"
+    "vi": "Điểm D.Chuyển"
   },
   {
     "cn": "传送装置",
     "jp": "転送装置",
-    "vi": "Thiết Bị Dịch Chuyển"
+    "vi": "Máy Dịch Chuyển"
   },
   {
     "cn": "龙人遗迹门",
     "jp": "竜人遺跡の扉",
-    "vi": "Cánh Cửa Di Tích Long Nhân"
+    "vi": "Cửa Di Tích"
   },
   {
     "cn": "怀表",
     "jp": "懐中時計",
-    "vi": "Đồng Hồ Quả Quýt"
+    "vi": "Đồng Hồ Bỏ Túi"
   },
   {
     "cn": "夜冥菇",
@@ -364322,22 +364322,22 @@
   {
     "cn": "风帆残骸",
     "jp": "飛空船の帆の残骸",
-    "vi": "Mảnh Cánh Buồm Phi Thuyền"
+    "vi": "Mảnh Cánh Buồm"
   },
   {
     "cn": "警惕嘟噜告示牌",
     "jp": "『ドゥルに注意』の看板",
-    "vi": "Biển Báo \"Coi Chừng Duru\""
+    "vi": "Biển Chú Ý Duru"
   },
   {
     "cn": "弗利斯告示牌",
     "jp": "フリスの掲示板",
-    "vi": "Bảng Thông Báo Fleece"
+    "vi": "Bảng Tin Fleece"
   },
   {
     "cn": "纤羽叶风车塔",
     "jp": "フェザーリーフ風車塔",
-    "vi": "Tháp Cối Xay Gió Lá Lông Vũ"
+    "vi": "Tháp Lá Lông Vũ"
   },
   {
     "cn": "菜鸡之神",
@@ -364392,7 +364392,7 @@
   {
     "cn": "被招揽的观众",
     "jp": "集められた観客",
-    "vi": "Khán Giả Được Tập Hợp"
+    "vi": "Khán Giả Tụ Họp"
   },
   {
     "cn": "小不点",
@@ -364462,7 +364462,7 @@
   {
     "cn": "埋地里的苗鸡",
     "jp": "地面に埋まったキャベッコ",
-    "vi": "Cabbecco Bị Chôn Dưới Đất"
+    "vi": "Cabbecco Bị Vùi"
   },
   {
     "cn": "栅栏",
@@ -364472,7 +364472,7 @@
   {
     "cn": "果园门",
     "jp": "果樹園の入口",
-    "vi": "Lối Vào Vườn Cây Ăn Quả"
+    "vi": "Cổng Vườn Quả"
   },
   {
     "cn": "石头",
@@ -364512,7 +364512,7 @@
   {
     "cn": "汲源塔",
     "jp": "カルマドレイナー",
-    "vi": "Thiết Bị Hút Nghiệp Lực"
+    "vi": "Máy Hút N.Lực"
   },
   {
     "cn": "黑烟",
@@ -364522,7 +364522,7 @@
   {
     "cn": "仪式篝火",
     "jp": "儀式用のかがり火",
-    "vi": "Lửa Trại Nghi Lễ"
+    "vi": "Lửa Trại N.Lễ"
   },
   {
     "cn": "仪式武器",
@@ -364532,12 +364532,12 @@
   {
     "cn": "园艺展",
     "jp": "園芸展",
-    "vi": "Triển Lãm Làm Vườn"
+    "vi": "T.Lãm Làm Vườn"
   },
   {
     "cn": "星辉种子",
     "jp": "星輝の種",
-    "vi": "Hạt Giống Tinh Huy"
+    "vi": "Hạt Tinh Huy"
   },
   {
     "cn": "矿车",
@@ -364547,7 +364547,7 @@
   {
     "cn": "房屋拍卖牌子",
     "jp": "住宅オークションの看板",
-    "vi": "Biển Báo Đấu Giá Nhà Ở"
+    "vi": "Biển Đ.Giá Nhà"
   },
   {
     "cn": "恩赞石",
@@ -364567,7 +364567,7 @@
   {
     "cn": "龙人调查物",
     "jp": "竜人の調査物",
-    "vi": "Vật Phẩm Khảo Sát Long Nhân"
+    "vi": "Vật Khảo Sát"
   },
   {
     "cn": "金属碎片1",
@@ -364587,22 +364587,22 @@
   {
     "cn": "琪琪雅的目绒兔",
     "jp": "チルルのメロウミー",
-    "vi": "Mellowmi của Chiruru"
+    "vi": "Thỏ của Chiruru"
   },
   {
     "cn": "盗猎团员",
     "jp": "密猟団のメンバー",
-    "vi": "Thành Viên Băng Săn Trộm"
+    "vi": "Kẻ Săn Trộm"
   },
   {
     "cn": "盗猎团长",
     "jp": "密猟団の首領",
-    "vi": "Thủ Lĩnh Băng Săn Trộm"
+    "vi": "Trùm Săn Trộm"
   },
   {
     "cn": "穿新衣的秋日守望者",
     "jp": "新しい服のオータミット",
-    "vi": "Autummit Mặc Đồ Mới"
+    "vi": "Autummit Đồ Mới"
   },
   {
     "cn": "宝箱怪-银",
@@ -364622,7 +364622,7 @@
   {
     "cn": "羽长老扎哈",
     "jp": "翼人長老ザッハ",
-    "vi": "Trưởng Lão Dực Nhân Zahha"
+    "vi": "Tr.Lão Zahha"
   },
   {
     "cn": "银质宝箱 宝箱怪_弗利斯",
@@ -364642,12 +364642,12 @@
   {
     "cn": "奇特的恩赞奇波蛋",
     "jp": "独特な恩恵のキボのタマゴ",
-    "vi": "Trứng Kibo Ân Huệ Độc Đáo"
+    "vi": "Trứng Ân Huệ Lạ"
   },
   {
     "cn": "奇特的丰壤奇波蛋",
     "jp": "独特な豊穣のキボのタマゴ",
-    "vi": "Trứng Kibo Trù Phú Độc Đáo"
+    "vi": "Trứng T.Phú Lạ"
   },
   {
     "cn": "普通奇波蛋-苗鸡",
@@ -364897,7 +364897,7 @@
   {
     "cn": "神秘奇波蛋",
     "jp": "謎のキボのタマゴ",
-    "vi": "Trứng Kibo Bí Ẩn"
+    "vi": "Trứng Kibo B.Ẩn"
   },
   {
     "cn": "普通奇波蛋-火",
@@ -364997,7 +364997,7 @@
   {
     "cn": "悬浮水晶",
     "jp": "浮かんだ水晶",
-    "vi": "Tinh Thể Lơ Lửng"
+    "vi": "Pha Lê Lơ Lửng"
   },
   {
     "cn": "流水神龛",
@@ -365007,7 +365007,7 @@
   {
     "cn": "烛台景观",
     "jp": "燭台の景観",
-    "vi": "Cảnh Quan Chân Nến"
+    "vi": "C.Quan Chân Nến"
   },
   {
     "cn": "毒雾喷壶",
@@ -365037,27 +365037,27 @@
   {
     "cn": "碎裂雕像",
     "jp": "砕けた彫像",
-    "vi": "Bức Tượng Vỡ Vụn"
+    "vi": "Tượng Vỡ Vụn"
   },
   {
     "cn": "蒙尘石像",
     "jp": "埃をまとう石像",
-    "vi": "Tượng Đá Phủ Bụi"
+    "vi": "Tượng Đá P.Bụi"
   },
   {
     "cn": "菜鸡喷泉",
     "jp": "キャバードの噴水",
-    "vi": "Đài Phun Nước Cabbird"
+    "vi": "Hồ Phun Cabbird"
   },
   {
     "cn": "石壶嫩苗",
     "jp": "石の壺の若芽",
-    "vi": "Chồi Non Trong Chậu Đá"
+    "vi": "Mầm Non Chậu Đá"
   },
   {
     "cn": "传送石门",
     "jp": "転送用の石門",
-    "vi": "Cổng Đá Dịch Chuyển"
+    "vi": "Cửa Đá D.Chuyển"
   },
   {
     "cn": "风铃草",
@@ -365067,7 +365067,7 @@
   {
     "cn": "埋入土的息灵",
     "jp": "土に埋まったアウラ",
-    "vi": "Linh Khí Bị Chôn Vùi"
+    "vi": "L.Khí Chôn Vùi"
   },
   {
     "cn": "石堆息灵",
@@ -365087,22 +365087,22 @@
   {
     "cn": "光点群息灵",
     "jp": "光群のアウラ",
-    "vi": "Linh Khí Đàn Sáng"
+    "vi": "L.Khí Đàn Sáng"
   },
   {
     "cn": "乌云息灵",
     "jp": "黒雲のアウラ",
-    "vi": "Linh Khí Mây Đen"
+    "vi": "Linh Khí Ô Vân"
   },
   {
     "cn": "火息灵",
     "jp": "火のアウラ",
-    "vi": "Hào Quang Hệ Hỏa"
+    "vi": "Hào Quang Hỏa"
   },
   {
     "cn": "冰息灵",
     "jp": "氷のアウラ",
-    "vi": "Hào Quang Hệ Băng"
+    "vi": "Hào Quang Băng"
   },
   {
     "cn": "路灯",
@@ -365112,17 +365112,17 @@
   {
     "cn": "猴头黄水晶",
     "jp": "猿頭の黄水晶",
-    "vi": "Hoàng Tinh Thể Đầu Khỉ"
+    "vi": "Đá Vàng Đầu Khỉ"
   },
   {
     "cn": "水息灵家",
     "jp": "水のアウラの家",
-    "vi": "Nhà Của Linh Khí Nước"
+    "vi": "Nhà L.Khí Nước"
   },
   {
     "cn": "水息灵",
     "jp": "水のアウラ",
-    "vi": "Hào Quang Hệ Thủy"
+    "vi": "Hào Quang Thủy"
   },
   {
     "cn": "雨披乌咪",
@@ -365317,7 +365317,7 @@
   {
     "cn": "庄园管家里查德",
     "jp": "農園管理者リチャード",
-    "vi": "Quản Lý Nông Trại Richard"
+    "vi": "Q.Lý Richard"
   },
   {
     "cn": "学徒奥利弗",
@@ -365347,7 +365347,7 @@
   {
     "cn": "神秘的龙女子",
     "jp": "謎めいた竜人の女",
-    "vi": "Người Phụ Nữ Long Nhân Bí Ẩn"
+    "vi": "Long Nữ Bí Ẩn"
   },
   {
     "cn": "埃尔芒",
@@ -365362,7 +365362,7 @@
   {
     "cn": "矿场警卫",
     "jp": "採鉱場の警備員",
-    "vi": "Lính Gác Mỏ Quặng"
+    "vi": "Lính Gác Mỏ"
   },
   {
     "cn": "琪琪妮",
@@ -365512,12 +365512,12 @@
   {
     "cn": "赤蝎团队长",
     "jp": "赤蠍団の隊長",
-    "vi": "Đội Trưởng Băng Bọ Cạp Đỏ"
+    "vi": "Đội Tr.B.Cạp Đỏ"
   },
   {
     "cn": "狂刃小队成员",
     "jp": "狂刃小隊メンバー",
-    "vi": "Thành Viên Tiểu Đội Cuồng Đao"
+    "vi": "Lính Cuồng Đao"
   },
   {
     "cn": "强霸小队成员",
@@ -365537,12 +365537,12 @@
   {
     "cn": "奇怪的路人",
     "jp": "奇妙な通行人",
-    "vi": "Người Qua Đường Kỳ Lạ"
+    "vi": "Ng.Qua Đường Lạ"
   },
   {
     "cn": "食品店客人",
     "jp": "食料品店の客",
-    "vi": "Khách Tiệm Thực Phẩm"
+    "vi": "Khách Mua Đồ Ăn"
   },
   {
     "cn": "霍伦的跟班",
@@ -365582,22 +365582,22 @@
   {
     "cn": "镇民老人",
     "jp": "町の老人",
-    "vi": "Ông Lão Trong Thị Trấn"
+    "vi": "Ông Lão T.Trấn"
   },
   {
     "cn": "镇民青年",
     "jp": "町の青年",
-    "vi": "Thanh Niên Trong Thị Trấn"
+    "vi": "T.Niên Thị Trấn"
   },
   {
     "cn": "镇民小孩",
     "jp": "町の子ども",
-    "vi": "Trẻ Em Trong Thị Trấn"
+    "vi": "Trẻ Em Thị Trấn"
   },
   {
     "cn": "神秘粮卖家",
     "jp": "謎の食糧商人",
-    "vi": "Thương Nhân Lương Thực Bí Ẩn"
+    "vi": "TN L.Thực Bí Ẩn"
   },
   {
     "cn": "波妮",
@@ -365607,7 +365607,7 @@
   {
     "cn": "玩具店老板",
     "jp": "おもちゃ屋の店主",
-    "vi": "Chủ Tiệm Đồ Chơi"
+    "vi": "Chủ Tiệm Đ.Chơi"
   },
   {
     "cn": "伊露涅",
@@ -365622,12 +365622,12 @@
   {
     "cn": "斯文的旅客",
     "jp": "上品な旅客",
-    "vi": "Lữ Khách Tao Nhã"
+    "vi": "Lữ Khách T.Nhã"
   },
   {
     "cn": "严肃的旅客",
     "jp": "厳格な旅客",
-    "vi": "Lữ Khách Nghiêm Khắc"
+    "vi": "Lữ Khách N.Khắc"
   },
   {
     "cn": "局促的旅客",
@@ -365647,12 +365647,12 @@
   {
     "cn": "高等精灵随从",
     "jp": "ハイエルフの従者",
-    "vi": "Tùy Tùng Tộc High Elf"
+    "vi": "Tùy Tùng H.Elf"
   },
   {
     "cn": "交易所职员",
     "jp": "交易所の職員",
-    "vi": "Nhân Viên Trạm Giao Dịch"
+    "vi": "NV Giao Dịch"
   },
   {
     "cn": "寻宝人",
@@ -365662,7 +365662,7 @@
   {
     "cn": "帕米族商人",
     "jp": "パミーの行商",
-    "vi": "Thương Nhân Rong Pammy"
+    "vi": "T.Nhân Pammy"
   },
   {
     "cn": "帕米",
@@ -365732,22 +365732,22 @@
   {
     "cn": "神秘的龙人女子",
     "jp": "謎めいた竜人の女",
-    "vi": "Người Phụ Nữ Long Nhân Bí Ẩn"
+    "vi": "Long Nữ Bí Ẩn"
   },
   {
     "cn": "义工",
     "jp": "ボランティア",
-    "vi": "Tình Nguyện Viên"
+    "vi": "T.Nguyện Viên"
   },
   {
     "cn": "监工",
     "jp": "現場監督",
-    "vi": "Quản Đốc Công Trường"
+    "vi": "Đốc Công"
   },
   {
     "cn": "宅邸女仆",
     "jp": "邸宅のメイド",
-    "vi": "Hầu Gái Dinh Thự"
+    "vi": "Nữ Hầu Dinh Thự"
   },
   {
     "cn": "劳工",
@@ -365757,7 +365757,7 @@
   {
     "cn": "罗吉亚客商",
     "jp": "ロージアの客商",
-    "vi": "Thương Khách Rosier"
+    "vi": "T.Khách Rosier"
   },
   {
     "cn": "梅尔",
@@ -365767,12 +365767,12 @@
   {
     "cn": "充满怨气的大人",
     "jp": "怨念に満ちた大人",
-    "vi": "Người Lớn Đầy Oán Niệm"
+    "vi": "Ng.Lớn Oán Niệm"
   },
   {
     "cn": "充满怨气的小孩",
     "jp": "怨念に満ちた子ども",
-    "vi": "Đứa Trẻ Đầy Oán Niệm"
+    "vi": "Bé Đầy Oán Niệm"
   },
   {
     "cn": "怨鬼面具",
@@ -365782,12 +365782,12 @@
   {
     "cn": "充满怨气的赤蝎团",
     "jp": "怨念に満ちた赤蠍団",
-    "vi": "Băng Bọ Cạp Đỏ Đầy Oán Niệm"
+    "vi": "B.Cạp Đỏ O.Niệm"
   },
   {
     "cn": "赤蝎团小弟",
     "jp": "赤蠍団の子分",
-    "vi": "Tay Sai Băng Bọ Cạp Đỏ"
+    "vi": "T.Sai Bọ Cạp Đỏ"
   },
   {
     "cn": "看热闹的居民",
@@ -365797,12 +365797,12 @@
   {
     "cn": "强壮的赤蝎团小弟",
     "jp": "タフな赤蠍団の子分",
-    "vi": "Tay Sai Băng Bọ Cạp Đỏ Lì Đòn"
+    "vi": "B.Cạp Đỏ Lì Đòn"
   },
   {
     "cn": "敏捷的赤蝎团小弟",
     "jp": "素早い赤蠍団の子分",
-    "vi": "Tay Sai Băng Bọ Cạp Đỏ Nhanh Nhẹn"
+    "vi": "B.Cạp Đỏ Nhanh"
   },
   {
     "cn": "浪人",
@@ -365812,12 +365812,12 @@
   {
     "cn": "雇佣兵大哥",
     "jp": "傭兵の兄貴分",
-    "vi": "Đàn Anh Lính Đánh Thuê"
+    "vi": "Đàn Anh L.Thuê"
   },
   {
     "cn": "雇佣兵小弟",
     "jp": "傭兵の弟分",
-    "vi": "Đàn Em Lính Đánh Thuê"
+    "vi": "Đàn Em L.Thuê"
   },
   {
     "cn": "草卷底座",
@@ -365827,7 +365827,7 @@
   {
     "cn": "元素漩涡",
     "jp": "元素の渦",
-    "vi": "Vòng Xoáy Nguyên Tố"
+    "vi": "Xoáy Nguyên Tố"
   },
   {
     "cn": "杰诺拉",
@@ -365907,22 +365907,22 @@
   {
     "cn": "风化的尘石",
     "jp": "風化した片塵石",
-    "vi": "Đá Phiến Trần Phong Hóa"
+    "vi": "Đá P.Trần P.Hóa"
   },
   {
     "cn": "风化的风铜矿",
     "jp": "風化した風銅鉱",
-    "vi": "Quặng Phong Đồng Phong Hóa"
+    "vi": "Q.P.Đồng P.Hóa"
   },
   {
     "cn": "风化的星辉矿",
     "jp": "風化した星輝鉱",
-    "vi": "Quặng Tinh Huy Phong Hóa"
+    "vi": "Q.T.Huy P.Hóa"
   },
   {
     "cn": "风化的星辉矿脉",
     "jp": "風化した星輝鉱脈",
-    "vi": "Mạch Quặng Tinh Huy Phong Hóa"
+    "vi": "M.Q T.Huy P.Hóa"
   },
   {
     "cn": "悠荡树",
@@ -365957,7 +365957,7 @@
   {
     "cn": "焰光石矿",
     "jp": "焔光石",
-    "vi": "Diễm Quang Thạch"
+    "vi": "Đá Diễm Quang"
   },
   {
     "cn": "白英石",
@@ -365982,7 +365982,7 @@
   {
     "cn": "燃矿",
     "jp": "燃鉱石",
-    "vi": "Nhiên Khoáng Thạch"
+    "vi": "Nhiên Khoáng"
   },
   {
     "cn": "精金矿",
@@ -365997,7 +365997,7 @@
   {
     "cn": "树根障碍",
     "jp": "木の根の障害物",
-    "vi": "Chướng Ngại Rễ Cây"
+    "vi": "Rễ Cây Chắn Lối"
   },
   {
     "cn": "香蒲绒",
@@ -366007,12 +366007,12 @@
   {
     "cn": "巨大金麦",
     "jp": "巨大な金麦",
-    "vi": "Lúa Mạch Vàng Khổng Lồ"
+    "vi": "Lúa M.Vàng Lớn"
   },
   {
     "cn": "训练草卷",
     "jp": "訓練用の草巻き",
-    "vi": "Bó Rơm Huấn Luyện"
+    "vi": "Bó Rơm H.Luyện"
   },
   {
     "cn": "莫莫的焰羊羊",
@@ -366027,7 +366027,7 @@
   {
     "cn": "村长的覆甲犰",
     "jp": "村長のアルマロ",
-    "vi": "Almaro của Trưởng Làng"
+    "vi": "Almaro Tr.Làng"
   },
   {
     "cn": "信件",
@@ -366042,12 +366042,12 @@
   {
     "cn": "竹筒卷",
     "jp": "竹筒の巻物",
-    "vi": "Cuộn Thư Ống Tre"
+    "vi": "Cuộn Thư Tre"
   },
   {
     "cn": "进化教派祭坛",
     "jp": "進化教団の祭壇",
-    "vi": "Tế Đàn Giáo Đoàn Tiến Hóa"
+    "vi": "Tế Đàn G.Đoàn"
   },
   {
     "cn": "拉加野猪王",
@@ -374967,7 +374967,7 @@
   {
     "cn": "",
     "jp": "キャラクター3人の星祝を昇臨度IVにする",
-    "vi": "Nâng Tinh Chúc của 3 nhân vật lên Cấp Thăng Lâm IV"
+    "vi": "Nâng Tinh Chúc của 3 nhân vật lên Bậc Thăng Lâm IV"
   },
   {
     "cn": "",
@@ -375122,32 +375122,32 @@
   {
     "cn": "",
     "jp": "キャラクター1人の星祝を昇臨度IVにする",
-    "vi": "Nâng Tinh Chúc của 1 nhân vật lên Cấp Thăng Lâm IV"
+    "vi": "Nâng Tinh Chúc của 1 nhân vật lên Bậc Thăng Lâm IV"
   },
   {
     "cn": "",
     "jp": "キャラクター1人の星祝を昇臨度VIIIにする",
-    "vi": "Nâng Tinh Chúc của 1 nhân vật lên Thăng Lâm Độ VIII"
+    "vi": "Nâng Tinh Chúc của 1 nhân vật lên Bậc Thăng Lâm VIII"
   },
   {
     "cn": "",
     "jp": "キャラクター3人の星祝を昇臨度VIIIにする",
-    "vi": "Nâng Tinh Chúc của 3 nhân vật lên Thăng Lâm Độ VIII"
+    "vi": "Nâng Tinh Chúc của 3 nhân vật lên Bậc Thăng Lâm VIII"
   },
   {
     "cn": "",
     "jp": "キャラクター1人の星祝を昇臨度XIIにする",
-    "vi": "Nâng Tinh Chúc của 1 nhân vật lên Thăng Lâm Độ XII"
+    "vi": "Nâng Tinh Chúc của 1 nhân vật lên Bậc Thăng Lâm XII"
   },
   {
     "cn": "",
     "jp": "キャラクター3人の星祝を昇臨度XIIにする",
-    "vi": "Nâng Tinh Chúc của 3 nhân vật lên Thăng Lâm Độ XII"
+    "vi": "Nâng Tinh Chúc của 3 nhân vật lên Bậc Thăng Lâm XII"
   },
   {
     "cn": "",
     "jp": "キャラクター5人の星祝を昇臨度XIIにする",
-    "vi": "Nâng Tinh Chúc của 5 nhân vật lên Thăng Lâm Độ XII"
+    "vi": "Nâng Tinh Chúc của 5 nhân vật lên Bậc Thăng Lâm XII"
   },
   {
     "cn": "",
@@ -386487,27 +386487,27 @@
   {
     "cn": "",
     "jp": "小玉と一緒にみんなの悩みを解決する冒険者ギルドの受付係。神仙狐の名声が急速に広まっている！\nメイプルは未解放。解放後のレベル1効果：『メイプル』の初期絆値を4ポイント獲得。",
-    "vi": "Nhân viên lễ tân Hiệp Hội Mạo Hiểm cùng Xiaoyu giải quyết nỗi phiền muộn của mọi người. Danh tiếng của Thần Tiên Hồ đang lan rộng nhanh chóng!\nChưa mở khóa Maple. Hiệu ứng cấp 1 sau khi mở khóa: Nhận 4 điểm Gắn Kết ban đầu của \"Maple\"."
+    "vi": "Nhân viên lễ tân Hiệp Hội Mạo Hiểm cùng Xiaoyu giải quyết nỗi phiền muộn của mọi người. Danh tiếng của Đại Tiên Hồ đang lan rộng nhanh chóng!\nChưa mở khóa Maple. Hiệu ứng cấp 1 sau khi mở khóa: Nhận 4 điểm Gắn Kết ban đầu của \"Maple\"."
   },
   {
     "cn": "",
     "jp": "小玉と一緒にみんなの悩みを解決する冒険者ギルドの受付係。神仙狐の名声が急速に広まっている！\n『メイプル』の初期絆値を4ポイント獲得。",
-    "vi": "Nhân viên lễ tân Hiệp Hội Mạo Hiểm cùng Xiaoyu giải quyết nỗi phiền muộn của mọi người. Danh tiếng của Thần Tiên Hồ đang lan rộng nhanh chóng!\nNhận 4 điểm Gắn Kết ban đầu của \"Maple\"."
+    "vi": "Nhân viên lễ tân Hiệp Hội Mạo Hiểm cùng Xiaoyu giải quyết nỗi phiền muộn của mọi người. Danh tiếng của Đại Tiên Hồ đang lan rộng nhanh chóng!\nNhận 4 điểm Gắn Kết ban đầu của \"Maple\"."
   },
   {
     "cn": "",
     "jp": "小玉と一緒にみんなの難題を解決してくれる冒険者ギルドの受付嬢。おかげで神仙狐の威名が急速に広まっている！\n初期縁結びステータスを5ポイント獲得する。\n『メイプル』の初期絆値を8ポイント獲得する。",
-    "vi": "Cô lễ tân Hiệp Hội Mạo Hiểm luôn cùng Xiaoyu giải quyết những nan đề của mọi người. Nhờ đó uy danh của Thần Tiên Hồ đang lan rộng nhanh chóng!\nNhận 5 điểm chỉ số Kết Duyên ban đầu.\nNhận 8 điểm Gắn Kết ban đầu của \"Maple\"."
+    "vi": "Cô lễ tân Hiệp Hội Mạo Hiểm luôn cùng Xiaoyu giải quyết những nan đề của mọi người. Nhờ đó uy danh của Đại Tiên Hồ đang lan rộng nhanh chóng!\nNhận 5 điểm chỉ số Kết Duyên ban đầu.\nNhận 8 điểm Gắn Kết ban đầu của \"Maple\"."
   },
   {
     "cn": "",
     "jp": "小玉と一緒にみんなの難題を解決してくれる冒険者ギルドの受付嬢。おかげで神仙狐の威名が急速に広まっている！\n初期縁結びステータスを10ポイント獲得する。\n『メイプル』の初期絆値を12ポイント獲得する。",
-    "vi": "Cô lễ tân Hiệp Hội Mạo Hiểm luôn cùng Xiaoyu giải quyết những nan đề của mọi người. Nhờ đó uy danh của Thần Tiên Hồ đang lan rộng nhanh chóng!\nNhận 10 điểm chỉ số Kết Duyên ban đầu.\nNhận 12 điểm Gắn Kết ban đầu của \"Maple\"."
+    "vi": "Cô lễ tân Hiệp Hội Mạo Hiểm luôn cùng Xiaoyu giải quyết những nan đề của mọi người. Nhờ đó uy danh của Đại Tiên Hồ đang lan rộng nhanh chóng!\nNhận 10 điểm chỉ số Kết Duyên ban đầu.\nNhận 12 điểm Gắn Kết ban đầu của \"Maple\"."
   },
   {
     "cn": "",
     "jp": "小玉と一緒にみんなの難題を解決してくれる冒険者ギルドの受付嬢。おかげで神仙狐の威名が急速に広まっている！\n初期縁結びステータスを15ポイント獲得する。\n『メイプル』の初期絆値を16ポイント獲得する。",
-    "vi": "Cô lễ tân Hiệp Hội Mạo Hiểm luôn cùng Xiaoyu giải quyết những nan đề của mọi người. Nhờ đó uy danh của Thần Tiên Hồ đang lan rộng nhanh chóng!\nNhận 15 điểm chỉ số Kết Duyên ban đầu.\nNhận 16 điểm Gắn Kết ban đầu của \"Maple\"."
+    "vi": "Cô lễ tân Hiệp Hội Mạo Hiểm luôn cùng Xiaoyu giải quyết những nan đề của mọi người. Nhờ đó uy danh của Đại Tiên Hồ đang lan rộng nhanh chóng!\nNhận 15 điểm chỉ số Kết Duyên ban đầu.\nNhận 16 điểm Gắn Kết ban đầu của \"Maple\"."
   },
   {
     "cn": "",
@@ -387347,7 +387347,7 @@
   {
     "cn": "",
     "jp": "キボのタマゴを模した乗りもの。普通の飛行の不思議なタマゴに比べ、星空の不思議なタマゴの塗装はさらに華やかだ。性能面で大きな飛躍はないものの、キラキラ輝く空飛ぶタマゴの乗りものを、だれが拒めるだろうか？",
-    "vi": "Thú cưỡi mô phỏng hình dáng Trứng Kibo. So với Trứng Kỳ Diệu Biết Bay thông thường, lớp sơn của Trứng Kỳ Diệu Bầu Trời Sao còn lộng lẫy hơn nhiều. Tuy hiệu năng không có bước nhảy vọt nào, nhưng ai mà nỡ chối từ một chiếc thú cưỡi trứng bay lấp lánh cơ chứ?"
+    "vi": "Phương tiện mô phỏng hình dáng Trứng Kibo. So với Trứng Kỳ Diệu Biết Bay thông thường, lớp sơn của Trứng Kỳ Diệu Bầu Trời Sao còn lộng lẫy hơn nhiều. Tuy hiệu năng không có bước nhảy vọt nào, nhưng ai mà nỡ chối từ một chiếc phương tiện trứng bay lấp lánh cơ chứ?"
   },
   {
     "cn": "",
@@ -389022,7 +389022,7 @@
   {
     "cn": "",
     "jp": "<size=26><b>◆イベント期間◆</b></size>\n<size=24>常設</size>\n\n<size=26><b>◆参加条件◆</b></size>\n<size=24>クエスト「芽吹の谷との出会い」の「テララと話す」をクリア</size>\n\n<size=26><b>◆イベントルール◆</b></size>\n<size=24>イベント開始後、スターリンクをした異なるキボが目標数に達すると（「キボ図鑑」の記録を基準とします）、対応する乗りもの「ウミィカー」を報酬として受け取ることができます。</size>\n",
-    "vi": "<size=26><b>◆Thời Gian Sự Kiện◆</b></size>\n<size=24>Thường trực</size>\n\n<size=26><b>◆Điều Kiện Tham Gia◆</b></size>\n<size=24>Hoàn thành bước \"Nói Chuyện Với Terara\" trong nhiệm vụ \"Cuộc Gặp Gỡ Tại Thung Lũng Nảy Mầm\"</size>\n\n<size=26><b>◆Thể Lệ Sự Kiện◆</b></size>\n<size=24>Sau khi sự kiện bắt đầu, khi số lượng Kibo khác nhau đã kết lập Tinh Thệ đạt mốc mục tiêu (tính theo ghi nhận trong \"Đồ Giám Kibo\"), bạn có thể nhận thưởng thú cưỡi tương ứng \"Xe Umi\".</size>\n"
+    "vi": "<size=26><b>◆Thời Gian Sự Kiện◆</b></size>\n<size=24>Thường trực</size>\n\n<size=26><b>◆Điều Kiện Tham Gia◆</b></size>\n<size=24>Hoàn thành bước \"Nói Chuyện Với Terara\" trong nhiệm vụ \"Cuộc Gặp Gỡ Tại Thung Lũng Nảy Mầm\"</size>\n\n<size=26><b>◆Thể Lệ Sự Kiện◆</b></size>\n<size=24>Sau khi sự kiện bắt đầu, khi số lượng Kibo khác nhau đã kết lập Tinh Thệ đạt mốc mục tiêu (tính theo ghi nhận trong \"Đồ Giám Kibo\"), bạn có thể nhận thưởng phương tiện tương ứng \"Xe Umi\".</size>\n"
   },
   {
     "cn": "",
@@ -399392,7 +399392,7 @@
   {
     "cn": "",
     "jp": "神仙狐を倒して、おいしいものまで！\n今日は間違いなくラッキーデーーあっ！いたたたーー",
-    "vi": "Vừa đánh bại Thần Tiên Hồ, lại vừa được ăn ngon!\nHôm nay đúng là ngày may mắn của... Á! Đau quá đi mất..."
+    "vi": "Vừa đánh bại Đại Tiên Hồ, lại vừa được ăn ngon!\nHôm nay đúng là ngày may mắn của... Á! Đau quá đi mất..."
   },
   {
     "cn": "",
@@ -406502,7 +406502,7 @@
   {
     "cn": "",
     "jp": "イベント「花逢ひの縁契りて」で、協力者の輝くキボを1体解放する",
-    "vi": "Trong sự kiện \"Hội Hoa Kết Duyên\", giải phóng 1 Kibo Shiny của người hỗ trợ"
+    "vi": "Trong sự kiện \"Hội Hoa Kết Duyên\", mở khóa 1 Kibo Shiny của người hỗ trợ"
   },
   {
     "cn": "",
@@ -409137,7 +409137,7 @@
   {
     "cn": " 确认放生",
     "jp": "お別れする",
-    "vi": "Thả"
+    "vi": "Chia tay"
   },
   {
     "cn": "中/大",
@@ -409507,7 +409507,7 @@
   {
     "cn": "清空",
     "jp": "クリア",
-    "vi": "Xóa"
+    "vi": "Đặt lại"
   },
   {
     "cn": "等级上限",
@@ -417852,7 +417852,7 @@
   {
     "cn": "确认放生",
     "jp": "お別れする",
-    "vi": "Thả"
+    "vi": "Chia tay"
   },
   {
     "cn": "解锁等级10",
@@ -419057,7 +419057,7 @@
   {
     "cn": "一键放生",
     "jp": "お別れ",
-    "vi": "Thả"
+    "vi": "Chia tay"
   },
   {
     "cn": "离  开  ",
@@ -421428,11 +421428,6 @@
     "cn": "输入描述信息",
     "jp": "説明を入力",
     "vi": "Nhập mô tả"
-  },
-  {
-    "cn": "放生",
-    "jp": "お別れ",
-    "vi": "Thả"
   },
   {
     "cn": "下一关",
