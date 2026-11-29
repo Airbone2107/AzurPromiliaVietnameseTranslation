@@ -1,0 +1,272 @@
+{
+  "schema": 1,
+  "package": "com.Yostar.AzurpromiliaJP",
+  "resourceVersion": "3283938",
+  "version": "1.1.0.1",
+  "translationVersion": "29/11/2026 #15",
+  "contentFingerprint": "c8f00887b71ff2c2",
+  "baseline": "Android 3283938 synced 100% with PC Launcher v1.1.0.1 (29/11/2026 #15): VStringPool + dialogue 130%, 4 UVN Van fonts + sdf_a00/sdf_b00 Latin strip, static_text, 34 UI layout prefabs",
+  "sourcePlanSha256": "35f11f356cc957be6c2d9bac83930e3b4577aa64de52948e85c2a00cdeb0679c",
+  "files": [
+    {
+      "relative": "default_package/BundleFiles/1cvsccitqsy3xg8g3xbgw.r",
+      "originalSha256": "a039aaca6735e59662da3be2038bea5d7118cda6a2be77490d0dc500fe53f76a",
+      "candidateSha256": "1694370128dcf473fd7df8da531360e26992b9ba2b71632a4924c57177b60bd4",
+      "originalSize": 5189857,
+      "candidateSize": 5190773,
+      "patch": "patch/00.xorp",
+      "patchSha256": "c243f9e03bd4dc9b0aacdda3c8731677560e4f9728ee91b4ceba34f51d51e4b4",
+      "patchSize": 845371
+    },
+    {
+      "relative": "default_package/BundleFiles/6rcbsfqwqnfjlvxnywvw.r",
+      "originalSha256": "fc683cbc7f69aa15b4d660647b7aa7e5e91871a4ffd999ea2d26cf2a2ebe39c8",
+      "candidateSha256": "febecace930d00429ff1f2ea71503989e254085fe82474d2982313689f6502e8",
+      "originalSize": 6315043,
+      "candidateSize": 6314912,
+      "patch": "patch/01.xorp",
+      "patchSha256": "c67555281ceca0e228f190128dfb7ff0bb692ce86e6046bfd324115710fe6dc5",
+      "patchSize": 1867766
+    },
+    {
+      "relative": "default_package/BundleFiles/br3wsdkufj0zx9am75t0a.r",
+      "originalSha256": "65b8fcc2a2dfd6dd358e9428c390f35c6c140ef7e08965c4a27031f7308416a1",
+      "candidateSha256": "bcb1b4e59cd74bb7f4dbbd3631bd1737723239ff5a54e2e991da4f4de023bf14",
+      "originalSize": 4047976,
+      "candidateSize": 4047534,
+      "patch": "patch/02.xorp",
+      "patchSha256": "704ad36aade08bcd45c25e71472f47f7244ea870dbab79c53f7b994335bea373",
+      "patchSize": 90732
+    },
+    {
+      "relative": "default_package/BundleFiles/gbyv5d4clkimzykmtdpw.r",
+      "originalSha256": "e4bb26cf68214101c59f42afccfa5b8f77052ebc98e300423edd07e18ddc7d18",
+      "candidateSha256": "8d8560e09246f98668c8e385c1922ecfc53e9f80fd0ec03dcb99a340ec129edc",
+      "originalSize": 4517899,
+      "candidateSize": 4599392,
+      "patch": "patch/03.xorp",
+      "patchSha256": "ae7e5baa8e815589631afc8c8a5d1a55f3f091f1ccc84654c509225170e34c59",
+      "patchSize": 4580861
+    },
+    {
+      "relative": "default_package/BundleFiles/hinb4tru8cuv5nt1itcg.r",
+      "originalSha256": "af50f87a8998becf0a17721c90552fd3cdb6d375cd94d0280dab39edc075acf2",
+      "candidateSha256": "787f1a5c981380c180908274549ede254e9096ffaccfaf36d9678f688f3bceef",
+      "originalSize": 4517927,
+      "candidateSize": 4599414,
+      "patch": "patch/04.xorp",
+      "patchSha256": "d79efad8610971ab50f67c84aaeec0088f48ec505fbe3dab8326a2bca86e4f62",
+      "patchSize": 4580950
+    },
+    {
+      "relative": "default_package/BundleFiles/hjpnem3wnjhf7iehoem8q.r",
+      "originalSha256": "6dc4b2267614404503cc14fb949ef94b890f8d98e019a6bb74f1047db36d5685",
+      "candidateSha256": "126b5a819d18d8e1c2e9b0d8fcb4097453f3fdd374d2ab177b61668a7ead9388",
+      "originalSize": 5238911,
+      "candidateSize": 5251282,
+      "patch": "patch/05.xorp",
+      "patchSha256": "0c80e14c181055cbd75c5a3e45b75902486b008fcc3ddb45950b1968ace6ae8d",
+      "patchSize": 5251711
+    },
+    {
+      "relative": "default_package/BundleFiles/i3km9w2lgdn4rh8r7yza.r",
+      "originalSha256": "9ed99055673f879864f71aa943b92f43afa8fb3c08601ecbb11d7faa8769a724",
+      "candidateSha256": "891e063b70fb20268ade98c9ee40f7f02c38e58900601ecb0dc66fa4ceadc0af",
+      "originalSize": 4612496,
+      "candidateSize": 4614033,
+      "patch": "patch/06.xorp",
+      "patchSha256": "ee331ada88c12a595cb65773d3f09344f7fb868d413ab25234cec1b550aba1c5",
+      "patchSize": 4197822
+    },
+    {
+      "relative": "default_package/BundleFiles/kjhj7fxhngtgzds9fjhzg.r",
+      "originalSha256": "8b4d2c1733e1f040a5b35903fd3a00e432b082bf0d3c83c2ed8269afcae241dc",
+      "candidateSha256": "88804b5bc9507877950f06c960f943bea1f031a6b37b9630a2b1593cbf58c350",
+      "originalSize": 5179657,
+      "candidateSize": 5182006,
+      "patch": "patch/07.xorp",
+      "patchSha256": "978b1ffc8f6163d020cda18e2aec1a3bc5ac27036afb884060491c14f783a575",
+      "patchSize": 4844906
+    },
+    {
+      "relative": "default_package/BundleFiles/kkijdikzzslhrzocmw8nqq.r",
+      "originalSha256": "be222376aaca4fcc28a7b66f2853c3c94b598eac7d8ae3200513eb13c908d532",
+      "candidateSha256": "e482550b66a7d982d9403a1d2045d308cd3b8710c5cdcfd00c5412a86f3bea0e",
+      "originalSize": 5175216,
+      "candidateSize": 5176475,
+      "patch": "patch/08.xorp",
+      "patchSha256": "ecb3c60724c55b264927cbe8556105dc2b3fc46a5fe71acabb851f139879ed0a",
+      "patchSize": 3217654
+    },
+    {
+      "relative": "default_package/BundleFiles/lerdhlmgxjxgkj7kwwyra.r",
+      "originalSha256": "02f90bca8cb34fb4c3df4a148d35dfec8c5c354be9799cfa668d24a8bc601e98",
+      "candidateSha256": "d5c047f669a3ef0cb6099c9ee54e8efc01f7246da1ddc312ef3ddcf1d59f354e",
+      "originalSize": 4702989,
+      "candidateSize": 4717832,
+      "patch": "patch/09.xorp",
+      "patchSha256": "07f1ffe1ef4aff8589b0e45df8f672e7e859be1ec73627c2efab2bb9d96c7af8",
+      "patchSize": 1752250
+    },
+    {
+      "relative": "default_package/BundleFiles/oibfssdhrbzgzd7mu1uw6q.r",
+      "originalSha256": "4e54374e4fa4d0b2d667d8d0d512523c74738e1ee966f565f2eafad774106b7e",
+      "candidateSha256": "8721603b06c5d8bbc8c1779babab08c25f36b32e598f8e070eaf2f181a6b5b8c",
+      "originalSize": 5175492,
+      "candidateSize": 5182656,
+      "patch": "patch/10.xorp",
+      "patchSha256": "f3adcac3f1acaceaee8c1b2e54509ef09948e5c40fbec6891fe289318fd6190f",
+      "patchSize": 4707479
+    },
+    {
+      "relative": "default_package/BundleFiles/oxwfc3i1zmprmm8u9xpw.r",
+      "originalSha256": "e45fd8aa7941076a199a7c6aac7e384174557733740f06008b52e768ea268170",
+      "candidateSha256": "80f80451e7bafd9c4638060d5ddcc509fa28ccae6a5434a9abb91f887713d759",
+      "originalSize": 5184593,
+      "candidateSize": 5184937,
+      "patch": "patch/11.xorp",
+      "patchSha256": "94cfa0f413956b48960ec644cf43fa925b302e11bd7e37c1e0923168c9a178c7",
+      "patchSize": 53122
+    },
+    {
+      "relative": "default_package/BundleFiles/qhoxrcvxsntnps8wdagnvw.r",
+      "originalSha256": "32ce241a8b8f1de62f47d5a83466dfd1d068f927d90dc84e3506882749df2b6f",
+      "candidateSha256": "8065bbe3865ef0483a13d5a88f92d29fec922b93f6d74385975a77c86575a729",
+      "originalSize": 4666103,
+      "candidateSize": 4756118,
+      "patch": "patch/12.xorp",
+      "patchSha256": "b958e000e77ad695b5be179706bbca3975a041d46f0956290405a33c08e881db",
+      "patchSize": 4734021
+    },
+    {
+      "relative": "default_package/BundleFiles/qshcgcbzbs3qt5enn5gg.r",
+      "originalSha256": "5472cc3bb5298ceddb89162b356d685276bb3c435c5f4261fbcad6a0b8184b6f",
+      "candidateSha256": "17be336d9d2baf53a8bb181b6b631a8fb3b07d88b01bfb092fbe8a9bee0292fc",
+      "originalSize": 3269855,
+      "candidateSize": 3281079,
+      "patch": "patch/13.xorp",
+      "patchSha256": "b65ee9b9ad111661fdf25a22b62e122ae278e00a1832bde06c093b5a212da5d3",
+      "patchSize": 3101819
+    },
+    {
+      "relative": "default_package/BundleFiles/risakg3xjf47d7jwtegx5a.r",
+      "originalSha256": "9cc70a7bbf6cb753c104b0cb0cb1a6644f45170c512a16357837800eac370e05",
+      "candidateSha256": "3a6412b50d950a6831435471fe73b2acfb8e3a05588da1d3ab3c68adc6e90735",
+      "originalSize": 5218146,
+      "candidateSize": 5220704,
+      "patch": "patch/14.xorp",
+      "patchSha256": "95a0cb1230aac0970ba1a337b0840062b17be2e2d47905985af3a550c04d0313",
+      "patchSize": 5111375
+    },
+    {
+      "relative": "default_package/BundleFiles/rwlt1mobif6lwzk6bcw.r",
+      "originalSha256": "89031dd732877f15890f292e613016e0772ae68ceb5bb7b694d7b62bd6e7667d",
+      "candidateSha256": "03c4584edb04c362550edf6846440da1a0a88535f66ddf102caf8845270c2867",
+      "originalSize": 3830023,
+      "candidateSize": 3830045,
+      "patch": "patch/15.xorp",
+      "patchSha256": "a363d6bff12a8505ebd8b32422372cd2dc495fd0d609f4970cca4d461d5a393c",
+      "patchSize": 98108
+    },
+    {
+      "relative": "default_package/BundleFiles/sirbmrvjjzyvjgp72v5txg.r",
+      "originalSha256": "50d2a90a8d38ab39627b944477396f21a3f13df5e7babacb8833379e8b0b6ad4",
+      "candidateSha256": "c954723e8bb689d922b7fbb712965f11af3849944756ec82ab3a3f6f3eab994f",
+      "originalSize": 5161818,
+      "candidateSize": 5164160,
+      "patch": "patch/16.xorp",
+      "patchSha256": "e3fa6d33d0e7b9f6be713ae17563a31dadda2813a9b3aeb6aaf3dd487995f853",
+      "patchSize": 4704409
+    },
+    {
+      "relative": "default_package/BundleFiles/tkvxq6hqej9prtvb1c1a.r",
+      "originalSha256": "aed2615a3c6b3939faf2e5620a78b10c0d594675a1c2be10c53b75f92dbeea43",
+      "candidateSha256": "8bf13caa1daada343822eb6c976f8e4438d9504dceb68852f8ddfbcce9c5a6a0",
+      "originalSize": 3759162,
+      "candidateSize": 3760156,
+      "patch": "patch/17.xorp",
+      "patchSha256": "3139adf138f4d60951546e3a77604bcfa6760c8dbc43aed2f9f47662ce708626",
+      "patchSize": 436786
+    },
+    {
+      "relative": "default_package/BundleFiles/tzudhfy4h2dw5iybz3lcq.r",
+      "originalSha256": "7a17a285723375157a910467cd0fbb7336731e54e85c10e3db2f29ba9a0031b1",
+      "candidateSha256": "d196f528f34a5a0b0fa31349cf765a121c07a9bac1fbe0894516dddeb4515541",
+      "originalSize": 4550495,
+      "candidateSize": 4640930,
+      "patch": "patch/18.xorp",
+      "patchSha256": "71a3300b7d13f0beaf155008100bfe3cef3da4fa89e6329a2466395b463af069",
+      "patchSize": 4621838
+    },
+    {
+      "relative": "default_package/BundleFiles/vtwckmblg6rjpo3y5lfbcg.r",
+      "originalSha256": "4d8a66771117f0029549ac1b4301176785ac73383797968e9d1d9719017b70a7",
+      "candidateSha256": "a6e048de8e59d07205dbfae8c14023754f2d5be868b9804718d9e02972b31d8d",
+      "originalSize": 5103262,
+      "candidateSize": 5105692,
+      "patch": "patch/19.xorp",
+      "patchSha256": "5bff596e2798c067b2f3e228044c3532da1646e0aa63328ca2fe46f8d7c5af24",
+      "patchSize": 1739397
+    },
+    {
+      "relative": "default_package/BundleFiles/wtgi8ldtugnbxl45krzjxq.r",
+      "originalSha256": "c7fbf102ad0c6cb345ecdd2e28c9c858bcdd7f05f225d1efbc8bd437f57b81c7",
+      "candidateSha256": "3c6a54d237e70410234b292e1aa2e6d1a238b11b9c4bd7f825d09ddfba38055c",
+      "originalSize": 5117204,
+      "candidateSize": 5117390,
+      "patch": "patch/20.xorp",
+      "patchSha256": "bebf8dff0893a7d39d80c4010a43b4b9331d5db7c0e65cfb97005f6a333617fc",
+      "patchSize": 4981257
+    },
+    {
+      "relative": "raw_base_package/BundleFiles/bl4qr5d222ly6qorx34moa.r",
+      "originalSha256": "9e42f9d84dc8dad88505dde5596d86a446805924fee4e58161bee3dbff05baf3",
+      "candidateSha256": "eda7b53c8b1e228da23e4f7591822b22aa00cda1bd66ffa2a4ce0b9b5c2893c4",
+      "originalSize": 131397071,
+      "candidateSize": 132318329,
+      "patch": "patch/21.xorp",
+      "patchSha256": "06424dfc26a6e78b29feadacc03736f5e844b3f0983bedf07ceaf0bddceee618",
+      "patchSize": 27052143
+    },
+    {
+      "relative": "default_package/ManifestFiles/0release_default_package_3283938.bytes",
+      "originalSha256": "76eb5dcb7afa43a8ed14f0fe959be2df6e78781043ff58cb59b1099901acde67",
+      "candidateSha256": "aef102df28bc670a84fd07ca5dc1ff263c011cbced90e2e9588b7abe1a9b7f1f",
+      "originalSize": 54552318,
+      "candidateSize": 54552318,
+      "patch": "patch/22.xorp",
+      "patchSha256": "f7ecfe7796002de1104db1378a19c7c386bed555b4a322a3f1f4f18ccdf99f19",
+      "patchSize": 57070
+    },
+    {
+      "relative": "default_package/ManifestFiles/0release_default_package_3283938.hash",
+      "originalSha256": "2d60cb027b8b2cec63757565d2395210e4b33e0f2ae806be60b29df16e4e9919",
+      "candidateSha256": "ea08bcfec698da1c3da91adabadcd1a9ed1a6094f75ef51b909681e3d0160526",
+      "originalSize": 32,
+      "candidateSize": 32,
+      "patch": "patch/23.xorp",
+      "patchSha256": "16fa7b6007ecfcb3d034bae965522c961519ffe100c0228360db737463ce1d2f",
+      "patchSize": 52
+    },
+    {
+      "relative": "raw_base_package/ManifestFiles/0release_raw_base_package_3283938.bytes",
+      "originalSha256": "b262c53899d8105dcb873ba05a1545bbf435368975190756946c0aef5a2a9405",
+      "candidateSha256": "4aa4d76a486cdf33b1e6c4e4673bfc4d934e20e1aea2c55395a1f799fdc79128",
+      "originalSize": 3716,
+      "candidateSize": 3716,
+      "patch": "patch/24.xorp",
+      "patchSha256": "3cf84696b18657d2e82f9a891b89f9bab62b9fe7bf6a1dfbc4a466bc1b8d2861",
+      "patchSize": 61
+    },
+    {
+      "relative": "raw_base_package/ManifestFiles/0release_raw_base_package_3283938.hash",
+      "originalSha256": "5a6f118a45095637d255f8252f607706c5d2f4309164578dcef01614ca8178c6",
+      "candidateSha256": "e9a42f5201cb0210de16ed5842c5864d23d6e6daf529e6128a62b10b6999dfd0",
+      "originalSize": 32,
+      "candidateSize": 32,
+      "patch": "patch/25.xorp",
+      "patchSha256": "33e2c3f7cf625e59d12f6bb26e43ae4d63424ca8a60f3fcd4eb6a6933462fb50",
+      "patchSize": 52
+    }
+  ]
+}

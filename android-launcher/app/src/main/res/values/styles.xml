@@ -1,0 +1,21 @@
+<resources>
+ <style name="AppTheme" parent="android:style/Theme.Material.Light.NoActionBar">
+  <item name="android:fontFamily">sans</item>
+  <item name="android:windowBackground">#F1F6FC</item>
+  <item name="android:colorAccent">#2286CC</item>
+  <item name="android:windowLightStatusBar">true</item>
+  <item name="android:statusBarColor">#FCFDFE</item>
+  <item name="android:navigationBarColor">#FCFDFE</item>
+  <item name="android:windowActionModeOverlay">true</item>
+  <item name="android:windowSoftInputMode">adjustResize</item>
+  <item name="android:windowLightNavigationBar">true</item>
+ </style>
+ <style name="GuardTranslucentTheme" parent="android:style/Theme.Material.Light.NoActionBar">
+  <item name="android:windowIsTranslucent">true</item>
+  <item name="android:windowBackground">@android:color/transparent</item>
+  <item name="android:windowContentOverlay">@null</item>
+  <item name="android:backgroundDimEnabled">false</item>
+  <item name="android:statusBarColor">@android:color/transparent</item>
+  <item name="android:navigationBarColor">@android:color/transparent</item>
+ </style>
+</resources>

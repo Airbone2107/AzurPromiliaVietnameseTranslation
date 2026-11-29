@@ -1,0 +1,32 @@
+{
+  "version": "1.1.0.1",
+  "announcements": [
+    {
+      "id": "AZUR-LOCAL-007",
+      "title": "Cập nhật Việt hoá v1.1.0.1 (RES 3283938)",
+      "date": "2026-11-29",
+      "body": "Đồng bộ 100% với bản Launcher PC v1.1.0.1 (29/11/2026 #15): 76.203 chuỗi dịch kèm cỡ chữ thoại 130%, 4 bộ font UVN Vân chuẩn Android + xử lý đồng nhất bảng sdf_a00/sdf_b00 không trộn font, 3.137 chữ tĩnh UI và 34 prefab bố cục giao diện. Hỗ trợ cài và khôi phục bản gốc 26 tệp đảo ngược 2 chiều an toàn.",
+      "platforms": [
+        "android"
+      ]
+    },
+    {
+      "id": "AZUR-LOCAL-006",
+      "title": "24 nhân vật Hero pixel động & Icon riêng biệt",
+      "date": "2026-11-29",
+      "body": "Đã làm mới toàn bộ giao diện với 24 nhân vật Hero pixel chính thức (240 frame Idle + Walk khi chạm), nút bấm trích trực tiếp từ game và tách biệt hoàn toàn icon App Launcher (nhân vật kính phi công) với lối tắt vào game Azur VH.",
+      "platforms": [
+        "android"
+      ]
+    },
+    {
+      "id": "AZUR-LOCAL-005",
+      "title": "Lối tắt Azur VH & Hộp thoại nâng cấp mới",
+      "date": "2026-11-29",
+      "body": "Thiết kế lại toàn bộ hộp thoại xác nhận cài đặt, khôi phục gốc, kết nối Local ADB và bảng thông báo theo khung Azur Promilia đồng bộ. Hộp thoại gợi ý lối tắt luôn đóng nhanh được và có tuỳ chọn tắt nhắc trong 24 giờ.",
+      "platforms": [
+        "android"
+      ]
+    }
+  ]
+}

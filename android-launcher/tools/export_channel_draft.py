@@ -1,0 +1,21 @@
+"""Make a concrete, local release-channel draft; does not push/upload/publish anything."""
+from pathlib import Path
+import hashlib,json,re,shutil
+ROOT=Path(__file__).resolve().parents[1]
+def main():
+ build=json.loads((ROOT/'reports/BUILD_RESULT.json').read_text('utf-8'));dist=Path(build['apk']).parent;out=dist/'release-channel-draft';out.mkdir(exist_ok=True)
+ manifest=json.loads((ROOT/'app/src/main/assets/patch/manifest.json').read_text('utf-8'))
+ base='https://github.com/Airbone2107/AzurPromiliaVietnameseTranslation/releases/download/v1.1.0.1/'
+ files=[]
+ for i,f in enumerate(manifest['files']):
+  name=f"azur-android-{manifest['resourceVersion']}-{i:02}.xorp";shutil.copy2(ROOT/'app/src/main/assets'/f['patch'],out/name)
+  files.append(dict(path=f['relative'],size=f['candidateSize'],sha256=f['candidateSha256'],original_size=f['originalSize'],original_sha256=f['originalSha256'],asset_platform='android',patch_url=base+name,patch_sha256=f['patchSha256'],patch_size=f['patchSize']))
+ (out/'android_patch_manifest.json').write_text(json.dumps(dict(platform='android',game_package='com.Yostar.AzurpromiliaJP',client_game_version='*',resource_version=manifest['resourceVersion'],version=manifest.get('version','1.1.0.1'),files=files),indent=2),'utf-8')
+ sig=(ROOT/'reports/APK_SIGNATURE.txt').read_text('utf-8');cert=re.search(r'Signer #1 certificate SHA-256 digest: ([a-f0-9]+)',sig).group(1)
+ channel=dict(platform='android',variant='localadb',application_id=build['package'],version_code=build['versionCode'],version_name=build['versionName'],apk_url=base+Path(build['apk']).name,size=build['bytes'],sha256=build['sha256'],signing_cert_sha256=cert)
+ (out/'android_localadb_launcher.json').write_text(json.dumps(channel,indent=2),'utf-8')
+ shutil.copy2(ROOT/'app/src/main/assets/ui/notifications.json',out/'notifications.json')
+ (out/'DRAFT_STATUS.json').write_text(json.dumps(dict(published=False,repository='Airbone2107/AzurPromiliaVietnameseTranslation',releaseTagPlaceholder='v0.4.1',urlsAreUnpublishedDrafts=True,officialGameMetadataProvided=False,requiresGithubReleaseAssets=True,notificationsTarget='launcher/notifications.json'),indent=2),'utf-8')
+ (out/'README.txt').write_text('LOCAL DRAFT - NOT PUBLISHED\n\nAPK and the release assets in this folder are prepared for review only. No GitHub file or release was created.\nPublish the APK plus .xorp files and both Android JSON assets into one release after choosing a final tag and updating all URLs. Put notifications.json at launcher/notifications.json on the configured branch.\nThe repository currently only has cn_jp_vi_corpus.json. It does not yet provide an Android release contract.\nNo official_android.json is generated: current Android official-server metadata has not been identified/verified. Do not copy PC versions or infer game versions from translation-corpus commits.\n','utf-8')
+ print(out)
+if __name__=='__main__':main()

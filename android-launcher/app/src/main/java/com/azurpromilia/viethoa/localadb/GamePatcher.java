@@ -1,0 +1,99 @@
+package com.azurpromilia.viethoa.localadb;
+import android.content.Context;
+import org.json.*;
+import java.io.*;
+import java.nio.charset.StandardCharsets;
+import java.util.*;
+
+/** Azur resource adapter for the unchanged AmeeVH service contract. */
+final class GamePatcher {
+ private final Context c;private final AdbClient adb;private final ChannelClient.Progress progress;private JSONObject target;
+ GamePatcher(Context c,AdbClient adb,ChannelClient.Progress progress){this.c=c;this.adb=adb;this.progress=progress;}
+ boolean hasTarget(){return target!=null&&target.optBoolean("installed");}
+ static String relative(String path)throws IOException{
+  if(path==null||!path.matches("(default_package|raw_base_package)/(BundleFiles/[a-z0-9]+\\.r|ManifestFiles/0release_(default_package|raw_base_package)_[0-9]+\\.(bytes|hash))"))throw new StellaException("E-SECURITY","Đường dẫn ngoài danh sách tài nguyên Azur Android.",null);
+  return path;
+ }
+ static boolean hasPending(Context c){File f=Store.internal(c,"state/receipt_before.json");return PatchEngine.pending(c)||f.exists()||new File(f+".bak").exists();}
+ boolean pending(){return hasPending(c);}
+ private String sh(String cmd)throws Exception{return adb.exec(cmd,110000);}
+ JSONObject detect()throws Exception{
+  if(!adb.verified)throw new StellaException("E-ADB-NOT-CONNECTED","Hãy kết nối Local ADB trước.",null);
+  String user=sh("am get-current-user").trim();if(!user.equals(Integer.toString(android.os.Process.myUid()/100000)))throw new StellaException("E-GAME-ROOT-CHANGED","Launcher và game phải thuộc cùng người dùng Android.",null);
+  String pm=sh("pm path --user "+user+" "+Store.q(Store.GAME)+" || true");
+  if(!pm.contains("package:")){
+   String others=sh("pm list packages --user "+user+" | grep -i 'azurpromilia' || true");String other="";
+   for(String s:others.split("\\r?\\n")){s=s.replace("package:","").trim();if(!s.isEmpty()&&!s.equals(Store.GAME)){other=s;break;}}
+   target=Store.obj("installed",false,"package",Store.GAME,"versionsKnown",false,"wrongEdition",other,"reason",other.isEmpty()?"Chưa tìm thấy Azur Promilia JP.":"Máy đang cài Azur Promilia khu vực khác: "+other);return target;
+  }
+  String root="/storage/emulated/"+user+"/Android/data/"+Store.GAME+"/files";
+  String aid=sh("settings --user "+user+" get secure android_id");String device=sh("getprop ro.product.device");String binding=Store.digest(aid+"|"+device+"|"+user+"|"+Store.GAME);
+  String names=sh("if [ -d "+Store.q(root+"/.res/default_package/ManifestFiles")+" ]; then ls -1 "+Store.q(root+"/.res/default_package/ManifestFiles")+"; fi");
+  Set<String> resources=new HashSet<>();java.util.regex.Matcher m=java.util.regex.Pattern.compile("0release_default_package_([0-9]+)\\.bytes").matcher(names);while(m.find())resources.add(m.group(1));
+  String pkg=sh("dumpsys package "+Store.q(Store.GAME)+" | grep 'versionName=' | head -n 1");String game=pkg.replaceFirst("(?s).*versionName=","").trim().split("\\s+")[0];if(!game.matches("[0-9][A-Za-z0-9_.-]*"))game="";
+  String rawNames=sh("if [ -d "+Store.q(root+"/.res/raw_base_package/ManifestFiles")+" ]; then ls -1 "+Store.q(root+"/.res/raw_base_package/ManifestFiles")+"; fi");
+  Set<String> rawVersions=new HashSet<>();java.util.regex.Matcher rawMatch=java.util.regex.Pattern.compile("0release_raw_base_package_([0-9]+)\\.bytes").matcher(rawNames);while(rawMatch.find())rawVersions.add(rawMatch.group(1));
+  String resource=resources.size()==1&&resources.equals(rawVersions)?resources.iterator().next():"";
+  target=Store.obj("installed",true,"package",Store.GAME,"root",root,"user",user,"deviceId",binding,"binding",binding,"versionsKnown",!game.isEmpty()&&!resource.isEmpty(),"gameVersion",game,"resourceVersion",resource,"noData",names.trim().isEmpty()||rawNames.trim().isEmpty(),"reason",names.trim().isEmpty()||rawNames.trim().isEmpty()?"Hãy mở Azur Promilia JP và tải đủ dữ liệu trước.":resource.isEmpty()?"Manifest default_package và raw_base_package không cùng một phiên bản. Hãy hoàn tất cập nhật dữ liệu trong game rồi kiểm tra lại.":"");
+  Store.write(Store.internal(c,"game_observation.json"),target);
+  return target;
+ }
+ private JSONObject requireTarget()throws Exception{JSONObject t=detect();if(!t.optBoolean("installed"))throw new StellaException(t.optString("wrongEdition").isEmpty()?"E-NO-GAME":"E-GAME-WRONG-EDITION",t.optString("reason"),null);if(t.optBoolean("noData"))throw new StellaException("E-GAME-NO-DATA",t.optString("reason"),null);if(!t.optBoolean("versionsKnown"))throw new StellaException("E-GAME-VERSION","Chưa xác định được phiên bản game và tài nguyên.",null);return t;}
+ private File receiptFile()throws Exception{return Store.internal(c,"receipts/"+requireTarget().getString("binding")+".json");}
+ JSONObject receiptState(){try{
+  JSONObject t=target;if(t==null||!t.optBoolean("installed"))return Store.obj("present",false);
+  File f=Store.internal(c,"receipts/"+t.getString("binding")+".json");if(!Store.atomicExists(f))return Store.obj("present",false);
+  JSONObject r=Store.read(f);int count=r.optJSONArray("files")==null?0:r.getJSONArray("files").length();
+  return Store.obj("present",!r.optBoolean("restored"),"pending",r.optBoolean("pending"),"stale",!r.optString("resourceVersion").equals(t.optString("resourceVersion"))||!r.optString("gameVersion").equals(t.optString("gameVersion")),"version",r.optString("version"),"manifestSha256",r.optString("manifestSha256"),"files",count,"fileCount",count,"installedResourceVersion",r.optString("resourceVersion"),"installedGameVersion",r.optString("gameVersion"),"resourceVersion",r.optString("resourceVersion"),"gameVersion",r.optString("gameVersion"));
+ }catch(Exception e){return Store.obj("present",false,"unreadable",true,"error",Store.cleanError(e));}}
+ JSONObject checkForLaunch()throws Exception{requireTarget();if(pending())throw new StellaException("E-RECOVERY-REQUIRED","Có phiên gián đoạn cần phục hồi trước khi mở game.",null);JSONObject receipt=receiptState();if(receipt.optBoolean("unreadable"))throw new StellaException("E-JOURNAL","Không đọc được biên bản cài đặt.",null);if(receipt.optBoolean("present")&&receipt.optBoolean("stale"))throw new StellaException("E-VER-CHANGED","Game hoặc tài nguyên đã đổi sau khi cài Việt hóa. Hãy khôi phục gốc trước.",null);return installedEngine().checkForLaunch();}
+ static JSONObject bundled(Context c)throws Exception{
+  JSONObject raw;try(InputStream in=c.getAssets().open("patch/manifest.json")){raw=new JSONObject(new String(Store.readAll(in,4194304),StandardCharsets.UTF_8));}
+  JSONArray fs=new JSONArray();for(int i=0;i<raw.getJSONArray("files").length();i++){JSONObject f=raw.getJSONArray("files").getJSONObject(i);fs.put(Store.obj("path",f.getString("relative"),"size",f.getLong("candidateSize"),"sha256",f.getString("candidateSha256"),"original_sha256",f.getString("originalSha256"),"original_size",f.getLong("originalSize"),"patch_asset",f.getString("patch"),"patch_sha256",f.getString("patchSha256"),"patch_size",f.getLong("patchSize")));}
+  java.util.List<String> canonical=new java.util.ArrayList<>();for(int i=0;i<fs.length();i++){JSONObject f=fs.getJSONObject(i);canonical.add(f.getString("path")+":"+f.getLong("size")+":"+f.getString("sha256")+"\n");}java.util.Collections.sort(canonical);
+  return Store.obj("platform","android","game_package",Store.GAME,"client_game_version","*","resource_version",raw.getString("resourceVersion"),"version",raw.optString("version","1.1.0.1-android-baseline"),"files",fs,"bundled",true,"manifest_sha256",Store.digest(String.join("",canonical)));
+ }
+ JSONObject install(ChannelClient channel)throws Exception{return install(channel,null);}
+ JSONObject install(ChannelClient channel,JSONObject manifest)throws Exception{
+  JSONObject t=requireTarget();if(manifest==null){JSONObject sync=channel.sync();manifest=sync.optJSONObject("manifest");}if(manifest==null)throw new StellaException("E-NO-PACKAGE","Chưa có gói Android tương thích.",null);
+  if(!VersionCompatibility.matchesBoth(manifest.getString("client_game_version"),manifest.getString("resource_version"),t.getString("gameVersion"),t.getString("resourceVersion")))throw new StellaException("E-PKG-MISMATCH","Gói Việt hóa chưa khớp phiên bản Azur trên máy.",null);
+  JSONObject engineManifest=engineManifest(manifest);File rf=receiptFile();JSONObject previous=Store.atomicExists(rf)?Store.read(rf):null;
+  JSONObject r=Store.obj("version",manifest.getString("version"),"gameVersion",t.getString("gameVersion"),"resourceVersion",t.getString("resourceVersion"),"manifestSha256",manifest.getString("manifest_sha256"),"files",manifest.getJSONArray("files"),"engineManifest",engineManifest,"binding",t.getString("binding"),"restored",false,"pending",true,"installedAt",System.currentTimeMillis());
+  Store.write(Store.internal(c,"state/receipt_before.json"),Store.obj("present",previous!=null,"receipt",previous==null?JSONObject.NULL:previous,"binding",t.getString("binding")));
+  Store.write(rf,r);RuntimeState.sink=progress;
+  try{new PatchEngine(c,adb,engineManifest).change(false);r.put("pending",false);Store.write(rf,r);Store.internal(c,"state/receipt_before.json").delete();return r;}
+  catch(Exception e){if(!PatchEngine.pending(c))restorePreviousReceipt();throw e;}finally{RuntimeState.sink=null;}
+ }
+ private JSONObject engineManifest(JSONObject manifest)throws Exception{
+  JSONArray fs=new JSONArray();File receipt=receiptFile();JSONObject old=Store.atomicExists(receipt)?Store.read(receipt):null;
+  for(int i=0;i<manifest.getJSONArray("files").length();i++){
+   JSONObject f=manifest.getJSONArray("files").getJSONObject(i);String patch=f.optString("patch_asset");
+   if(manifest.optBoolean("local")){
+    File local=new File(Store.external(c,"downloads"),f.getString("patch_sha256")+".xorp");if(!local.isFile()||local.length()!=f.getLong("patch_size")||!Store.hash(local).equals(f.getString("patch_sha256")))throw new StellaException("E-VERIFY","Gói local thiếu hoặc hỏng patch. Hãy nạp lại gói.",null);patch=local.getAbsolutePath();
+   }else if(!manifest.optBoolean("bundled")){
+    File local=new File(Store.external(c,"downloads"),f.getString("patch_sha256")+".xorp");ChannelClient.download(f.getString("patch_url"),local,f.getLong("patch_size"),f.getString("patch_sha256"),progress);patch=local.getAbsolutePath();
+   }
+   JSONObject e=Store.obj("relative",relative(f.getString("path")),"originalSha256",f.getString("original_sha256"),"candidateSha256",f.getString("sha256"),"originalSize",f.getLong("original_size"),"candidateSize",f.getLong("size"),"patch",patch,"patchSha256",f.getString("patch_sha256"));
+   JSONArray allowed=new JSONArray();if(old!=null&&old.optString("resourceVersion").equals(manifest.getString("resource_version"))){JSONArray prev=old.optJSONArray("files");if(prev!=null)for(int j=0;j<prev.length();j++){JSONObject p=prev.getJSONObject(j);if(p.optString("path").equals(f.getString("path"))&&p.optString("original_sha256").equals(f.getString("original_sha256")))allowed.put(p.getString("sha256"));}}
+   e.put("allowedCurrentSha256",allowed);fs.put(e);
+  }
+  return Store.obj("resourceVersion",manifest.getString("resource_version"),"files",fs);
+ }
+ private PatchEngine installedEngine()throws Exception{File r=receiptFile();if(Store.atomicExists(r)){JSONObject j=Store.read(r);if(j.has("engineManifest"))return new PatchEngine(c,adb,j.getJSONObject("engineManifest"));}return new PatchEngine(c,adb);}
+ JSONObject verify()throws Exception{requireTarget();RuntimeState.sink=progress;try{JSONObject r=installedEngine().check();if(r.getInt("vietnamese")!=r.getInt("total"))throw new StellaException("E-VERIFY","Dữ liệu Việt hóa chưa còn nguyên vẹn.",null);return Store.obj("files",r.getInt("total"),"version",receiptState().optString("version"));}finally{RuntimeState.sink=null;}}
+ boolean forceStopGame()throws Exception{sh("am force-stop "+Store.q(Store.GAME));return true;}
+ JSONObject restore()throws Exception{requireTarget();RuntimeState.sink=progress;try{installedEngine().change(true);File f=receiptFile();if(Store.atomicExists(f)){JSONObject r=Store.read(f);r.put("restored",true);Store.write(f,r);}OfficialAndroidClient.clearGuardAlertAfterRestore(c);return Store.obj("message","Đã khôi phục các tệp gốc Azur và đối chiếu SHA-256 đầy đủ.");}finally{RuntimeState.sink=null;}}
+ private void restorePreviousReceipt()throws Exception{File before=Store.internal(c,"state/receipt_before.json");if(!Store.atomicExists(before))return;JSONObject b=Store.read(before);String id=b.getString("binding");if(!id.matches("[a-f0-9]{64}"))throw new StellaException("E-JOURNAL","Biên bản phục hồi không hợp lệ.",null);File rf=Store.internal(c,"receipts/"+id+".json");if(b.getBoolean("present"))Store.write(rf,b.getJSONObject("receipt"));else new android.util.AtomicFile(rf).delete();new android.util.AtomicFile(before).delete();}
+ JSONObject recover()throws Exception{
+  RuntimeState.sink=progress;
+  try{
+   boolean completed=false,restoring=false;
+   if(PatchEngine.pending(c)){JSONObject tx=Store.read(Store.internal(c,"transaction.json"));completed=tx.optString("state").equals("completed");restoring=tx.optBoolean("restore");new PatchEngine(c,adb).recover();}
+   else if(hasPending(c)){JSONObject checked=installedEngine().checkForLaunch();completed=checked.optInt("vietnamese")==checked.optInt("total");}
+   else throw new StellaException("E-NO-RECOVERY","Không có phiên bị ngắt cần phục hồi.",null);
+   if(completed){File f=receiptFile();if(Store.atomicExists(f)){JSONObject r=Store.read(f);r.put("pending",false);if(restoring)r.put("restored",true);Store.write(f,r);}new android.util.AtomicFile(Store.internal(c,"state/receipt_before.json")).delete();}
+   else restorePreviousReceipt();
+   return Store.obj("message","Đã phục hồi và đối chiếu trạng thái tài nguyên cùng biên bản cài đặt.");
+  }finally{RuntimeState.sink=null;}
+ }
+}

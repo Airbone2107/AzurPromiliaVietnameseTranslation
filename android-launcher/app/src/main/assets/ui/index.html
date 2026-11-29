@@ -1,0 +1,662 @@
+<!doctype html>
+<html lang="vi" data-theme="light"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self' data:; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; frame-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Azur Promilia · Việt hoá</title>
+<link rel="icon" href="game/kibo_fallback.png">
+<link rel="stylesheet" href="ui.css">
+<script src="content.js" defer></script>
+<script src="kibo-pixel.js" defer></script>
+<script src="app.js" defer></script>
+</head>
+<body>
+<header class="topbar">
+ <img class="original-logo" src="art/logo.webp" alt="Việt Hoá" width="42" height="30" decoding="async">
+ <span class="app-title">Azur Promilia</span>
+ <span class="brand-badge">VN</span>
+ <div class="topbar-actions">
+  <button class="icon-button" id="theme-toggle" type="button" aria-label="Đổi giao diện Sáng / Tối"><img id="theme-toggle-icon" src="game_icons/moon.webp" alt="" width="21" height="21" decoding="async"></button>
+  <button class="icon-button" data-page="settings" type="button" aria-label="Cài đặt"><img src="game_icons/settings.webp" alt="" width="21" height="21" decoding="async"></button>
+ </div>
+</header>
+
+<main id="main-content">
+<section id="page-overview" class="page active" aria-label="Tổng quan">
+ <div class="hero">
+  <div class="hero-kibo-copy">
+   <strong>Azur Promilia<br>Việt Hoá</strong>
+   <span class="hero-sub" id="hero-sub-hint">Cài 1 chạm · Giữ nguyên bản gốc</span>
+  </div>
+  <button class="kibo-shell hero-kibo-touch" id="hero-kibo-touch" type="button" aria-label="Chạm nhân vật để tương tác"><canvas id="hero-kibo" data-kibo="hero_199003"></canvas><img class="kibo-fallback" src="game/kibo_fallback.png" alt="Nhân vật Azur Promilia"></button>
+  <button class="icon-button hero-kibo-next" id="hero-kibo-next" type="button" aria-label="Đổi nhân vật"><img src="game_icons/refresh.webp" width="17" height="17" alt=""></button>
+  <div class="hero-bar">
+   <span class="hero-pill" id="hero-status-pill"><i></i><span id="hero-status-text">Chưa kết nối ADB</span></span>
+   <button class="hero-play-btn" id="launch" data-action="launchGame" type="button"><img src="game_icons/play.webp" alt="" width="15" height="15" decoding="async"><span>Mở game</span></button>
+  </div>
+ </div>
+
+ <div class="content-stack">
+  <article class="game-guard-alert" id="official-guard-card" hidden>
+   <div class="guard-header">
+    <img class="guard-halftone" src="game/zs_common_pop_01.png" alt="" aria-hidden="true" decoding="async">
+    <img class="guard-head-icon" src="game_icons/warning_sm.webp" alt="" width="20" height="20" decoding="async">
+    <div class="guard-head-text">
+     <strong>GAME VỪA CÓ BẢN CẬP NHẬT MỚI</strong>
+     <span class="guard-ver-inline" id="official-guard-ver">Đang kiểm tra…</span>
+    </div>
+   </div>
+   <div class="guard-hero">
+    <img class="guard-tyrant" src="game/zs_sf_popup_head_1.png" alt="" width="52" height="52" decoding="async">
+    <div class="guard-hero-copy">
+     <h3>Hãy đưa game về bản gốc trước khi cập nhật!</h3>
+     <p id="official-guard-summary">Tránh bị lỗi kiểm tra file khi game tải bản cập nhật mới.</p>
+    </div>
+   </div>
+   <div class="guard-actions">
+    <button class="button game-coral wide needs-idle" data-action="guardRestore" type="button"><img src="game_icons/restore.webp" alt="" width="17" height="17" decoding="async"><span>Đóng game &amp; Về bản gốc</span></button>
+    <button class="text-button compact-link" data-action="openGuardAlert" type="button"><img src="game_icons/warning_sm.webp" alt="" width="14" height="14" decoding="async">Xem hướng dẫn chi tiết</button>
+   </div>
+  </article>
+
+  <article class="card install-card">
+   <div class="card-head">
+    <h2><span class="game-glyph-frame"><img src="game_icons/sparkle.webp" alt="" width="18" height="18" decoding="async"></span>Cài Việt hoá</h2>
+    <span class="ver-chip" id="payload-ver-chip">Android</span>
+   </div>
+
+   <div class="quick-stepper" aria-label="Tiến trình 3 bước">
+    <button class="q-step" id="qstep-adb" data-page="adb" type="button">
+     <span class="q-num">1</span>
+     <span class="q-copy"><strong class="q-lbl">Nối máy</strong><span class="status" id="adb-status"><i></i>Chưa nối</span></span>
+    </button>
+    <button class="q-step needs-idle" id="qstep-game" data-action="detect" type="button">
+     <span class="q-num">2</span>
+     <span class="q-copy"><strong class="q-lbl" id="game-name">Tìm game</strong><span class="q-sub" id="game-summary">Chưa thấy</span></span>
+    </button>
+    <button class="q-step" id="qstep-done" type="button">
+     <span class="q-num">3</span>
+     <span class="q-copy"><strong class="q-lbl">Cài đặt</strong><span class="q-sub" id="qstep-done-sub">Chờ cài</span></span>
+    </button>
+   </div>
+
+   <button class="button primary wide needs-idle" id="main-action" type="button">
+    <img id="main-action-icon" src="game_icons/shield.webp" alt="" width="19" height="19" decoding="async">
+    <span id="install-caption">Kết nối điện thoại</span>
+   </button>
+   <p class="action-hint" id="payload-note">Chạm nút trên để bắt đầu — chỉ mất khoảng 1 phút.</p>
+
+   <button class="why-pill" id="why-blocked" type="button" hidden>
+    <img src="game_icons/help.webp" alt="" width="15" height="15" decoding="async">
+    <span>Xem lý do</span>
+   </button>
+
+   <div id="operation" class="operation" role="status" aria-live="polite" hidden>
+    <div class="operation-line"><span class="pulse"></span><span id="operation-label">Đang xử lý…</span></div>
+    <div class="progress-track"><div id="progress-fill"></div></div>
+   </div>
+   <p class="outcome" id="operation-outcome" role="status" aria-live="polite" hidden></p>
+
+   <div class="error-strip" id="last-error-strip" hidden>
+    <div class="error-strip-head">
+     <span class="code-pill" id="last-error-code">E-UNKNOWN</span>
+     <span class="error-strip-title" id="last-error-title"></span>
+    </div>
+    <div class="error-strip-actions">
+     <button class="button secondary xs-btn" id="last-error-open" type="button"><img src="game_icons/help.webp" alt="" width="15" height="15" decoding="async">Xem cách sửa</button>
+     <button class="button secondary xs-btn" id="last-error-copy" type="button"><img src="game_icons/copy.webp" alt="" width="15" height="15" decoding="async"><span>Chép mã lỗi</span></button>
+    </div>
+   </div>
+
+   <button class="recovery-alert needs-idle" id="recover-alert" data-action="recover" type="button" hidden>
+    <img src="game_icons/restore.webp" alt="" width="16" height="16" decoding="async">
+    <span>Khôi phục lại lần cài bị gián đoạn</span>
+    <img src="game_icons/chevron_right.webp" alt="" width="14" height="14" decoding="async">
+   </button>
+
+   <details class="disclosure slim-details more-tools-box">
+    <summary>Công cụ khác (Về bản gốc · Kiểm tra · Chi tiết)</summary>
+    <div class="disclosure-body">
+     <div class="tool-bar">
+      <button class="tool-btn needs-idle" data-action="verify" type="button"><img src="game_icons/file_check.webp" alt="" width="15" height="15" decoding="async"><span>Kiểm tra</span></button>
+      <button class="tool-btn needs-idle" data-action="restore" type="button"><img src="game_icons/restore.webp" alt="" width="15" height="15" decoding="async"><span>Về bản gốc</span></button>
+      <button class="tool-btn needs-idle" data-action="sync" type="button"><img src="game_icons/refresh.webp" alt="" width="15" height="15" decoding="async"><span>Tải bản mới</span></button>
+     </div>
+     <p id="receipt-stale" class="callout" hidden></p>
+     <dl class="metadata">
+      <dt>Thư mục game</dt><dd id="game-root">Chưa tìm thấy</dd>
+      <dt>Bản Việt hoá</dt><dd id="payload-details">Đang dùng gói sẵn trong app</dd>
+      <dt>Hoạt động gần nhất</dt><dd id="operation-details">Chưa có</dd>
+     </dl>
+    </div>
+   </details>
+  </article>
+
+  <article class="card shortcut-slim-card" id="guard-protection-card">
+   <button class="shortcut-slim-row" id="btn-open-shortcut-wizard" type="button">
+    <img class="shortcut-mini-icon" src="game/shortcut_vh_icon.png" alt="Lối tắt Azur VH" width="44" height="44" decoding="async">
+    <span class="row-copy">
+     <span class="row-title">Lối tắt Azur VH</span>
+     <span class="row-sub" id="guard-shortcut-sub">Tạo nút ngoài màn hình để mở game an toàn</span>
+    </span>
+    <span class="chip-badge warning" id="guard-shortcut-status"><i></i>Cần tạo</span>
+    <img class="row-chev" src="game_icons/chevron_right.webp" alt="" width="14" height="14" decoding="async">
+   </button>
+  </article>
+
+  <article class="card notices-card" id="notices-home-card" hidden>
+   <div class="card-head">
+    <h2><span class="game-glyph-frame"><img src="game_icons/bell.webp" alt="" width="18" height="18" decoding="async"></span>Thông báo</h2>
+    <button class="text-button compact-link" id="all-notifications" type="button">Tất cả <img src="game_icons/chevron_right.webp" alt="" width="13" height="13" decoding="async"></button>
+   </div>
+   <div id="notification-preview" class="notice-list"><p class="muted">Chưa có thông báo.</p></div>
+  </article>
+
+  <div class="home-quiet-footer">
+   <button class="text-button compact-link" type="button" data-safety-topic="shortcut"><img src="game_icons/shield.webp" alt="" width="14" height="14" decoding="async">App có an toàn không?</button>
+   <span class="foot-dot">·</span>
+   <span>Miễn phí · Azur Promilia VN</span>
+  </div>
+ </div>
+</section>
+
+<section id="page-adb" class="page" aria-label="Local ADB">
+ <div class="page-intro">
+  <h1>Kết nối điện thoại</h1>
+  <p>Chỉ cần ghép đôi 1 lần qua Wi-Fi (Android 11 trở lên).</p>
+ </div>
+ <div class="content-stack">
+  <article class="card warn-card" id="dev-mode-warning" hidden>
+   <div class="card-head">
+    <h2><span class="game-glyph-frame"><img src="game_icons/repair.webp" alt="" width="18" height="18" decoding="async"></span>Bật Tuỳ chọn nhà phát triển</h2>
+    <span class="chip-badge warning" id="dev-status-badge"><i></i>Chưa bật</span>
+   </div>
+   <ol class="steps compact-steps">
+    <li><span>1</span><div>Bấm nút <strong>Thông tin ĐT</strong> bên dưới.</div></li>
+    <li><span>2</span><div>Chạm liên tục <strong>7 lần</strong> vào dòng <strong>Số bản dựng / Phiên bản OS</strong>.</div></li>
+   </ol>
+   <div class="button-row">
+    <button class="button primary xs-btn needs-idle" data-action="openDeviceInfo" type="button"><img src="game_icons/gear.webp" alt="" width="16" height="16" decoding="async">Thông tin ĐT</button>
+    <button class="button secondary xs-btn needs-idle" data-action="openDevSettings" type="button"><img src="game_icons/sparkle.webp" alt="" width="16" height="16" decoding="async">Nhà phát triển</button>
+   </div>
+  </article>
+
+  <article class="card reconnect-card" id="quick-reconnect-card" hidden>
+   <div class="card-head">
+    <h2><span class="game-glyph-frame"><img src="game_icons/wifi.webp" alt="" width="18" height="18" decoding="async"></span>Kết nối nhanh (1 chạm)</h2>
+    <span id="paired-identity-badge" class="chip-badge ok"><i></i>Đã ghép đôi</span>
+   </div>
+   <p id="quick-reconnect-note" class="micro-note">Bật Wi-Fi và Gỡ lỗi không dây, rồi bấm nút xanh bên dưới.</p>
+   <button class="button primary wide needs-idle" id="quick-reconnect-btn" data-action="autoConnect" type="button"><img src="game_icons/wifi.webp" alt="" width="18" height="18" decoding="async"><span id="quick-reconnect-caption">Kết nối nhanh (1 chạm)</span></button>
+   <button class="button secondary wide xs-btn" data-action="openWirelessSettings" type="button"><img src="game_icons/gear.webp" alt="" width="15" height="15" decoding="async">Mở Gỡ lỗi không dây</button>
+  </article>
+
+  <article class="card">
+   <div class="card-head">
+    <h2><span class="game-glyph-frame"><img src="game_icons/nav_adb.webp" alt="" width="18" height="18" decoding="async"></span><span id="pairing-card-heading">Ghép đôi lần đầu</span></h2>
+    <span id="adb-page-status" class="chip-badge neutral"><i></i>Chưa nối</span>
+   </div>
+   <ol class="steps compact-steps adb-inline-steps">
+    <li><span>1</span><div>Bật <strong>Wi-Fi</strong>, bấm <strong>Mở Gỡ lỗi không dây</strong> rồi gạt bật lên.</div></li>
+    <li><span>2</span><div>Bấm <strong>Ghép đôi qua thông báo</strong> → mở mục <em>Ghép đôi bằng mã</em>.</div></li>
+    <li><span>3</span><div>Kéo thanh thông báo xuống gõ <strong>mã 6 số</strong> (giữ nguyên cửa sổ mã).</div></li>
+   </ol>
+   <button class="button primary wide needs-idle" id="pair-notification-btn" data-action="startPairingNotification" type="button"><img src="game_icons/push.webp" alt="" width="18" height="18" decoding="async">Ghép đôi qua thông báo</button>
+   <button class="button secondary wide xs-btn" data-action="openWirelessSettings" type="button"><img src="game_icons/gear.webp" alt="" width="15" height="15" decoding="async">Mở Gỡ lỗi không dây</button>
+   <button class="text-button full compact-link" id="cancel-pairing" data-action="cancelPairing" type="button" hidden>Huỷ ghép đôi</button>
+   <p class="connection-note" id="connection-details">Chưa kết nối.</p>
+   <p class="micro-note" id="adb-summary" hidden></p>
+   <p class="micro-note" id="pairing-note" hidden></p>
+  </article>
+
+  <details class="card disclosure oem-tip-card" id="oem-adb-tip" hidden>
+   <summary id="oem-tip-title">Lưu ý riêng cho dòng máy của bạn</summary>
+   <div class="disclosure-body">
+    <p class="muted preline" id="oem-tip-body"></p>
+    <div class="button-row">
+     <button class="button secondary xs-btn" data-action="openDevSettings" type="button"><img src="game_icons/gear.webp" alt="" width="15" height="15" decoding="async">Nhà phát triển</button>
+     <button class="button secondary xs-btn" data-action="openBatterySettings" type="button"><img src="game_icons/shield.webp" alt="" width="15" height="15" decoding="async">Pin nền</button>
+    </div>
+   </div>
+  </details>
+
+  <article class="card adb-autooff-card compact-card" id="adb-autooff-card">
+   <button class="toggle-row" id="adb-autooff-toggle" type="button" role="switch" aria-checked="true">
+    <span class="toggle-copy"><strong>Tự tắt Gỡ lỗi không dây sau khi cài</strong><span>Để dùng app ngân hàng / VNeID bình thường</span></span>
+    <span class="toggle-pill" aria-hidden="true"><i></i></span>
+   </button>
+   <button class="button secondary wide xs-btn needs-idle" id="btn-disable-wireless-now" data-action="disableWirelessAdb" type="button" hidden><img src="game_icons/shield.webp" alt="" width="15" height="15" decoding="async">Tắt Gỡ lỗi ngay</button>
+  </article>
+
+  <details class="card disclosure manual-connection">
+   <summary>Nhập cổng thủ công (dùng khi chia đôi màn hình)</summary>
+   <div class="disclosure-body">
+    <label>Địa chỉ IP<input id="adb-host" type="text" inputmode="text" autocomplete="off" spellcheck="false" placeholder="127.0.0.1"></label>
+    <div class="form-row">
+     <label>Cổng ghép<input id="pair-port" type="text" inputmode="numeric" maxlength="5" autocomplete="off" placeholder="37123"></label>
+     <label>Mã 6 số<input id="pair-code" type="text" inputmode="numeric" maxlength="6" autocomplete="off" placeholder="123456"></label>
+    </div>
+    <button class="button secondary wide xs-btn needs-idle" id="manual-pair" type="button"><img src="game_icons/check.webp" alt="" width="15" height="15" decoding="async">Ghép đôi</button>
+    <label>Cổng kết nối<input id="connect-port" type="text" inputmode="numeric" maxlength="5" autocomplete="off" placeholder="Cổng Gỡ lỗi không dây"></label>
+    <div class="button-row">
+     <button class="button secondary xs-btn needs-idle" id="manual-connect" type="button"><img src="game_icons/globe.webp" alt="" width="15" height="15" decoding="async">Kết nối</button>
+     <button class="button quiet xs-btn needs-idle" data-action="disconnect" type="button">Ngắt</button>
+    </div>
+   </div>
+  </details>
+
+  <div class="home-quiet-footer">
+   <button class="text-button compact-link" type="button" data-safety-topic="adb"><img src="game_icons/shield.webp" alt="" width="14" height="14" decoding="async">Vì sao cần Local ADB? · Xem giải thích</button>
+  </div>
+ </div>
+</section>
+
+<section id="page-guide" class="page" aria-label="Hướng dẫn">
+ <div class="page-intro">
+  <h1>Hướng dẫn</h1>
+  <p>Chạm từng mục để mở hướng dẫn ngắn gọn.</p>
+ </div>
+ <div class="content-stack">
+  <div id="guide-content" class="guide-sections"></div>
+  <article class="card">
+   <div class="card-head"><h2><span class="game-glyph-frame"><img src="game_icons/help.webp" alt="" width="18" height="18" decoding="async"></span>Hỏi đáp nhanh</h2></div>
+   <div id="faq-list"></div>
+  </article>
+  <button class="button secondary wide xs-btn" data-action="openIssues" type="button"><img src="game_icons/external_link.webp" alt="" width="16" height="16" decoding="async">Báo lỗi trên GitHub</button>
+ </div>
+</section>
+
+<section id="page-settings" class="page" aria-label="Cài đặt">
+ <div class="page-intro">
+  <h1>Cài đặt</h1>
+  <p id="settings-device-info">Đang nhận diện thiết bị…</p>
+ </div>
+ <div class="content-stack">
+  <article class="card">
+   <div class="card-head"><h2><span class="game-glyph-frame"><img src="game_icons/display.webp" alt="" width="18" height="18" decoding="async"></span>Giao diện</h2></div>
+   <div class="theme-segment" role="radiogroup" aria-label="Chế độ giao diện">
+    <button type="button" class="seg-btn active" data-theme-choice="system"><img src="game_icons/star.webp" alt="" width="15" height="15" decoding="async">Hệ thống</button>
+    <button type="button" class="seg-btn" data-theme-choice="light"><img src="game_icons/sun.webp" alt="" width="15" height="15" decoding="async">Sáng</button>
+    <button type="button" class="seg-btn" data-theme-choice="dark"><img src="game_icons/moon.webp" alt="" width="15" height="15" decoding="async">Tối</button>
+   </div>
+   <p class="micro-note" id="theme-status-note">Theo chế độ Sáng / Tối của Android.</p>
+  </article>
+
+  <article class="card">
+   <div class="card-head">
+    <h2><span class="game-glyph-frame"><img src="game_icons/globe.webp" alt="" width="18" height="18" decoding="async"></span>Cập nhật bản dịch &amp; App</h2>
+    <span class="ver-chip" id="app-version">v0.4.1</span>
+   </div>
+   <p id="github-summary" class="micro-note">Chưa kiểm tra bản dịch mới.</p>
+   <p id="official-source-state" class="micro-note"></p>
+   <p id="update-state" class="micro-note">Chưa kiểm tra bản app mới.</p>
+   <button class="toggle-row compact-toggle" id="settings-autooff-toggle" type="button" role="switch" aria-checked="true">
+    <span class="toggle-copy"><strong>Tự tắt Gỡ lỗi không dây sau khi cài</strong><span>Để dùng app ngân hàng / VNeID bình thường</span></span>
+    <span class="toggle-pill" aria-hidden="true"><i></i></span>
+   </button>
+   <div class="button-row">
+    <button class="button primary xs-btn needs-idle" data-action="sync" type="button"><img src="game_icons/refresh.webp" alt="" width="16" height="16" decoding="async">Tải bản dịch mới</button>
+    <button class="button secondary xs-btn needs-idle" data-action="checkUpdate" type="button"><img src="game_icons/download.webp" alt="" width="16" height="16" decoding="async">Kiểm tra app</button>
+   </div>
+   <button class="button primary wide xs-btn needs-idle" id="install-update" data-action="installUpdate" type="button" hidden><img src="game_icons/download.webp" alt="" width="16" height="16" decoding="async"><span>Tải bản cập nhật</span></button>
+   <details class="disclosure slim-details">
+    <summary>Cài đặt nguồn tải (nâng cao)</summary>
+    <div class="disclosure-body">
+     <label>Kho GitHub<input id="repo" type="text" autocomplete="off" spellcheck="false" placeholder="Airbone2107/AzurPromiliaVietnameseTranslation"></label>
+     <label>Link kiểm tra bản game mới (tuỳ chọn)<input id="official-metadata" type="url" autocomplete="off" spellcheck="false" placeholder="https://…/official_android.json"></label>
+     <label>Nhánh<input id="branch" type="text" autocomplete="off" spellcheck="false" placeholder="main"></label>
+     <div class="button-row">
+      <button class="button secondary xs-btn needs-idle" id="save-settings" type="button"><img src="game_icons/check.webp" alt="" width="15" height="15" decoding="async">Lưu</button>
+      <button class="button quiet xs-btn needs-idle" data-action="resetChannel" type="button">Mặc định</button>
+     </div>
+     <p id="github-state" class="callout">Chưa đồng bộ.</p>
+    </div>
+   </details>
+  </article>
+
+  <article class="card">
+   <div class="card-head">
+    <h2><span class="game-glyph-frame"><img src="game_icons/shield.webp" alt="" width="18" height="18" decoding="async"></span>Bảo vệ cập nhật</h2>
+    <span class="ver-chip" id="guard-yostar-chip">Sẵn sàng</span>
+   </div>
+   <p class="micro-note" id="guard-yostar-summary">Tự kiểm tra bản game mới khi mở bằng lối tắt Azur VH.</p>
+   <button class="setting-row" id="btn-open-notif-guard" data-action="openAppNotifications" type="button">
+    <img src="game_icons/bell.webp" alt="" width="18" height="18" decoding="async">
+    <span class="row-title">Nhắc khi game có bản mới</span>
+    <span class="chip-badge ok" id="guard-notif-status"><i></i>Đang bật</span>
+    <img class="row-chev" src="game_icons/chevron_right.webp" alt="" width="13" height="13" decoding="async">
+   </button>
+   <div class="button-row guard-settings-actions">
+    <button class="button secondary xs-btn" id="btn-pin-guard" type="button"><img src="game_icons/play.webp" alt="" width="15" height="15" decoding="async">Tạo lối tắt</button>
+    <button class="button secondary xs-btn needs-idle" data-action="checkOfficialUpdate" type="button"><img src="game_icons/refresh.webp" alt="" width="15" height="15" decoding="async">Quét game mới</button>
+   </div>
+  </article>
+
+  <article class="card">
+   <div class="card-head"><h2><span class="game-glyph-frame"><img src="game_icons/folder.webp" alt="" width="18" height="18"></span>Nạp file Việt hoá từ máy</h2></div>
+   <p id="local-package-state" class="micro-note">Đang dùng gói có sẵn trong app.</p>
+   <p class="micro-note">Chọn file <strong>.azurvh</strong> tải sẵn trên điện thoại. App sẽ tự kiểm tra file hợp lệ, sau đó bạn bấm <strong>Cài Việt hoá</strong> ở trang Tổng quan.</p>
+   <div class="button-row">
+    <button class="button primary xs-btn needs-idle" data-action="importPackage" type="button"><img src="game_icons/folder.webp" alt="" width="16" height="16">Chọn file .azurvh</button>
+    <button class="button secondary xs-btn needs-idle" data-action="clearLocalPackage" type="button">Dùng gói mặc định</button>
+   </div>
+  </article>
+  <article class="card">
+   <div class="card-head"><h2><span class="game-glyph-frame"><img src="game_icons/repair.webp" alt="" width="18" height="18" decoding="async"></span>Chẩn đoán &amp; Báo lỗi</h2></div>
+   <p class="micro-note preline" id="settings-last-error-meta">Chưa có lỗi nào gần đây.</p>
+   <div class="diag-action-grid">
+    <button class="button primary xs-btn" id="settings-copy-error" data-action="copyError" type="button"><img src="game_icons/copy.webp" alt="" width="15" height="15" decoding="async"><span>Chép lỗi</span></button>
+    <button class="button secondary xs-btn" data-action="openLastError" type="button"><img src="game_icons/help.webp" alt="" width="15" height="15" decoding="async">Cách sửa</button>
+    <button class="button secondary xs-btn" id="settings-probe-btn" type="button"><img src="game_icons/wifi.webp" alt="" width="15" height="15" decoding="async"><span>Đo mạng</span></button>
+    <button class="button secondary xs-btn needs-idle" data-action="recover" type="button"><img src="game_icons/restore.webp" alt="" width="15" height="15" decoding="async">Phục hồi</button>
+   </div>
+   <div class="probe-panel" id="settings-probe-box" hidden>
+    <strong id="settings-probe-verdict"></strong>
+    <pre id="settings-probe-lines"></pre>
+   </div>
+   <div class="tool-bar">
+    <button class="tool-btn" data-action="copyDiagnostics" type="button"><img src="game_icons/copy.webp" alt="" width="15" height="15" decoding="async"><span>Chép chẩn đoán</span></button>
+    <button class="tool-btn" data-action="openBatterySettings" type="button"><img src="game_icons/shield.webp" alt="" width="15" height="15" decoding="async"><span>Bỏ hạn chế pin</span></button>
+   </div>
+   <p id="native-status" class="micro-note" hidden></p>
+  </article>
+  <p class="page-foot">Azur Promilia Việt hoá <span>Local ADB</span></p>
+ </div>
+</section>
+</main>
+
+<nav class="bottom-nav" aria-label="Điều hướng">
+ <button class="active" data-page="overview" type="button"><span class="nav-ico"><img src="game_icons/nav_home.webp" alt="" width="20" height="20" decoding="async"></span><span>Tổng quan</span></button>
+ <button data-page="adb" type="button"><span class="nav-ico"><img src="game_icons/nav_adb.webp" alt="" width="20" height="20" decoding="async"></span><span>Local ADB</span></button>
+ <button data-page="guide" type="button"><span class="nav-ico"><img src="game_icons/nav_guide.webp" alt="" width="20" height="20" decoding="async"></span><span>Hướng dẫn</span></button>
+ <button class="nav-locked" data-page="support" type="button" aria-label="Ủng hộ (Đang tạm khoá)"><span class="nav-ico"><img src="game_icons/nav_support.webp" alt="" width="20" height="20" decoding="async"></span><span>Ủng hộ</span></button>
+</nav>
+
+<div class="overlay" id="message-overlay" role="dialog" aria-modal="true" aria-labelledby="message-title" hidden>
+ <div class="card dialog-card smart-error-dialog" id="message-dialog-card" data-level="info">
+  <div class="err-header" id="message-header">
+   <div class="err-header-main">
+    <div class="err-badges" id="message-badges" hidden>
+     <span class="code-pill" id="message-code-pill">E-UNKNOWN</span>
+     <span class="report-id" id="message-report-id"></span>
+    </div>
+    <h2 id="message-title">Thông tin</h2>
+   </div>
+   <button class="icon-button dialog-close" id="message-close" type="button" aria-label="Đóng"><img src="game_icons/close.webp" alt="" width="18" height="18" decoding="async"></button>
+  </div>
+
+  <div class="err-body-scroll" id="message-scroll">
+   <p class="err-summary" id="message-body"></p>
+
+   <div id="message-steps-wrap" hidden>
+    <h3 class="err-section-cap" id="message-steps-title">CÁCH XỬ LÝ</h3>
+    <ol id="message-steps" class="message-steps"></ol>
+   </div>
+
+   <div id="message-diag-wrap" hidden>
+    <h3 class="err-section-cap">THÔNG TIN KIỂM TRA</h3>
+    <div class="diag-grid" id="message-diag-grid"></div>
+   </div>
+
+   <div class="probe-panel" id="message-probe-panel" hidden>
+    <strong id="message-probe-verdict"></strong>
+    <pre id="message-probe-lines"></pre>
+   </div>
+
+   <div id="message-quickfix-wrap" hidden>
+    <h3 class="err-section-cap">SỬA NHANH 1 CHẠM</h3>
+    <div class="quickfix-grid" id="message-quickfix-grid"></div>
+   </div>
+
+   <details id="message-tech" class="message-tech" hidden>
+    <summary>Chi tiết kỹ thuật</summary>
+    <div class="tech-inner">
+     <p class="tech-label" id="message-raw-label" hidden>Lỗi gốc</p>
+     <pre id="message-tech-body" hidden></pre>
+     <p class="tech-label" id="message-preview-label" hidden>Báo cáo sẽ sao chép</p>
+     <pre id="message-report-preview" hidden></pre>
+    </div>
+   </details>
+  </div>
+
+  <div class="err-footer">
+   <button class="button primary wide xs-btn copy-cta" id="message-copy" type="button" hidden><img src="game_icons/copy.webp" alt="" width="16" height="16" decoding="async"><span>Sao chép báo lỗi</span></button>
+   <button class="button secondary wide xs-btn" id="message-ok" type="button">Đã hiểu</button>
+  </div>
+ </div>
+</div>
+
+<div class="overlay" id="notices-overlay" role="dialog" aria-modal="true" aria-labelledby="notices-title" hidden>
+ <div class="card dialog-card notices-dialog">
+  <div class="err-header notices-header">
+   <div class="err-header-main">
+    <div class="err-badges">
+     <span class="sw-step-pill notices-eyebrow">TIN TỨC &amp; CẬP NHẬT</span>
+    </div>
+    <h2 id="notices-title">Thông báo Launcher</h2>
+   </div>
+   <button class="icon-button dialog-close" id="notices-close" type="button" aria-label="Đóng"><img src="game_icons/close.webp" alt="" width="18" height="18" decoding="async"></button>
+  </div>
+  <div class="err-body-scroll notices-body">
+   <input type="search" id="notice-search" aria-label="Tìm thông báo" placeholder="Tìm nhanh thông báo…">
+   <div id="notice-all-list"></div>
+   <div id="notice-detail" hidden>
+    <button class="text-button compact-link" id="notice-back" type="button"><img src="game_icons/arrow_left.webp" alt="" width="14" height="14" decoding="async">Quay lại danh sách</button>
+    <h3 id="notice-title"></h3>
+    <p class="micro-note" id="notice-date"></p>
+    <p class="notice-body" id="notice-body"></p>
+   </div>
+  </div>
+  <div class="err-footer">
+   <button class="button secondary wide xs-btn" id="notices-ok" type="button">Đóng</button>
+  </div>
+ </div>
+</div>
+
+<div class="overlay" id="safety-overlay" role="dialog" aria-modal="true" aria-labelledby="safety-title" hidden>
+ <div class="card dialog-card safety-dialog">
+  <div class="safety-hero">
+   <button class="chibi-badge" id="safety-chibi-btn" type="button" aria-label="Đổi nhân vật pixel"><span class="kibo-shell safety-kibo-shell"><canvas id="safety-kibo" data-kibo="hero_112002"></canvas><img class="kibo-fallback" src="game/kibo_fallback.png" alt="Nhân vật pixel"></span>
+    
+   </button>
+   <div class="safety-hero-copy">
+    <div class="safety-char-row">
+     <span class="safety-char-pill" id="safety-char-name">Iris</span>
+     <span class="safety-tag">An toàn &amp; Minh bạch</span>
+    </div>
+    <h2 id="safety-title">Vì sao nên dùng Lối tắt Azur VH?</h2>
+    <p class="safety-quote" id="safety-char-quote">"Đừng lo nhé, để mình giải thích thật dễ hiểu cho cậu!"</p>
+   </div>
+   <button class="icon-button dialog-close safety-close" id="safety-close" type="button" aria-label="Đóng"><img src="game_icons/close.webp" alt="" width="17" height="17" decoding="async"></button>
+  </div>
+
+  <div class="safety-tabs" role="tablist" aria-label="Chọn mục cần giải thích">
+   <button type="button" class="safety-tab active" data-safety-tab="shortcut" role="tab">Lối tắt VH</button>
+   <button type="button" class="safety-tab" data-safety-tab="notif" role="tab">Thông báo</button>
+   <button type="button" class="safety-tab" data-safety-tab="adb" role="tab">Local ADB</button>
+  </div>
+
+  <div class="err-body-scroll safety-scroll" id="safety-scroll">
+   <div class="safety-block">
+    <h3 class="err-section-cap">QUYỀN NÀY DÙNG ĐỂ LÀM GÌ?</h3>
+    <ul class="safety-list" id="safety-why-list"></ul>
+   </div>
+
+   <div class="safety-pledge-box">
+    <h3 class="err-section-cap">CAM KẾT AN TOÀN TUYỆT ĐỐI</h3>
+    <ul class="pledge-list" id="safety-pledge-list"></ul>
+   </div>
+
+   <div class="ai-check-box">
+    <div class="ai-check-head">
+     <img src="game_icons/sparkle.webp" alt="" width="17" height="17" decoding="async">
+     <strong>Tự kiểm tra độ an toàn bằng AI</strong>
+    </div>
+    <p class="ai-check-desc">Bạn có thể tự nhờ <strong>ChatGPT, Gemini hoặc Claude</strong> đọc mã nguồn công khai trên GitHub để kiểm chứng độc lập trong 10 giây:</p>
+    <ol class="ai-steps">
+     <li>Bấm <strong>Chép prompt kiểm tra AI</strong> bên dưới (đã kèm sẵn link mã nguồn thật).</li>
+     <li>Dán vào ChatGPT / Gemini / Claude và xem AI đánh giá khách quan.</li>
+    </ol>
+    <details class="message-tech safety-prompt-preview" id="safety-prompt-details">
+     <summary>Xem trước prompt &amp; tệp mã nguồn</summary>
+     <div class="tech-inner">
+      <pre id="safety-prompt-text"></pre>
+     </div>
+    </details>
+   </div>
+  </div>
+
+  <div class="err-footer safety-footer">
+   <button class="button primary wide xs-btn copy-cta" id="safety-copy-ai" type="button">
+    <img src="game_icons/copy.webp" alt="" width="16" height="16" decoding="async">
+    <span>Chép prompt kiểm tra AI</span>
+   </button>
+   <div class="button-row safety-sub-row">
+    <button class="button secondary xs-btn" id="safety-open-source" type="button">
+     <img src="game_icons/external_link.webp" alt="" width="15" height="15" decoding="async">
+     <span>Xem mã nguồn</span>
+    </button>
+    <button class="button secondary xs-btn" id="safety-ok" type="button">Đã hiểu</button>
+   </div>
+  </div>
+ </div>
+</div>
+
+<div class="overlay" id="shortcut-wizard-overlay" role="dialog" aria-modal="true" aria-labelledby="sw-title" hidden>
+ <div class="card dialog-card sw-dialog" id="sw-card" data-step="1">
+  <div class="sw-header">
+   <img class="sw-halftone" src="game/zs_common_pop_01.png" alt="" aria-hidden="true" decoding="async">
+   <img class="sw-star-deco" src="game/zs_common_star_l_1.png" alt="" width="22" height="22" decoding="async">
+   <div class="sw-header-copy">
+    <span class="sw-step-pill" id="sw-step-pill">BẢO VỆ CẬP NHẬT · BƯỚC 1/4</span>
+    <h2 id="sw-title">Mở game bằng Lối tắt Việt Hoá</h2>
+   </div>
+   <button class="icon-button dialog-close sw-close-btn" id="sw-close-x" type="button" aria-label="Đóng" hidden>
+    <img src="game/btn_common_close_01.png" alt="" width="16" height="16" decoding="async">
+   </button>
+  </div>
+
+  <div class="sw-chibi-stage">
+   <button class="sw-chibi-avatar" id="sw-chibi-btn" type="button" aria-label="Đổi nhân vật hướng dẫn"><span class="kibo-shell sw-kibo-shell"><canvas id="sw-kibo" data-kibo="hero_199001"></canvas><img class="kibo-fallback" src="game/kibo_fallback.png" alt="Nhân vật pixel"></span>
+    
+   </button>
+   <div class="sw-speech">
+    <div class="sw-speaker-row">
+     <span class="sw-speaker-pill" id="sw-speaker-name">Iris</span>
+     <span class="sw-speaker-role" id="sw-speaker-role">Hướng dẫn viên Azur Promilia</span>
+    </div>
+    <p id="sw-speech-text">Chào bạn! Lối tắt Azur VH kiểm tra trạng thái cài đặt trước khi mở game.</p>
+   </div>
+  </div>
+
+  <img class="sw-game-divider" src="game/Common_Line_03.png" alt="" aria-hidden="true" decoding="async">
+
+  <div class="err-body-scroll sw-body" id="sw-scroll">
+   <!-- STEP 1: Recommend & Explain (Shown every time launcher opens) -->
+   <div class="sw-panel" id="sw-step-1">
+    <div class="sw-pinned-banner" id="sw-step1-pinned-banner" hidden>
+     <img src="game_icons/check.webp" alt="" width="16" height="16" decoding="async">
+     <span>Máy bạn đã có lối tắt <strong>Azur VH</strong> ngoài màn hình chính!</span>
+    </div>
+    <div class="sw-compare-grid">
+     <div class="sw-compare-box avoid">
+      <span class="sw-compare-tag danger">Không mở nút này</span>
+      <div class="sw-icon-frame avoid-frame">
+       <img src="game/azur_original_icon.png" alt="Icon gốc Azur Promilia" width="56" height="56" decoding="async">
+      </div>
+      <strong>Azur Promilia (Gốc)</strong>
+      <p>Không tự báo trước khi game cập nhật — dễ bị lỗi kiểm tra file.</p>
+     </div>
+     <div class="sw-compare-box recommend">
+      <span class="sw-compare-tag ok">Mở bằng nút này ✓</span>
+      <div class="sw-icon-frame rec-frame">
+       <img src="game/shortcut_vh_icon.png" alt="Biểu tượng Azur VH" width="56" height="56" decoding="async">
+      </div>
+      <strong>Azur VH</strong>
+      <p>Tự kiểm tra bản cập nhật trước khi vào game, an toàn hơn.</p>
+     </div>
+    </div>
+    <div class="sw-info-strip">
+     <img src="game/zs_common_star_l_1.png" alt="" width="16" height="16" decoding="async">
+     <span id="sw-step1-tip">Khi vào chơi game hằng ngày, chỉ cần bấm nút <strong>Azur VH</strong> — không cần bật ADB.</span>
+    </div>
+   </div>
+
+   <!-- STEP 2: Checking device for existing shortcut -->
+   <div class="sw-panel" id="sw-step-2" hidden>
+    <div class="sw-scan-box">
+     <img class="sw-scan-icon" src="game/shortcut_vh_icon.png" alt="" width="74" height="74" decoding="async">
+     <strong id="sw-scan-title">Đang kiểm tra lối tắt trên điện thoại…</strong>
+     <p class="muted" id="sw-scan-sub">Đang đối chiếu danh sách lối tắt đã ghim với hệ thống Android.</p>
+     <div class="progress-track sw-scan-track"><div class="indeterminate"></div></div>
+    </div>
+   </div>
+
+   <!-- STEP 3: Mandatory detailed guide to pin shortcut -->
+   <div class="sw-panel" id="sw-step-3" hidden>
+    <div class="sw-missing-alert" id="sw-step3-alert">
+     <img src="game/zs_stage_warning_icon_s.png" alt="" width="18" height="16" decoding="async">
+     <span id="sw-step3-alert-text">Chưa tìm thấy lối tắt <strong>Azur VH</strong> trên màn hình chính. Hãy làm theo 3 bước sau để tiếp tục!</span>
+    </div>
+    <div class="sw-icon-showcase">
+     <img src="game/shortcut_vh_icon.png" alt="Biểu tượng Azur VH" width="66" height="66" decoding="async">
+     <div class="sw-icon-showcase-copy">
+      <span class="sw-badge-mini">Biểu tượng sẽ xuất hiện</span>
+      <strong>Azur VH</strong>
+      <p>Nhìn đúng tên <strong>Azur VH</strong> dưới biểu tượng để phân biệt với ứng dụng game gốc.</p>
+     </div>
+    </div>
+    <ol class="steps sw-steps">
+     <li><span>1</span><div>Bấm nút xanh <strong>“Ghim lối tắt Azur VH”</strong> ở bên dưới.</div></li>
+     <li><span>2</span><div>Khi hộp thoại của điện thoại hiện ra, bấm <strong>“Thêm”</strong> (hoặc <em>Add / Tự động thêm</em>).</div></li>
+     <li><span>3</span><div>Quay lại đây bấm <strong>“Kiểm tra lại lối tắt”</strong> để xác nhận đã cài xong!</div></li>
+    </ol>
+    <div class="sw-oem-box" id="sw-oem-box" hidden>
+     <strong id="sw-oem-title">Mẹo nhanh nếu chưa thấy hộp thoại Thêm lối tắt</strong>
+     <p id="sw-oem-body"></p>
+     <button class="button secondary xs-btn wide" data-action="openAppInfoSettings" type="button">
+      <img src="game_icons/gear.webp" alt="" width="15" height="15" decoding="async">Mở Thông tin ứng dụng
+     </button>
+    </div>
+   </div>
+
+   <!-- STEP 4: Confirmed! Friendly guide on how to launch game via shortcut -->
+   <div class="sw-panel" id="sw-step-4" hidden>
+    <div class="sw-success-banner">
+     <img src="game_icons/check.webp" alt="" width="18" height="18" decoding="async">
+     <span><strong>Đã xác nhận!</strong> Lối tắt <strong>Azur VH</strong> đã có trên màn hình chính.</span>
+    </div>
+    <div class="sw-icon-showcase success">
+     <img src="game/shortcut_vh_icon.png" alt="Biểu tượng Azur VH" width="68" height="68" decoding="async">
+     <div class="sw-icon-showcase-copy">
+      <span class="sw-badge-mini ok">Cách nhận biết nhanh</span>
+      <strong>Azur VH</strong>
+      <p>Chạm biểu tượng có tên <strong>Azur VH</strong> trên màn hình chính mỗi khi muốn vào game.</p>
+     </div>
+    </div>
+    <ol class="steps sw-steps">
+     <li><span>1</span><div><strong>Gom icon Azur Promilia gốc</strong> vào thư mục phụ hoặc trang cuối màn hình để không bấm nhầm theo thói quen.</div></li>
+     <li><span>2</span><div><strong>Mỗi lần chơi game</strong>, chỉ cần bấm biểu tượng <strong>Azur VH</strong> để app tự kiểm tra cập nhật trước khi mở game.</div></li>
+     <li><span>3</span><div><strong>Nếu game có bản cập nhật mới</strong>, lối tắt sẽ nhắc bạn đưa về bản gốc an toàn trước khi tải bản vá.</div></li>
+    </ol>
+   </div>
+  </div>
+
+  <div class="sw-footer" id="sw-footer">
+   <button class="game-sprite-btn cyan" id="sw-btn-primary" type="button">
+    <img class="gsb-bg" src="game/btn_common_db_l_1.png" alt="" aria-hidden="true" decoding="async">
+    <span class="gsb-content"><img id="sw-btn-primary-ico" src="game_icons/search.webp" alt="" width="17" height="17" decoding="async"><span id="sw-btn-primary-label">Kiểm tra lối tắt trên máy</span></span>
+   </button>
+   <button class="game-sprite-btn ice" id="sw-btn-secondary" type="button" hidden>
+    <img class="gsb-bg" src="game/btn_common_db_l_2.png" alt="" aria-hidden="true" decoding="async">
+    <span class="gsb-content"><img id="sw-btn-secondary-ico" src="game_icons/refresh.webp" alt="" width="17" height="17" decoding="async"><span id="sw-btn-secondary-label">Kiểm tra lại lối tắt</span></span>
+   </button>
+   <button class="text-button full compact-link sw-tertiary-btn" id="sw-btn-tertiary" type="button" hidden>Vào Launcher Việt Hoá</button>
+   <p class="sw-lock-note" id="sw-lock-note" hidden>Tạo lối tắt để nhận cảnh báo trạng thái trước khi mở game.</p>
+  </div>
+ </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+</body></html>
