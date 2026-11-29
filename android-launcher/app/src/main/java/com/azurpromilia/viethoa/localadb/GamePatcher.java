@@ -66,12 +66,27 @@ final class GamePatcher {
  }
  private JSONObject engineManifest(JSONObject manifest)throws Exception{
   JSONArray fs=new JSONArray();File receipt=receiptFile();JSONObject old=Store.atomicExists(receipt)?Store.read(receipt):null;
+  if(!manifest.optBoolean("local")&&!manifest.optBoolean("bundled")&&manifest.has("package_zip")){
+   File dlDir=Store.external(c,"downloads");boolean allCached=true;
+   for(int i=0;i<manifest.getJSONArray("files").length();i++){
+    JSONObject f=manifest.getJSONArray("files").getJSONObject(i);File cached=new File(dlDir,f.getString("patch_sha256")+".xorp");
+    if(!cached.isFile()||cached.length()!=f.getLong("patch_size")||!Store.hash(cached).equals(f.getString("patch_sha256"))){allCached=false;break;}
+   }
+   if(!allCached){
+    JSONObject pz=manifest.getJSONObject("package_zip");File zipFile=new File(dlDir,"package_"+pz.getString("sha256").substring(0,12)+".azurvh");
+    ChannelClient.download(pz.getString("url"),zipFile,pz.getLong("size"),pz.getString("sha256"),progress);
+    try{LocalPackages.extractToDownloads(c,zipFile,manifest,progress);}finally{zipFile.delete();}
+   }
+  }
   for(int i=0;i<manifest.getJSONArray("files").length();i++){
    JSONObject f=manifest.getJSONArray("files").getJSONObject(i);String patch=f.optString("patch_asset");
    if(manifest.optBoolean("local")){
     File local=new File(Store.external(c,"downloads"),f.getString("patch_sha256")+".xorp");if(!local.isFile()||local.length()!=f.getLong("patch_size")||!Store.hash(local).equals(f.getString("patch_sha256")))throw new StellaException("E-VERIFY","Gói local thiếu hoặc hỏng patch. Hãy nạp lại gói.",null);patch=local.getAbsolutePath();
    }else if(!manifest.optBoolean("bundled")){
-    File local=new File(Store.external(c,"downloads"),f.getString("patch_sha256")+".xorp");ChannelClient.download(f.getString("patch_url"),local,f.getLong("patch_size"),f.getString("patch_sha256"),progress);patch=local.getAbsolutePath();
+    File local=new File(Store.external(c,"downloads"),f.getString("patch_sha256")+".xorp");
+    if(!manifest.has("package_zip"))ChannelClient.download(f.getString("patch_url"),local,f.getLong("patch_size"),f.getString("patch_sha256"),progress);
+    else if(!local.isFile()||local.length()!=f.getLong("patch_size")||!Store.hash(local).equals(f.getString("patch_sha256")))throw new StellaException("E-VERIFY","Gói tải về thiếu hoặc hỏng patch.",null);
+    patch=local.getAbsolutePath();
    }
    JSONObject e=Store.obj("relative",relative(f.getString("path")),"originalSha256",f.getString("original_sha256"),"candidateSha256",f.getString("sha256"),"originalSize",f.getLong("original_size"),"candidateSize",f.getLong("size"),"patch",patch,"patchSha256",f.getString("patch_sha256"));
    JSONArray allowed=new JSONArray();if(old!=null&&old.optString("resourceVersion").equals(manifest.getString("resource_version"))){JSONArray prev=old.optJSONArray("files");if(prev!=null)for(int j=0;j<prev.length();j++){JSONObject p=prev.getJSONObject(j);if(p.optString("path").equals(f.getString("path"))&&p.optString("original_sha256").equals(f.getString("original_sha256")))allowed.put(p.getString("sha256"));}}

@@ -280,7 +280,7 @@ final class ChannelClient {
    if (!url.isEmpty()) item.put("url", url);
    String original=f.optString("original_sha256"),patchSha=f.optString("patch_sha256"),patchUrl=f.optString("patch_url");
    long originalSize=f.optLong("original_size",-1),patchSize=f.optLong("patch_size",-1);
-   if(!original.matches("[a-f0-9]{64}")||!patchSha.matches("[a-f0-9]{64}")||originalSize<0||originalSize>1073741824L||patchSize<1||patchSize>1073741824L||(!local&&!patchUrl.startsWith("https://")))throw new StellaException("E-PKG-MISMATCH","Gói Android Azur thiếu bản gốc hoặc patch hai chiều có xác minh.",null);
+   if(!original.matches("[a-f0-9]{64}")||!patchSha.matches("[a-f0-9]{64}")||originalSize<0||originalSize>1073741824L||patchSize<1||patchSize>1073741824L||(!local&&pZip==null&&!patchUrl.startsWith("https://")))throw new StellaException("E-PKG-MISMATCH","Gói Android Azur thiếu bản gốc hoặc patch hai chiều có xác minh.",null);
    item.put("original_sha256",original);item.put("original_size",originalSize);item.put("patch_sha256",patchSha);item.put("patch_size",patchSize);item.put("patch_url",patchUrl);
    normalized.put(item);
    canonicalLines.add(path + ":" + size + ":" + digest + "\n");
