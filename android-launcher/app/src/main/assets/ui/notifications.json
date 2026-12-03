@@ -1,6 +1,15 @@
 {
-  "version": "1.1.0.1",
+  "version": "1.1.1.2",
   "announcements": [
+    {
+      "id": "AZUR-LOCAL-008",
+      "title": "Cập nhật Việt hoá v1.1.1.2 (RES 3330234)",
+      "date": "2026-12-04",
+      "body": "Đồng bộ 100% với bản Launcher PC v1.1.1.2 (03/12/2026 #36) cho Android RES 3330234: 76.351 chuỗi dịch (25.220 dòng thoại 130%), 3.567/3.573 chữ tĩnh UI, 41 prefab bố cục giao diện (thêm 7 prefab mới gồm pageSatiety, pageElementalRestraint, cellFormationHud, pageWearPet, moduleSelectPet...) và 4 bộ font UVN Vân chuẩn Android. Tối ưu gói .xorp in-place nhẹ gọn hơn và hỗ trợ khôi phục gốc 30 tệp đảo ngược 2 chiều an toàn.",
+      "platforms": [
+        "android"
+      ]
+    },
     {
       "id": "AZUR-LOCAL-007",
       "title": "Cập nhật Việt hoá v1.1.0.1 (RES 3283938)",

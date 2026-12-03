@@ -8,13 +8,13 @@ def main():
  out.mkdir(exist_ok=True)
  manifest=json.loads((ROOT/'app/src/main/assets/patch/manifest.json').read_text('utf-8'))
  local_pkg=json.loads((ROOT/'reports/LOCAL_PACKAGE.json').read_text('utf-8'))
- base='https://github.com/Airbone2107/AzurPromiliaVietnameseTranslation/releases/download/v1.1.0.1/'
+ base='https://github.com/Airbone2107/AzurPromiliaVietnameseTranslation/releases/download/v1.1.1.2/'
  pkg_name=Path(local_pkg['file']).name
  files=[]
  for f in manifest['files']:
   files.append(dict(path=f['relative'],size=f['candidateSize'],sha256=f['candidateSha256'],original_size=f['originalSize'],original_sha256=f['originalSha256'],asset_platform='android',patch_sha256=f['patchSha256'],patch_size=f['patchSize']))
  package_zip=dict(url=base+pkg_name,size=local_pkg['bytes'],sha256=local_pkg['sha256'])
- (out/'android_patch_manifest.json').write_text(json.dumps(dict(platform='android',game_package='com.Yostar.AzurpromiliaJP',client_game_version='*',resource_version=manifest['resourceVersion'],version=manifest.get('version','1.1.0.1'),package_zip=package_zip,files=files),indent=2),'utf-8')
+ (out/'android_patch_manifest.json').write_text(json.dumps(dict(platform='android',game_package='com.Yostar.AzurpromiliaJP',client_game_version='*',resource_version=manifest['resourceVersion'],version=manifest.get('version','1.1.1.2'),package_zip=package_zip,files=files),indent=2),'utf-8')
  sig=(ROOT/'reports/APK_SIGNATURE.txt').read_text('utf-8');cert=re.search(r'Signer #1 certificate SHA-256 digest: ([a-f0-9]+)',sig).group(1)
  channel=dict(platform='android',variant='localadb',application_id=build['package'],version_code=build['versionCode'],version_name=build['versionName'],apk_url=base+Path(build['apk']).name,size=build['bytes'],sha256=build['sha256'],signing_cert_sha256=cert)
  (out/'android_localadb_launcher.json').write_text(json.dumps(channel,indent=2),'utf-8')

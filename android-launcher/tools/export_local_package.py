@@ -12,7 +12,7 @@ def main():
                           original_size=f['originalSize'],original_sha256=f['originalSha256'],
                           asset_platform='android',patch_sha256=f['patchSha256'],patch_size=f['patchSize']))
     manifest=dict(format='azurvh-1',platform='android',game_package='com.Yostar.AzurpromiliaJP',
-                  client_game_version='*',resource_version=raw['resourceVersion'],version=raw.get('version','1.1.0.1-android-baseline'),files=files)
+                  client_game_version='*',resource_version=raw['resourceVersion'],version=raw.get('version','1.1.1.2-android-baseline'),files=files)
     build=json.loads((ROOT/'reports/BUILD_RESULT.json').read_text('utf-8'))
     dest=Path(build['apk']).parent/f"AzurPromilia-Android-RES{raw['resourceVersion']}.azurvh"
     with zipfile.ZipFile(dest,'w',zipfile.ZIP_STORED) as z:

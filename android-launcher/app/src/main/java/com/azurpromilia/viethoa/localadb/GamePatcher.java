@@ -51,7 +51,7 @@ final class GamePatcher {
   JSONObject raw;try(InputStream in=c.getAssets().open("patch/manifest.json")){raw=new JSONObject(new String(Store.readAll(in,4194304),StandardCharsets.UTF_8));}
   JSONArray fs=new JSONArray();for(int i=0;i<raw.getJSONArray("files").length();i++){JSONObject f=raw.getJSONArray("files").getJSONObject(i);fs.put(Store.obj("path",f.getString("relative"),"size",f.getLong("candidateSize"),"sha256",f.getString("candidateSha256"),"original_sha256",f.getString("originalSha256"),"original_size",f.getLong("originalSize"),"patch_asset",f.getString("patch"),"patch_sha256",f.getString("patchSha256"),"patch_size",f.getLong("patchSize")));}
   java.util.List<String> canonical=new java.util.ArrayList<>();for(int i=0;i<fs.length();i++){JSONObject f=fs.getJSONObject(i);canonical.add(f.getString("path")+":"+f.getLong("size")+":"+f.getString("sha256")+"\n");}java.util.Collections.sort(canonical);
-  return Store.obj("platform","android","game_package",Store.GAME,"client_game_version","*","resource_version",raw.getString("resourceVersion"),"version",raw.optString("version","1.1.0.1-android-baseline"),"files",fs,"bundled",true,"manifest_sha256",Store.digest(String.join("",canonical)));
+  return Store.obj("platform","android","game_package",Store.GAME,"client_game_version","*","resource_version",raw.getString("resourceVersion"),"version",raw.optString("version","1.1.1.2-android-baseline"),"files",fs,"bundled",true,"manifest_sha256",Store.digest(String.join("",canonical)));
  }
  JSONObject install(ChannelClient channel)throws Exception{return install(channel,null);}
  JSONObject install(ChannelClient channel,JSONObject manifest)throws Exception{
