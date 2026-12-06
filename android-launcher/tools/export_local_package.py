@@ -8,11 +8,14 @@ def main():
     raw=json.loads((asset/'patch/manifest.json').read_text('utf-8'))
     files=[]
     for f in raw['files']:
-        files.append(dict(path=f['relative'],size=f['candidateSize'],sha256=f['candidateSha256'],
-                          original_size=f['originalSize'],original_sha256=f['originalSha256'],
-                          asset_platform='android',patch_sha256=f['patchSha256'],patch_size=f['patchSize']))
+        entry=dict(path=f['relative'],size=f['candidateSize'],sha256=f['candidateSha256'],
+                   original_size=f['originalSize'],original_sha256=f['originalSha256'],
+                   asset_platform='android',patch_sha256=f['patchSha256'],patch_size=f['patchSize'])
+        if f.get('tier'): entry['tier']=f['tier']
+        if f.get('allowedCurrentSha256'): entry['allowed_current_sha256']=f['allowedCurrentSha256']
+        files.append(entry)
     manifest=dict(format='azurvh-1',platform='android',game_package='com.Yostar.AzurpromiliaJP',
-                  client_game_version='*',resource_version=raw['resourceVersion'],version=raw.get('version','1.1.1.2-android-baseline'),files=files)
+                  client_game_version='*',resource_version=raw['resourceVersion'],version=raw.get('version','1.1.1.8-android-baseline'),files=files)
     build=json.loads((ROOT/'reports/BUILD_RESULT.json').read_text('utf-8'))
     dest=Path(build['apk']).parent/f"AzurPromilia-Android-RES{raw['resourceVersion']}.azurvh"
     with zipfile.ZipFile(dest,'w',zipfile.ZIP_STORED) as z:

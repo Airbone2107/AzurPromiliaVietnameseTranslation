@@ -9,15 +9,15 @@
     device:{manufacturer:'',brand:'',model:'',release:'',sdk:0,oemFamily:'generic'},
     lastError:{},
     adb:{connected:false,paired:false,hasIdentity:false,host:'127.0.0.1',pairingPort:0,connectionPort:0,wirelessDebuggingState:-1,autoDisableWirelessAdb:true,status:'Chưa nối',notificationPairing:{active:false,stage:'',message:''}},
-    game:{installed:false,package:'com.Yostar.AzurpromiliaJP',root:'',gameVersion:'',resourceVersion:'',versionsKnown:false,noData:false,wrongEdition:''},
+    game:{installed:false,package:'com.Yostar.AzurpromiliaJP',root:'',gameVersion:'',resourceVersion:'',versionsKnown:false,noData:false,incompleteData:false,wrongEdition:''},
     github:{repo:'Airbone2107/AzurPromiliaVietnameseTranslation',branch:'main',announcementStatus:'Chưa đọc',releaseVersion:'',manifestStatus:'Chưa đọc',translationVersion:'',manifestSha256:'',message:'Chưa đồng bộ.'},
     notifications:[],payload:{available:false,compatible:false,updateAvailable:false,mismatchKind:'',supportedGameVersion:'',supportedResourceVersion:'',reason:'Đồng bộ GitHub để xem gói Android.'},
     config:{repo:'Airbone2107/AzurPromiliaVietnameseTranslation',branch:'main',host:'127.0.0.1',connectionPort:0,theme:'system',autoDisableWirelessAdb:true},
     update:{available:false,downloaded:false,message:'Chưa kiểm tra bản mới.'},recovery:{pending:false,message:''},receipt:{present:false,manifestSha256:''},
     officialUpdate:{checked:false,updateAvailable:false,vhModified:false,needsRestore:false,localGameVersion:'',localResourceVersion:'',latestGameVersion:'',latestResourceVersion:'',checkedAt:0},
-    guard:{shortcutPinned:false,shortcutPinnedByOs:false,shortcutCallbackReceived:false,shortcutPinAttempts:0,canPinShortcut:true,notificationsEnabled:true,wirelessDebuggingState:-1,pendingRestore:false,oemFamily:'generic'},
+    guard:{shortcutPinned:false,shortcutPinnedByOs:false,shortcutCallbackReceived:false,shortcutPinAttempts:0,canPinShortcut:true,notificationsEnabled:true,wirelessDebuggingState:-1,pendingRestore:false,promptSnoozed:false,oemFamily:'generic'},
     support:{methods:[]},
-    app:{versionName:'0.4.1',versionCode:5,variant:'localadb',theme:'system',resolvedTheme:'light'}
+    app:{versionName:'1.1.1.8',versionCode:8,variant:'localadb',theme:'system',resolvedTheme:'light'}
   };
 
   let state = initial, currentPage = 'overview';
@@ -143,7 +143,11 @@
     },
     samsung: {
       title: 'Lưu ý Samsung Galaxy (One UI)',
-      body: '• Số hiệu bản tạo nằm trong Thông tin phần mềm.\n• Có thể Chia đôi màn hình để nhập mã 6 số nhanh.'
+      body: '• Số hiệu bản tạo nằm trong Thông tin phần mềm.\n• One UI 6+: nếu nút Gỡ lỗi không dây bị mờ, tạm tắt "Trình tự động chặn" (Auto Blocker) trong Bảo mật & quyền riêng tư.\n• Có thể Chia đôi màn hình để nhập mã 6 số nhanh.'
+    },
+    nubia: {
+      title: 'Lưu ý nubia / RedMagic (RedMagic OS)',
+      body: '• Số bản dựng nằm trong Thông tin điện thoại; bật Gỡ lỗi không dây trong Hệ thống → Tuỳ chọn nhà phát triển.\n• Đặt Pin của launcher thành "Không hạn chế" để tránh bị ngắt Local ADB khi chuyển app.'
     },
     vivo: {
       title: 'Lưu ý Vivo / iQOO',
@@ -391,9 +395,10 @@
       if (state.adb.hasIdentity) return {action:'autoConnect',caption:'Kết nối nhanh Local ADB',icon:'wifi',note:'Bật Wi-Fi + Gỡ lỗi không dây rồi chạm.'};
       return {page:'adb',caption:'Kết nối Local ADB',icon:'shield',note:'Ghép đôi 1 lần trực tiếp trên điện thoại.'};
     }
-    if (!state.game.installed || !state.game.root || !state.game.versionsKnown) {
+    if (!state.game.installed || !state.game.root || !state.game.versionsKnown || state.game.incompleteData) {
       if (state.game.wrongEdition) return {action:'detect',caption:'Tìm lại bản JP',icon:'search',note:'Đang thấy bản ' + state.game.wrongEdition + '.'};
       if (state.game.noData) return {action:'launchGame',caption:'Mở game tải dữ liệu',icon:'play',note:'Mở Azur Promilia 1 lần rồi quay lại.'};
+      if (state.game.incompleteData) return {action:'launchGame',caption:'Mở game tải đủ dữ liệu',icon:'play',note:'Game mới tải bảng kê, chưa tải xong tài nguyên. Mở game vào màn hình chính rồi thoát hẳn game.'};
       return {action:'detect',caption:'Tìm và kiểm tra game',icon:'search',note:'Quét tìm Azur Promilia trên điện thoại.'};
     }
     if (!state.payload.available) return {action:'sync',caption:'Đồng bộ gói Android',icon:'refresh',note:'Tải danh sách gói Việt hoá từ GitHub.'};
@@ -514,13 +519,13 @@
     $('cancel-pairing').hidden = !adb.notificationPairing.active;
     $('cancel-pairing').disabled = !!state.mutating;
 
-    text('game-name', game.installed && game.versionsKnown ? 'Game ✓' : 'Tìm game');
-    text('game-summary', game.versionsKnown ? ('v' + game.gameVersion) : (game.wrongEdition ? 'Sai bản' : (game.noData ? 'Chưa có data' : 'Chưa thấy')));
+    text('game-name', game.installed && game.versionsKnown && !game.incompleteData ? 'Game ✓' : 'Tìm game');
+    text('game-summary', game.incompleteData ? 'Thiếu data' : (game.versionsKnown ? ('v' + game.gameVersion) : (game.wrongEdition ? 'Sai bản' : (game.noData ? 'Chưa có data' : 'Chưa thấy'))));
     text('game-root', game.root || 'Chưa tìm thấy');
 
     // Sync 3-step beginner stepper on Home
     const step1Done = !!adb.connected;
-    const step2Done = !!(game.installed && game.versionsKnown);
+    const step2Done = !!(game.installed && game.versionsKnown && !game.incompleteData);
     const step3Done = !!(rc.present && !rc.stale && !p.updateAvailable);
     const qs1 = $('qstep-adb'), qs2 = $('qstep-game'), qs3 = $('qstep-done');
     if (qs1) { qs1.classList.toggle('done', step1Done); qs1.classList.toggle('current', !step1Done); }
@@ -649,7 +654,7 @@
     text('github-state', lines.join('\n'));
 
     text('github-summary', p.available ? ('Bản dịch ' + String(p.version || gh.translationVersion || '').replace(/-android-baseline$/i, '') + ' đã sẵn sàng cài.') : (gh.message || 'Chưa tải danh sách bản dịch mới.'));
-    text('app-version', 'v' + (state.app.versionName || '0.4.1') + ' (' + (state.app.versionCode || 5) + ')');
+    text('app-version', 'v' + (state.app.versionName || '1.1.1.8') + ' (' + (state.app.versionCode || 8) + ')');
     text('update-state', state.update.message || 'Chưa kiểm tra bản cập nhật mới.');
     $('install-update').hidden = !state.update.available && !state.update.downloaded;
     $('install-update').querySelector('span').textContent = state.update.downloaded ? 'Cài APK mới' : 'Tải bản cập nhật';
@@ -860,14 +865,12 @@
     }
   }
 
-  const SW_SNOOZE_KEY = 'azur_shortcut_prompt_snooze_until';
   function isShortcutPromptSnoozed() {
-    try { return Number(localStorage.getItem(SW_SNOOZE_KEY) || 0) > Date.now(); }
-    catch (_) { return false; }
+    return !!(state.guard && state.guard.promptSnoozed);
   }
   function snoozeShortcutPrompt24h() {
-    try { localStorage.setItem(SW_SNOOZE_KEY, String(Date.now() + 24 * 60 * 60 * 1000)); }
-    catch (_) {}
+    if (state.guard) state.guard.promptSnoozed = true;
+    request('snoozeShortcutPrompt');
   }
 
   function renderShortcutWizard() {
@@ -1144,8 +1147,8 @@
     if (!/^\d{6}$/.test(code)) { message('Cần mã 6 số', 'Nhập đủ 6 chữ số đang hiển thị trên cửa sổ ghép đôi.', false, {level:'warning'}); return; }
     request('pair', {host:$('adb-host').value.trim(), pairingPort, code}); $('pair-code').value = '';
   });
-  $('manual-connect').addEventListener('click', () => { haptic(); const connectionPort = port('connect-port'); if (connectionPort != null) request('connect', {host:$('adb-host').value.trim(), connectionPort,officialMetadataUrl:$('official-metadata').value.trim()}); });
-  $('save-settings').addEventListener('click', () => { haptic(); const raw = $('connect-port').value.trim(); const connectionPort = raw ? port('connect-port') : 0; if (connectionPort == null) return; request('saveSettings', {repo:$('repo').value.trim(), branch:$('branch').value.trim(), host:$('adb-host').value.trim(), connectionPort}); });
+  $('manual-connect').addEventListener('click', () => { haptic(); const connectionPort = port('connect-port'); if (connectionPort != null) request('connect', {host:$('adb-host').value.trim(), connectionPort}); });
+  $('save-settings').addEventListener('click', () => { haptic(); const raw = $('connect-port').value.trim(); const connectionPort = raw ? port('connect-port') : 0; if (connectionPort == null) return; request('saveSettings', {repo:$('repo').value.trim(), branch:$('branch').value.trim(), host:$('adb-host').value.trim(), connectionPort, officialMetadataUrl:$('official-metadata').value.trim()}); });
 
   $('last-error-open').addEventListener('click', () => { haptic(); request('openLastError', {id: $('last-error-strip').dataset.reportId || ''}); });
   $('last-error-copy').addEventListener('click', () => { haptic(); request('copyError', {id: $('last-error-strip').dataset.reportId || ''}); });

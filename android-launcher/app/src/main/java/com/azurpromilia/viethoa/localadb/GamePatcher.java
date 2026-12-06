@@ -17,6 +17,18 @@ final class GamePatcher {
  static boolean hasPending(Context c){File f=Store.internal(c,"state/receipt_before.json");return PatchEngine.pending(c)||f.exists()||new File(f+".bak").exists();}
  boolean pending(){return hasPending(c);}
  private String sh(String cmd)throws Exception{return adb.exec(cmd,110000);}
+ private static String pickActiveVersion(Set<String> defVers,Set<String> rawVers,String defMark,String rawMark){
+  if(!defMark.isEmpty()&&defMark.equals(rawMark)&&defVers.contains(defMark)&&rawVers.contains(defMark))return defMark;
+  if(defVers.size()==1&&defVers.equals(rawVers))return defVers.iterator().next();
+  // When YooAsset keeps an older manifest file alongside a newer one after a game update, pick the highest common numeric version.
+  long best=-1L;String bestStr="";
+  for(String v:defVers){
+   if(rawVers.contains(v)&&v.matches("[0-9]{1,16}")){
+    long n=Long.parseLong(v);if(n>best){best=n;bestStr=v;}
+   }
+  }
+  return bestStr;
+ }
  JSONObject detect()throws Exception{
   if(!adb.verified)throw new StellaException("E-ADB-NOT-CONNECTED","Hãy kết nối Local ADB trước.",null);
   String user=sh("am get-current-user").trim();if(!user.equals(Integer.toString(android.os.Process.myUid()/100000)))throw new StellaException("E-GAME-ROOT-CHANGED","Launcher và game phải thuộc cùng người dùng Android.",null);
@@ -28,17 +40,48 @@ final class GamePatcher {
   }
   String root="/storage/emulated/"+user+"/Android/data/"+Store.GAME+"/files";
   String aid=sh("settings --user "+user+" get secure android_id");String device=sh("getprop ro.product.device");String binding=Store.digest(aid+"|"+device+"|"+user+"|"+Store.GAME);
-  String names=sh("if [ -d "+Store.q(root+"/.res/default_package/ManifestFiles")+" ]; then ls -1 "+Store.q(root+"/.res/default_package/ManifestFiles")+"; fi");
+  String defMfDir=root+"/.res/default_package/ManifestFiles";
+  String rawMfDir=root+"/.res/raw_base_package/ManifestFiles";
+  String names=sh("if [ -d "+Store.q(defMfDir)+" ]; then ls -1 "+Store.q(defMfDir)+"; fi");
   Set<String> resources=new HashSet<>();java.util.regex.Matcher m=java.util.regex.Pattern.compile("0release_default_package_([0-9]+)\\.bytes").matcher(names);while(m.find())resources.add(m.group(1));
-  String pkg=sh("dumpsys package "+Store.q(Store.GAME)+" | grep 'versionName=' | head -n 1");String game=pkg.replaceFirst("(?s).*versionName=","").trim().split("\\s+")[0];if(!game.matches("[0-9][A-Za-z0-9_.-]*"))game="";
-  String rawNames=sh("if [ -d "+Store.q(root+"/.res/raw_base_package/ManifestFiles")+" ]; then ls -1 "+Store.q(root+"/.res/raw_base_package/ManifestFiles")+"; fi");
+  String rawNames=sh("if [ -d "+Store.q(rawMfDir)+" ]; then ls -1 "+Store.q(rawMfDir)+"; fi");
   Set<String> rawVersions=new HashSet<>();java.util.regex.Matcher rawMatch=java.util.regex.Pattern.compile("0release_raw_base_package_([0-9]+)\\.bytes").matcher(rawNames);while(rawMatch.find())rawVersions.add(rawMatch.group(1));
-  String resource=resources.size()==1&&resources.equals(rawVersions)?resources.iterator().next():"";
-  target=Store.obj("installed",true,"package",Store.GAME,"root",root,"user",user,"deviceId",binding,"binding",binding,"versionsKnown",!game.isEmpty()&&!resource.isEmpty(),"gameVersion",game,"resourceVersion",resource,"noData",names.trim().isEmpty()||rawNames.trim().isEmpty(),"reason",names.trim().isEmpty()||rawNames.trim().isEmpty()?"Hãy mở Azur Promilia JP và tải đủ dữ liệu trước.":resource.isEmpty()?"Manifest default_package và raw_base_package không cùng một phiên bản. Hãy hoàn tất cập nhật dữ liệu trong game rồi kiểm tra lại.":"");
+  String defMark=sh("if [ -f "+Store.q(defMfDir+"/0release_default_package.version")+" ]; then cat "+Store.q(defMfDir+"/0release_default_package.version")+"; fi").trim();
+  String rawMark=sh("if [ -f "+Store.q(rawMfDir+"/0release_raw_base_package.version")+" ]; then cat "+Store.q(rawMfDir+"/0release_raw_base_package.version")+"; fi").trim();
+  String resource=pickActiveVersion(resources,rawVersions,defMark,rawMark);
+  String game="";
+  try{
+   String pkg=sh("dumpsys package "+Store.q(Store.GAME)+" | grep 'versionName=' | head -n 1 || true");
+   game=pkg.replaceFirst("(?s).*versionName=","").trim().split("\\s+")[0];
+  }catch(Exception ignored){}
+  if(!game.matches("[0-9][A-Za-z0-9_.-]*")){
+   try{String pmVer=c.getPackageManager().getPackageInfo(Store.GAME,0).versionName;if(pmVer!=null&&pmVer.matches("[0-9][A-Za-z0-9_.-]*"))game=pmVer;else game="";}catch(Exception ignored){game="";}
+  }
+  boolean manifestMissing=names.trim().isEmpty()||rawNames.trim().isEmpty();
+  boolean incompleteBundles=false;
+  int rawBundleCount=0,defBundleCount=0;
+  if(!manifestMissing){
+   String counts=sh("r=0; if [ -d "+Store.q(root+"/.res/raw_base_package/BundleFiles")+" ]; then r=$(ls -1 "+Store.q(root+"/.res/raw_base_package/BundleFiles")+" 2>/dev/null | grep -c '\\.r$' || true); fi; d=0; if [ -d "+Store.q(root+"/.res/default_package/BundleFiles")+" ]; then d=$(ls -1 "+Store.q(root+"/.res/default_package/BundleFiles")+" 2>/dev/null | grep -c '\\.r$' || true); fi; echo \"$r $d\"");
+   String[] cp=counts.trim().split("\\s+");
+   try{if(cp.length>=2){rawBundleCount=Integer.parseInt(cp[0]);defBundleCount=Integer.parseInt(cp[1]);}}catch(NumberFormatException ignored){}
+   if(rawBundleCount<1||defBundleCount<5)incompleteBundles=true;
+  }
+  String reason="";
+  if(manifestMissing)reason="Hãy mở Azur Promilia JP và tải đủ dữ liệu trước.";
+  else if(incompleteBundles)reason="Game mới tải bảng kê (RES "+(resource.isEmpty()?"?":resource)+") nhưng chưa tải xong gói dữ liệu tài nguyên (BundleFiles: "+defBundleCount+" tệp). Hãy mở Azur Promilia JP chờ tải dữ liệu vào màn hình chính, thoát hẳn game rồi kiểm tra lại.";
+  else if(resource.isEmpty())reason="Manifest default_package và raw_base_package không cùng một phiên bản. Hãy hoàn tất cập nhật dữ liệu trong game rồi kiểm tra lại.";
+  target=Store.obj("installed",true,"package",Store.GAME,"root",root,"user",user,"deviceId",binding,"binding",binding,"versionsKnown",!game.isEmpty()&&!resource.isEmpty(),"gameVersion",game,"resourceVersion",resource,"noData",manifestMissing,"incompleteData",incompleteBundles,"rawBundleCount",rawBundleCount,"defaultBundleCount",defBundleCount,"reason",reason);
   Store.write(Store.internal(c,"game_observation.json"),target);
   return target;
  }
- private JSONObject requireTarget()throws Exception{JSONObject t=detect();if(!t.optBoolean("installed"))throw new StellaException(t.optString("wrongEdition").isEmpty()?"E-NO-GAME":"E-GAME-WRONG-EDITION",t.optString("reason"),null);if(t.optBoolean("noData"))throw new StellaException("E-GAME-NO-DATA",t.optString("reason"),null);if(!t.optBoolean("versionsKnown"))throw new StellaException("E-GAME-VERSION","Chưa xác định được phiên bản game và tài nguyên.",null);return t;}
+ private JSONObject requireTarget()throws Exception{
+  JSONObject t=detect();
+  if(!t.optBoolean("installed"))throw new StellaException(t.optString("wrongEdition").isEmpty()?"E-NO-GAME":"E-GAME-WRONG-EDITION",t.optString("reason"),null);
+  if(t.optBoolean("noData"))throw new StellaException("E-GAME-NO-DATA",t.optString("reason"),null);
+  if(t.optBoolean("incompleteData"))throw new StellaException("E-GAME-INCOMPLETE",t.optString("reason"),null);
+  if(!t.optBoolean("versionsKnown"))throw new StellaException("E-GAME-VERSION","Chưa xác định được phiên bản game và tài nguyên.",null);
+  return t;
+ }
  private File receiptFile()throws Exception{return Store.internal(c,"receipts/"+requireTarget().getString("binding")+".json");}
  JSONObject receiptState(){try{
   JSONObject t=target;if(t==null||!t.optBoolean("installed"))return Store.obj("present",false);
@@ -49,16 +92,23 @@ final class GamePatcher {
  JSONObject checkForLaunch()throws Exception{requireTarget();if(pending())throw new StellaException("E-RECOVERY-REQUIRED","Có phiên gián đoạn cần phục hồi trước khi mở game.",null);JSONObject receipt=receiptState();if(receipt.optBoolean("unreadable"))throw new StellaException("E-JOURNAL","Không đọc được biên bản cài đặt.",null);if(receipt.optBoolean("present")&&receipt.optBoolean("stale"))throw new StellaException("E-VER-CHANGED","Game hoặc tài nguyên đã đổi sau khi cài Việt hóa. Hãy khôi phục gốc trước.",null);return installedEngine().checkForLaunch();}
  static JSONObject bundled(Context c)throws Exception{
   JSONObject raw;try(InputStream in=c.getAssets().open("patch/manifest.json")){raw=new JSONObject(new String(Store.readAll(in,4194304),StandardCharsets.UTF_8));}
-  JSONArray fs=new JSONArray();for(int i=0;i<raw.getJSONArray("files").length();i++){JSONObject f=raw.getJSONArray("files").getJSONObject(i);fs.put(Store.obj("path",f.getString("relative"),"size",f.getLong("candidateSize"),"sha256",f.getString("candidateSha256"),"original_sha256",f.getString("originalSha256"),"original_size",f.getLong("originalSize"),"patch_asset",f.getString("patch"),"patch_sha256",f.getString("patchSha256"),"patch_size",f.getLong("patchSize")));}
+  JSONArray fs=new JSONArray();
+  for(int i=0;i<raw.getJSONArray("files").length();i++){
+   JSONObject f=raw.getJSONArray("files").getJSONObject(i);
+   JSONObject item=Store.obj("path",f.getString("relative"),"size",f.getLong("candidateSize"),"sha256",f.getString("candidateSha256"),"original_sha256",f.getString("originalSha256"),"original_size",f.getLong("originalSize"),"patch_asset",f.getString("patch"),"patch_sha256",f.getString("patchSha256"),"patch_size",f.getLong("patchSize"));
+   if(!f.optString("tier","").isEmpty())item.put("tier",f.optString("tier"));
+   if(f.optJSONArray("allowedCurrentSha256")!=null)item.put("allowed_current_sha256",f.optJSONArray("allowedCurrentSha256"));
+   fs.put(item);
+  }
   java.util.List<String> canonical=new java.util.ArrayList<>();for(int i=0;i<fs.length();i++){JSONObject f=fs.getJSONObject(i);canonical.add(f.getString("path")+":"+f.getLong("size")+":"+f.getString("sha256")+"\n");}java.util.Collections.sort(canonical);
-  return Store.obj("platform","android","game_package",Store.GAME,"client_game_version","*","resource_version",raw.getString("resourceVersion"),"version",raw.optString("version","1.1.1.2-android-baseline"),"files",fs,"bundled",true,"manifest_sha256",Store.digest(String.join("",canonical)));
+  return Store.obj("platform","android","game_package",Store.GAME,"client_game_version","*","resource_version",raw.getString("resourceVersion"),"version",raw.optString("version","1.1.1.8-android-baseline"),"files",fs,"bundled",true,"manifest_sha256",Store.digest(String.join("",canonical)));
  }
  JSONObject install(ChannelClient channel)throws Exception{return install(channel,null);}
  JSONObject install(ChannelClient channel,JSONObject manifest)throws Exception{
   JSONObject t=requireTarget();if(manifest==null){JSONObject sync=channel.sync();manifest=sync.optJSONObject("manifest");}if(manifest==null)throw new StellaException("E-NO-PACKAGE","Chưa có gói Android tương thích.",null);
   if(!VersionCompatibility.matchesBoth(manifest.getString("client_game_version"),manifest.getString("resource_version"),t.getString("gameVersion"),t.getString("resourceVersion")))throw new StellaException("E-PKG-MISMATCH","Gói Việt hóa chưa khớp phiên bản Azur trên máy.",null);
   JSONObject engineManifest=engineManifest(manifest);File rf=receiptFile();JSONObject previous=Store.atomicExists(rf)?Store.read(rf):null;
-  JSONObject r=Store.obj("version",manifest.getString("version"),"gameVersion",t.getString("gameVersion"),"resourceVersion",t.getString("resourceVersion"),"manifestSha256",manifest.getString("manifest_sha256"),"files",manifest.getJSONArray("files"),"engineManifest",engineManifest,"binding",t.getString("binding"),"restored",false,"pending",true,"installedAt",System.currentTimeMillis());
+  JSONObject r=Store.obj("package",Store.GAME,"version",manifest.getString("version"),"gameVersion",t.getString("gameVersion"),"resourceVersion",t.getString("resourceVersion"),"manifestSha256",manifest.getString("manifest_sha256"),"files",manifest.getJSONArray("files"),"engineManifest",engineManifest,"binding",t.getString("binding"),"restored",false,"pending",true,"installedAt",System.currentTimeMillis());
   Store.write(Store.internal(c,"state/receipt_before.json"),Store.obj("present",previous!=null,"receipt",previous==null?JSONObject.NULL:previous,"binding",t.getString("binding")));
   Store.write(rf,r);RuntimeState.sink=progress;
   try{new PatchEngine(c,adb,engineManifest).change(false);r.put("pending",false);Store.write(rf,r);Store.internal(c,"state/receipt_before.json").delete();return r;}
@@ -89,13 +139,24 @@ final class GamePatcher {
     patch=local.getAbsolutePath();
    }
    JSONObject e=Store.obj("relative",relative(f.getString("path")),"originalSha256",f.getString("original_sha256"),"candidateSha256",f.getString("sha256"),"originalSize",f.getLong("original_size"),"candidateSize",f.getLong("size"),"patch",patch,"patchSha256",f.getString("patch_sha256"));
-   JSONArray allowed=new JSONArray();if(old!=null&&old.optString("resourceVersion").equals(manifest.getString("resource_version"))){JSONArray prev=old.optJSONArray("files");if(prev!=null)for(int j=0;j<prev.length();j++){JSONObject p=prev.getJSONObject(j);if(p.optString("path").equals(f.getString("path"))&&p.optString("original_sha256").equals(f.getString("original_sha256")))allowed.put(p.getString("sha256"));}}
+   if(!f.optString("tier","").isEmpty())e.put("tier",f.optString("tier"));
+   LinkedHashSet<String> allowedSet=new LinkedHashSet<>();
+   JSONArray declaredPrev=f.optJSONArray("allowed_current_sha256");
+   if(declaredPrev!=null)for(int j=0;j<declaredPrev.length();j++){String h=declaredPrev.optString(j,"").toLowerCase(Locale.ROOT);if(h.matches("[a-f0-9]{64}"))allowedSet.add(h);}
+   if(old!=null&&old.optString("resourceVersion").equals(manifest.getString("resource_version"))){
+    JSONArray prev=old.optJSONArray("files");
+    if(prev!=null)for(int j=0;j<prev.length();j++){
+     JSONObject p=prev.getJSONObject(j);
+     if(p.optString("path").equals(f.getString("path"))&&p.optString("original_sha256").equals(f.getString("original_sha256")))allowedSet.add(p.getString("sha256"));
+    }
+   }
+   JSONArray allowed=new JSONArray();for(String h:allowedSet)allowed.put(h);
    e.put("allowedCurrentSha256",allowed);fs.put(e);
   }
   return Store.obj("resourceVersion",manifest.getString("resource_version"),"files",fs);
  }
  private PatchEngine installedEngine()throws Exception{File r=receiptFile();if(Store.atomicExists(r)){JSONObject j=Store.read(r);if(j.has("engineManifest"))return new PatchEngine(c,adb,j.getJSONObject("engineManifest"));}return new PatchEngine(c,adb);}
- JSONObject verify()throws Exception{requireTarget();RuntimeState.sink=progress;try{JSONObject r=installedEngine().check();if(r.getInt("vietnamese")!=r.getInt("total"))throw new StellaException("E-VERIFY","Dữ liệu Việt hóa chưa còn nguyên vẹn.",null);return Store.obj("files",r.getInt("total"),"version",receiptState().optString("version"));}finally{RuntimeState.sink=null;}}
+ JSONObject verify()throws Exception{requireTarget();RuntimeState.sink=progress;try{JSONObject r=installedEngine().check();if(r.getInt("vietnamese")!=r.getInt("total")){if(r.getInt("vietnamese")==0&&r.getInt("original")==r.getInt("total")&&!receiptState().optBoolean("present"))throw new StellaException("E-NO-RECEIPT","Chưa có biên bản cài Việt hoá trên máy (dữ liệu hiện đang là bản gốc tiếng Nhật).",null);throw new StellaException("E-FILE-MISMATCH","Tệp bản dịch không khớp ("+r.getInt("vietnamese")+"/"+r.getInt("total")+" tệp Việt hoá). Hãy bấm Cài / Cập nhật Việt hoá lại.",null);}return Store.obj("files",r.getInt("total"),"version",receiptState().optString("version"));}finally{RuntimeState.sink=null;}}
  boolean forceStopGame()throws Exception{sh("am force-stop "+Store.q(Store.GAME));return true;}
  JSONObject restore()throws Exception{requireTarget();RuntimeState.sink=progress;try{installedEngine().change(true);File f=receiptFile();if(Store.atomicExists(f)){JSONObject r=Store.read(f);r.put("restored",true);Store.write(f,r);}OfficialAndroidClient.clearGuardAlertAfterRestore(c);return Store.obj("message","Đã khôi phục các tệp gốc Azur và đối chiếu SHA-256 đầy đủ.");}finally{RuntimeState.sink=null;}}
  private void restorePreviousReceipt()throws Exception{File before=Store.internal(c,"state/receipt_before.json");if(!Store.atomicExists(before))return;JSONObject b=Store.read(before);String id=b.getString("binding");if(!id.matches("[a-f0-9]{64}"))throw new StellaException("E-JOURNAL","Biên bản phục hồi không hợp lệ.",null);File rf=Store.internal(c,"receipts/"+id+".json");if(b.getBoolean("present"))Store.write(rf,b.getJSONObject("receipt"));else new android.util.AtomicFile(rf).delete();new android.util.AtomicFile(before).delete();}

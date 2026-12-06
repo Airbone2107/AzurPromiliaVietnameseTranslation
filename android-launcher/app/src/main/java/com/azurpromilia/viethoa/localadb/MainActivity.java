@@ -45,7 +45,7 @@ public final class MainActivity extends Activity implements LauncherService.List
    "pair", "connect", "autoConnect", "disconnect", "disableWirelessAdb",
    "startPairingNotification", "cancelPairing", "detect", "install", "verify", "restore", "recover",
    "checkUpdate", "installUpdate", "checkOfficialUpdate", "guardRestore",
-   "pinGuardShortcut", "checkGuardShortcut", "confirmShortcutQuirk",
+   "pinGuardShortcut", "checkGuardShortcut", "confirmShortcutQuirk", "snoozeShortcutPrompt",
    "openAppInfoSettings", "openGuardAlert",
    "openWirelessSettings", "openWifiSettings",
    "openAppNotifications", "openBatterySettings", "openUnknownSources", "launchGame", "openPlayStore",
@@ -292,6 +292,11 @@ public final class MainActivity extends Activity implements LauncherService.List
     case "confirmShortcutQuirk": {
      ShortcutGuardHelper.markManualQuirkAck(this, true);
      checkGuardShortcut();
+     break;
+    }
+    case "snoozeShortcutPrompt": {
+     ShortcutGuardHelper.snoozePrompt24h(this);
+     emitState();
      break;
     }
     case "openGuardAlert": {
@@ -899,7 +904,7 @@ public final class MainActivity extends Activity implements LauncherService.List
    if (adb == null || !adb.optBoolean("connected")) return;
    JSONObject pl = s.optJSONObject("payload");
    String rc = pl == null ? "" : pl.optString("reasonCode", "");
-   if ("E-PKG-MISMATCH".equals(rc) || "E-GAME-NO-DATA".equals(rc) || "E-GAME-VERSION".equals(rc)) {
+   if ("E-PKG-MISMATCH".equals(rc) || "E-GAME-NO-DATA".equals(rc) || "E-GAME-INCOMPLETE".equals(rc) || "E-GAME-VERSION".equals(rc)) {
     lastResumeDetectAt = now;
     LauncherService.dispatch(this, "detect", new JSONObject());
    }
@@ -971,11 +976,13 @@ public final class MainActivity extends Activity implements LauncherService.List
   if ("xiaomi".equals(oem)) {
    oemHint = "1. Bấm \"Mở Thông tin điện thoại\".\n2. Chạm liên tiếp 7 lần vào \"Phiên bản OS / HyperOS / MIUI\".\n3. Trong Tuỳ chọn nhà phát triển, nhớ bật thêm \"Gỡ lỗi USB (Cài đặt bảo mật)\".";
   } else if ("samsung".equals(oem)) {
-   oemHint = "1. Bấm \"Mở Thông tin điện thoại\" → chọn \"Thông tin phần mềm\".\n2. Chạm liên tiếp 7 lần vào \"Số hiệu bản tạo\".\n3. Quay lại Cài đặt → Tuỳ chọn nhà phát triển → bật Gỡ lỗi không dây.";
+   oemHint = "1. Bấm \"Mở Thông tin điện thoại\" → chọn \"Thông tin phần mềm\".\n2. Chạm liên tiếp 7 lần vào \"Số hiệu bản tạo\".\n3. Nếu mục Gỡ lỗi không dây bị mờ (One UI 6+), vào Cài đặt → Bảo mật & quyền riêng tư → tạm tắt \"Trình tự động chặn\" (Auto Blocker).";
   } else if ("oppo".equals(oem)) {
    oemHint = "1. Bấm \"Mở Thông tin điện thoại\" → chọn \"Phiên bản\" (Version).\n2. Chạm liên tiếp 7 lần vào \"Số bản dựng\" (Build number).\n3. Trong Tuỳ chọn nhà phát triển, cuộn xuống cuối và BẬT \"Tắt giám sát quyền\".";
   } else if ("vivo".equals(oem)) {
    oemHint = "1. Bấm \"Mở Thông tin điện thoại\" → chọn \"Thông tin phần mềm\".\n2. Chạm liên tiếp 7 lần vào \"Số bản dựng\".\n3. Quay lại Hệ thống → Tuỳ chọn nhà phát triển → bật Gỡ lỗi không dây.";
+  } else if ("nubia".equals(oem)) {
+   oemHint = "1. Bấm \"Mở Thông tin điện thoại\" → chạm liên tiếp 7 lần vào \"Số bản dựng\" (Build number).\n2. Vào Cài đặt → Hệ thống & cập nhật → Tuỳ chọn nhà phát triển → bật \"Gỡ lỗi không dây\".\n3. Giữ Wi-Fi bật ổn định và chọn Pin \"Không hạn chế\" cho launcher nếu bị ngắt khi ẩn app.";
   } else {
    oemHint = "1. Bấm \"Mở Thông tin điện thoại\" bên dưới.\n2. Tìm dòng \"Số bản dựng\" (Build Number) hoặc \"Phiên bản phần mềm\".\n3. Chạm liên tiếp 7 lần cho đến khi máy báo \"Bạn đã là nhà phát triển!\".";
   }

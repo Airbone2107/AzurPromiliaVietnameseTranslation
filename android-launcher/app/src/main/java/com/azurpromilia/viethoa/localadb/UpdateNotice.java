@@ -29,7 +29,7 @@ final class UpdateNotice {
   android.content.SharedPreferences cached=c.getSharedPreferences("installed_translation",Context.MODE_PRIVATE);if(cached.contains("version"))return cached.getString("version","");
   java.io.File dir=Store.internal(c,"receipts"),files[]=dir.listFiles((d,n)->n.matches("[0-9a-f]{64}\\.json"));
   if(files==null||files.length!=1)return "";
-  try{JSONObject receipt=Store.read(files[0]);String binding=receipt.optString("binding"),v=receipt.optString("version");if(!files[0].getName().equals(binding+".json")||!Store.GAME.equals(receipt.optString("package"))||receipt.optJSONArray("files")==null||receipt.getJSONArray("files").length()==0||!v.matches("[vV]?[0-9]+(\\.[0-9]+)*"))return "";return v;}catch(Exception ignored){return "";}
+  try{JSONObject receipt=Store.read(files[0]);String binding=receipt.optString("binding"),v=receipt.optString("version"),pkg=receipt.optString("package");if(!files[0].getName().equals(binding+".json")||(!pkg.isEmpty()&&!Store.GAME.equals(pkg))||receipt.optBoolean("restored")||receipt.optJSONArray("files")==null||receipt.getJSONArray("files").length()==0||!v.matches("[vV]?[0-9]+(\\.[0-9]+)*"))return "";return v;}catch(Exception ignored){return "";}
  }
  static boolean currentChannel(Context c,String repo){try{JSONObject cfg=Store.config(c);Store.validateConfig(cfg);return (cfg.getString("repo")+"/"+cfg.getString("branch")).equals(repo);}catch(Exception e){return false;}}
  static synchronized void channelChanged(Context c){

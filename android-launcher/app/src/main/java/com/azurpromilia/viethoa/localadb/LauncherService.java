@@ -118,8 +118,8 @@ public final class LauncherService extends Service {
   } catch (Exception e) {
    support = Store.obj("methods", new JSONArray());
   }
-  String appVer = "1.1.1.2";
-  long appCode = 7;
+  String appVer = "1.1.1.8";
+  long appCode = 8;
   try {
    PackageInfo pi = c.getPackageManager().getPackageInfo(Store.APP, 0);
    appVer = pi.versionName;
@@ -528,7 +528,7 @@ public final class LauncherService extends Service {
       setMessage("Đã đọc thông tin game thực tế từ thiết bị.");
       break;
      case "install": {
-      JSONObject prefetched = (manifest != null && manifestSyncedAt > 0 && SystemClock.elapsedRealtime() - manifestSyncedAt < 60000L) ? manifest : null;
+      JSONObject prefetched = (manifest != null && (manifest.optBoolean("local") || (manifestSyncedAt > 0 && SystemClock.elapsedRealtime() - manifestSyncedAt < 60000L))) ? manifest : null;
       JSONObject receipt = patcher.install(new ChannelClient(this), prefetched);
       detectGame();
       int installedCount = receipt.getJSONArray("files").length();
@@ -862,7 +862,8 @@ public final class LauncherService extends Service {
     ? VersionCompatibility.diagnose(mGame, mRes, gVer, rVer)
     : null;
   boolean strictMatch = diag != null && diag.isMatch();
-  boolean compatible = available && adb.verified && game.optBoolean("installed") && strictMatch;
+  boolean incompleteData = game.optBoolean("incompleteData", false);
+  boolean compatible = available && adb.verified && game.optBoolean("installed") && !incompleteData && strictMatch;
   String mismatchKind = (diag != null && !diag.isMatch()) ? diag.kind : "";
   String supportedGame = diag != null ? diag.declaredGameSummary : VersionCompatibility.summarizeDeclared(mGame, false);
   String supportedRes = diag != null ? diag.declaredResourceSummary : VersionCompatibility.summarizeDeclared(mRes, true);
@@ -883,6 +884,7 @@ public final class LauncherService extends Service {
     : !wrongEdition.isEmpty() ? game.optString("reason", "Phát hiện Azur Promilia bản khu vực khác (" + wrongEdition + ").")
     : !game.optBoolean("installed") ? "Chưa tìm thấy game Azur Promilia (JP) trên máy."
     : noData ? game.optString("reason", "Chưa thấy thư mục dữ liệu game. Hãy mở Azur Promilia 1 lần tải dữ liệu rồi kiểm tra lại.")
+    : incompleteData ? game.optString("reason", "Game chưa tải đủ dữ liệu tài nguyên. Hãy mở Azur Promilia JP chờ tải xong vào màn hình chính, thoát hẳn game rồi kiểm tra lại.")
     : !versionsKnown ? "Chưa đọc được phiên bản game và tài nguyên. Hãy mở game tải đủ dữ liệu rồi kiểm tra lại."
     : strictMatch ? "Gói Android khớp phiên bản đã đọc."
     : mismatchReason;
@@ -906,6 +908,7 @@ public final class LauncherService extends Service {
     : !wrongEdition.isEmpty() ? "E-GAME-WRONG-EDITION"
     : !game.optBoolean("installed") ? "E-NO-GAME"
     : noData ? "E-GAME-NO-DATA"
+    : incompleteData ? "E-GAME-INCOMPLETE"
     : !versionsKnown ? "E-GAME-VERSION"
     : "E-PKG-MISMATCH";
   state.put("payload", Store.obj(

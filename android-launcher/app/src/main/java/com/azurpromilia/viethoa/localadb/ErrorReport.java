@@ -72,6 +72,7 @@ final class ErrorReport {
   if (m.contains("google")) return "google";
   if (m.contains("sony")) return "sony";
   if (m.contains("asus") || m.contains("rog")) return "asus";
+  if (m.contains("nubia") || m.contains("redmagic") || m.contains("zte")) return "nubia";
   if (m.contains("motorola") || m.contains("lenovo")) return "lenovo";
   if (m.contains("tecno") || m.contains("infinix") || m.contains("itel")) return "transsion";
   return "generic";
@@ -88,6 +89,7 @@ final class ErrorReport {
    case "E-FILE-CHANGED": return "Tệp game bị thay đổi ngoài thao tác của launcher (game vừa tự cập nhật?).";
    case "E-ADB-PERM": return "OEM ROM chặn quyền shell/Android/data (ColorOS Disable permission monitoring / MIUI USB debugging Security settings).";
    case "E-ADB-CONN-REFUSED": return "Wireless Debugging đang tắt hoặc cổng kết nối đã thay đổi sau khi tắt/mở lại.";
+   case "E-GAME-INCOMPLETE": return "Thiếu tệp .r trong .res/*/BundleFiles (game chưa tải đủ tài nguyên hoặc dùng gói Basic download thiếu pack tier full tags=[1]).";
    case "E-NET-CAPTIVE": return "Wi-Fi công cộng hoặc router chèn trang HTML đăng nhập/cảnh báo.";
    default: return "";
   }
@@ -507,7 +509,12 @@ final class ErrorReport {
    if (game != null && game.optBoolean("installed")) {
     if (game.optBoolean("versionsKnown")) {
      gameVal = "v" + game.optString("gameVersion") + " · res " + game.optString("resourceVersion");
-     gameTone = "E-PKG-MISMATCH".equals(r.optString("code")) ? "warn" : "ok";
+     if (game.optBoolean("incompleteData")) {
+      gameVal += " (thiếu dữ liệu)";
+      gameTone = "warn";
+     } else {
+      gameTone = "E-PKG-MISMATCH".equals(r.optString("code")) || "E-GAME-INCOMPLETE".equals(r.optString("code")) ? "warn" : "ok";
+     }
     } else {
      gameVal = "Đã cài (chưa đọc phiên bản)";
      gameTone = "warn";
@@ -617,7 +624,7 @@ final class ErrorReport {
    r.put("phase", s.optString("phase"));
    r.put("app", pick(s.optJSONObject("app"), "versionName", "versionCode", "variant", "theme", "resolvedTheme"));
    r.put("android", deviceHealth(c));
-   r.put("game", pick(s.optJSONObject("game"), "installed", "package", "versionsKnown", "gameVersion", "resourceVersion", "root", "reason"));
+   r.put("game", pick(s.optJSONObject("game"), "installed", "package", "versionsKnown", "gameVersion", "resourceVersion", "root", "incompleteData", "rawBundleCount", "defaultBundleCount", "reason"));
    r.put("github", pick(s.optJSONObject("github"), "repo", "branch", "releaseStatus", "releaseVersion", "manifestStatus", "translationVersion", "manifestSha256", "announcementStatus", "announcementError", "errorCode", "errorStage", "errorRaw", "message"));
    r.put("payload", pick(s.optJSONObject("payload"), "available", "compatible", "updateAvailable", "version", "fileCount", "reason", "reasonCode", "mismatchKind", "supportedGameVersion", "supportedResourceVersion"));
    r.put("receipt", pick(s.optJSONObject("receipt"), "present", "version", "manifestSha256", "files", "stale", "installedGameVersion", "installedResourceVersion"));
@@ -697,7 +704,7 @@ final class ErrorReport {
       + ", mới hơn gói Việt hoá hiện có trên GitHub (" + tgt + ").\n\n"
       + "Launcher dừng cài để không ghi đè dữ liệu cũ làm lỗi game của bạn.");
     r.put("steps", new JSONArray(Arrays.asList(
-      "Dữ liệu game của bạn hoàn toàn an toàn — bạn vẫn có thể chơi Azur Promilia bản tiếng Anh trong lúc chờ.",
+      "Dữ liệu game của bạn hoàn toàn an toàn — bạn vẫn có thể chơi Azur Promilia bản gốc tiếng Nhật trong lúc chờ.",
       "Chờ nhóm dịch phát hành gói Việt hoá tương thích " + cur + " (xem tin mới tại mục Thông báo).",
       "Khi có bản mới, bấm \"Đồng bộ GitHub\" bên dưới rồi cài lại như bình thường."
     )));
@@ -888,6 +895,11 @@ final class ErrorReport {
      .append(" / tài nguyên ").append(game == null || game.optString("resourceVersion").isEmpty() ? "?" : game.optString("resourceVersion"))
      .append(" (đọc đủ: ").append(yn(game != null && game.optBoolean("versionsKnown"))).append(")\n");
    sb.append("Đường dẫn: ").append(game == null || game.optString("root").isEmpty() ? "(chưa xác định)" : game.optString("root")).append('\n');
+   if (game != null && (game.has("defaultBundleCount") || game.has("rawBundleCount"))) {
+    sb.append("Gói tài nguyên (.r): raw_base=").append(game.optInt("rawBundleCount", 0))
+      .append(" · default=").append(game.optInt("defaultBundleCount", 0))
+      .append(" (thiếu dữ liệu=").append(yn(game.optBoolean("incompleteData"))).append(")\n");
+   }
    if (rc != null && rc.optBoolean("present")) {
     sb.append("Biên bản cài: có · bản dịch ").append(rc.optString("version", "?"))
       .append(" · ").append(rc.optInt("files", 0)).append(" tệp · lỗi thời: ").append(yn(rc.optBoolean("stale"))).append('\n');

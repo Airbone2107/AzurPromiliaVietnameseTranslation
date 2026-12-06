@@ -1,6 +1,15 @@
 {
-  "version": "1.1.1.2",
+  "version": "1.1.1.8",
   "announcements": [
+    {
+      "id": "AZUR-LOCAL-009",
+      "title": "Cập nhật Việt hoá v1.1.1.8 & Sửa lỗi thiếu gói tài nguyên",
+      "date": "2026-12-06",
+      "body": "Đồng bộ trọn bộ bản dịch mới nhất từ bản PC v1.1.1.8 (06/12/2026 #44) sang Android (RES 3330234): 76.352 chuỗi thoại/nội dung, 3.567 chữ tĩnh giao diện, 46 màn hình UI (bổ sung mới màn hình nhận Kibo, thiên phú, cửa hàng & hộp nông sản) cùng 4 bộ font UVN Vân đầy đủ dấu tiếng Việt.\n\nKhắc phục triệt để lỗi E-ADB / thiếu tệp khi điện thoại chỉ tải gói tài nguyên Cơ bản (Basic ~6.5 GB) thay vì gói Đầy đủ (~22 GB): Launcher nay tự nhận diện và tự tải bổ sung ~20 MB tệp mở rộng chuẩn gốc từ máy chủ Yostar để cài trọn vẹn 31/31 tệp, đồng thời báo rõ nếu game chưa tải xong dữ liệu.\n\nCải thiện độ ổn định ghép đôi Local ADB (không còn báo quá giờ mDNS sai), sửa nút Tắt nhắc 24 giờ và Lưu cài đặt nâng cao, bổ sung hướng dẫn chi tiết cho Samsung One UI 6+, Xiaomi, OPPO/Realme và nubia/RedMagic.",
+      "platforms": [
+        "android"
+      ]
+    },
     {
       "id": "AZUR-LOCAL-008",
       "title": "Cập nhật Việt hoá v1.1.1.2 (RES 3330234)",

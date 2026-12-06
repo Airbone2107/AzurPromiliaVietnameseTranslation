@@ -214,6 +214,12 @@ final class AdbClient {
     errCode = "E-ADB-PERM";
    } else if (low.contains("no space left") || low.contains("enospc")) {
     errCode = "E-STORAGE";
+   } else if (low.contains("read-only file system") || low.contains("erofs")) {
+    errCode = "E-STORAGE-ACCESS";
+   } else if (exitCode == 40 || low.contains("symlink")) {
+    errCode = "E-SECURITY";
+   } else if ((low.contains("no such file or directory") || low.contains("enoent")) && (low.contains(".res/") || low.contains("azurpromilia"))) {
+    errCode = "E-GAME-INCOMPLETE";
    } else if (exitCode == 124 || exitCode == 137) {
     errCode = "E-ADB-TIMEOUT";
    }

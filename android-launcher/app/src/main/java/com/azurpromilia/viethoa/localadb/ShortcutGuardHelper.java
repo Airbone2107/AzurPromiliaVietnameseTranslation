@@ -162,6 +162,14 @@ final class ShortcutGuardHelper {
   DiagnosticLog.log(c, "shortcut", "Người dùng xác nhận lối tắt thủ công trên ROM không báo trạng thái: " + ack);
  }
 
+ static void snoozePrompt24h(Context c) {
+  prefs(c).edit().putLong("prompt_snooze_until", System.currentTimeMillis() + 24L * 60L * 60L * 1000L).apply();
+ }
+
+ static boolean isPromptSnoozed(Context c) {
+  return prefs(c).getLong("prompt_snooze_until", 0L) > System.currentTimeMillis();
+ }
+
  static boolean isPinnedEffective(Context c) {
   boolean osPinned = isPinnedInOs(c);
   SharedPreferences p = prefs(c);
@@ -198,6 +206,7 @@ final class ShortcutGuardHelper {
     "canPinShortcut", canPin,
     "notificationsEnabled", areNotificationsEnabled(c),
     "wirelessDebuggingState", readWirelessDebuggingState(c),
+    "promptSnoozed", isPromptSnoozed(c),
     "oemFamily", ErrorReport.oemFamily()
   );
  }

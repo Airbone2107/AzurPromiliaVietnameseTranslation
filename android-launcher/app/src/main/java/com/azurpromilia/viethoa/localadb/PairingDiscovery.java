@@ -26,6 +26,7 @@ final class PairingDiscovery implements AutoCloseable {
  private volatile boolean closed;
  private boolean resolving;
  private Runnable timeout;
+ private String lastFoundEndpoint = "";
 
  PairingDiscovery(Context context, String serviceType, Callback cb) {
   manager = (NsdManager) context.getSystemService(Context.NSD_SERVICE);
@@ -102,6 +103,10 @@ final class PairingDiscovery implements AutoCloseable {
       if (matched != null) {
        try {
         int port = AdbClient.port(info.getPort());
+        String ep = matched + ":" + port;
+        if (ep.equals(lastFoundEndpoint)) return;
+        lastFoundEndpoint = ep;
+        if (timeout != null) { main.removeCallbacks(timeout); timeout = null; }
         callback.found(matched, port);
        } catch (Exception ignored) {}
       }
@@ -174,7 +179,12 @@ final class PairingDiscovery implements AutoCloseable {
        if (host != null) {
         try {
          int port = AdbClient.port(s.getPort());
-         callback.found(host, port);
+         String ep = host + ":" + port;
+         if (!ep.equals(lastFoundEndpoint)) {
+          lastFoundEndpoint = ep;
+          if (timeout != null) { main.removeCallbacks(timeout); timeout = null; }
+          callback.found(host, port);
+         }
          if (closed) return;
         } catch (Exception ignored) {}
        }

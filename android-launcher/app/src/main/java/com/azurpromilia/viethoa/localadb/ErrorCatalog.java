@@ -224,8 +224,8 @@ final class ErrorCatalog {
     "error", true, qa("probe_network", "sync_github"),
     "Kiểm tra mạng không có proxy/Captive Portal, chờ 1 phút rồi thử lại.", SEND);
 
-  add("E-ZIP-CORRUPT", "Gói nén AssetBundles bị lỗi khi giải nén",
-    "Tệp gói đồ họa (.zip) bị hỏng cấu trúc nén hoặc bộ nhớ máy đầy đột ngột trong quá trình giải nén.",
+  add("E-ZIP-CORRUPT", "Gói bản dịch bị lỗi khi giải nén",
+    "Tệp gói bản dịch (.azurvh) bị hỏng cấu trúc nén hoặc bộ nhớ máy đầy đột ngột trong quá trình giải nén.",
     "error", false, qa("install_patch"),
     "Kiểm tra bộ nhớ trống trên điện thoại (cần dư ít nhất 2–3 GB).",
     "Bấm cài lại để ứng dụng tải mới và giải nén lại gói sạch.", SEND);
@@ -240,9 +240,9 @@ final class ErrorCatalog {
   add("E-DEVOPT", "Chưa bật Tuỳ chọn nhà phát triển",
     "Local ADB cần bật Tuỳ chọn nhà phát triển và Gỡ lỗi không dây để đọc/ghi thư mục dữ liệu game mà không cần máy tính hay root.",
     "warning", false, qa("open_device_info", "open_dev_settings"),
-    "Bấm \"Mở Thông tin điện thoại\" (Samsung: vào tiếp Thông tin phần mềm).",
-    "Chạm liên tiếp 7 lần vào \"Số bản dựng\" (Xiaomi/Redmi/POCO: chạm 7 lần vào \"Phiên bản OS / HyperOS / MIUI\") đến khi báo \"Bạn đã là nhà phát triển\".",
-    "Quay lại ứng dụng và bật \"Gỡ lỗi không dây\" trong Tuỳ chọn nhà phát triển.");
+    "Bấm \"Mở Thông tin điện thoại\" (Samsung: vào tiếp Thông tin phần mềm; OPPO/Realme: vào Phiên bản).",
+    "Chạm liên tiếp 7 lần vào \"Số bản dựng\" (Xiaomi/Redmi/POCO: \"Phiên bản OS / HyperOS / MIUI\"; nubia/RedMagic: \"Số bản dựng\" trong Thông tin điện thoại) đến khi báo \"Bạn đã là nhà phát triển\".",
+    "Quay lại ứng dụng và bật \"Gỡ lỗi không dây\" trong Tuỳ chọn nhà phát triển (Samsung One UI 6+: nếu nút bị mờ, tạm tắt Trình tự động chặn / Auto Blocker trong Bảo mật).");
 
   add("E-ADB-NO-WIFI", "Cần bật Wi-Fi để dùng Gỡ lỗi không dây",
     "Tính năng Gỡ lỗi không dây (Wireless Debugging) của Android bắt buộc điện thoại phải đang kết nối Wi-Fi (không hoạt động khi chỉ bật 4G/5G).",
@@ -259,7 +259,7 @@ final class ErrorCatalog {
   add("E-ADB-CONN-REFUSED", "Gỡ lỗi không dây đang tắt hoặc cổng đã đổi",
     "Điện thoại từ chối kết nối Local ADB trên cổng đã lưu. Điều này xảy ra mỗi khi bạn tắt/bật lại Gỡ lỗi không dây, khởi động lại máy hoặc đổi Wi-Fi (Android tự đổi số cổng mới).",
     "error", false, qa("open_wireless", "auto_connect"),
-    "Bấm \"Mở Gỡ lỗi không dây\" và gạt BẬT công tắc Gỡ lỗi không dây (nếu đang bật sẵn, hãy tắt đi rồi bật lại).",
+    "Bấm \"Mở Gỡ lỗi không dây\" và gạt BẬT công tắc Gỡ lỗi không dây (nếu đang bật sẵn, hãy tắt đi rồi bật lại). Trên Samsung One UI 6+, nếu nút bị mờ hãy tạm tắt Trình tự động chặn (Auto Blocker).",
     "Quay lại launcher và bấm \"Kết nối nhanh Local ADB\" để ứng dụng tự dò cổng mới.",
     "Nếu máy chặn dò tự động (mDNS), xem số cổng 5 chữ số ngay trên trang Gỡ lỗi không dây rồi nhập vào mục \"Kết nối thủ công\".");
 
@@ -277,10 +277,11 @@ final class ErrorCatalog {
     "Kéo thanh thông báo xuống nhập đúng 6 chữ số. Nếu dùng Kết nối thủ công: nhập CỔNG ngay dưới mã 6 số (khác với cổng ở màn hình ngoài).");
 
   add("E-ADB-PERM", "Hệ điều hành đang chặn quyền Local ADB",
-    "Local ADB đã kết nối được nhưng ROM điện thoại chặn quyền truy cập hệ thống hoặc thư mục Android/data (rất phổ biến trên OPPO/Realme/OnePlus và Xiaomi/Redmi/POCO).",
+    "Local ADB đã kết nối được nhưng ROM điện thoại chặn quyền truy cập hệ thống hoặc thư mục Android/data (rất phổ biến trên OPPO/Realme/OnePlus, Xiaomi/Redmi/POCO và một số máy gaming).",
     "error", false, qa("open_dev_settings", "auto_connect"),
     "OPPO / Realme / OnePlus (ColorOS / OxygenOS): vào Tuỳ chọn nhà phát triển, cuộn xuống cuối cùng và BẬT \"Tắt giám sát quyền\" (Disable permission monitoring).",
     "Xiaomi / Redmi / POCO (HyperOS / MIUI): vào Tuỳ chọn nhà phát triển và BẬT \"Gỡ lỗi USB (Cài đặt bảo mật)\" (USB debugging - Security settings).",
+    "Samsung One UI 6+: vào Cài đặt → Bảo mật & quyền riêng tư → tạm tắt \"Trình tự động chặn\" (Auto Blocker) trong lúc cài.",
     "Sau khi bật tuỳ chọn trên, tắt rồi bật lại Gỡ lỗi không dây và bấm \"Kết nối nhanh Local ADB\".", SEND);
 
   add("E-ADB-DISCONNECTED", "Kết nối Local ADB bị ngắt giữa chừng",
@@ -327,11 +328,11 @@ final class ErrorCatalog {
     "Không tìm thấy gói ứng dụng Azur Promilia bản JP (com.Yostar.AzurpromiliaJP) trên người dùng hiện tại của điện thoại.",
     "warning", false, qa("detect_game"),
     "Kiểm tra đã cài Azur Promilia bản JP (mã gói com.Yostar.AzurpromiliaJP) trên chính điện thoại này chưa.",
-    "Lưu ý: bản Việt hoá chỉ hỗ trợ bản JP, chưa hỗ trợ bản JP/CN/KR/TW hoặc game cài trong Không gian thứ 2 / Dual App khác người dùng.",
+    "Lưu ý: bản Việt hoá chỉ hỗ trợ bản JP, chưa hỗ trợ bản CN/KR/TW/Global hoặc game cài trong Không gian thứ 2 / Dual App khác người dùng.",
     "Sau khi cài xong, mở game 1 lần để tải dữ liệu rồi quay lại bấm \"Tìm và kiểm tra game\".");
 
   add("E-GAME-WRONG-EDITION", "Đang cài bản Azur Promilia khu vực khác (không phải JP)",
-    "Phát hiện máy có cài Azur Promilia nhưng thuộc máy chủ/khu vực khác (JP/CN/KR/TW) chứ không phải bản JP (com.Yostar.AzurpromiliaJP).",
+    "Phát hiện máy có cài Azur Promilia nhưng thuộc máy chủ/khu vực khác (CN/KR/TW/Global) chứ không phải bản JP (com.Yostar.AzurpromiliaJP).",
     "warning", false, qa("detect_game"),
     "Bản Việt hoá hiện chỉ tương thích với Azur Promilia bản JP (com.Yostar.AzurpromiliaJP).",
     "Hãy tải và cài bản JP, mở game tải đủ dữ liệu rồi bấm \"Tìm và kiểm tra game\".");
@@ -342,10 +343,17 @@ final class ErrorCatalog {
     "Bấm \"Mở Azur Promilia\", đăng nhập/chờ game tải xong gói dữ liệu vào màn hình chính.",
     "Thoát hẳn game (vuốt tắt khỏi đa nhiệm), sau đó quay lại bấm \"Tìm và kiểm tra game\".");
 
+  add("E-GAME-INCOMPLETE", "Game chưa tải đủ dữ liệu tài nguyên",
+    "Azur Promilia trên điện thoại đã có bảng kê phiên bản nhưng thiếu một hoặc nhiều tệp gói tài nguyên (.r). Thường xảy ra khi game chưa tải xong dữ liệu vào màn hình chính, hoặc bạn chọn gói tải Cơ bản (Basic ~6.5 GB) thay vì gói Đầy đủ (Full ~22 GB) trong game và điện thoại đang không tải bổ sung được từ máy chủ Yostar.",
+    "warning", false, qa("launch_game", "detect_game", "install_patch"),
+    "Nếu bạn mới cài game: bấm \"Mở Azur Promilia\" để game tải xong dữ liệu vào tới màn hình chính, sau đó vuốt thoát hẳn game khỏi đa nhiệm rồi bấm \"Cài Việt hoá\" lại.",
+    "Nếu bạn đã vào được game bằng gói Cơ bản (Basic): giữ Wi-Fi có Internet ổn định rồi bấm \"Cài Việt hoá\" lại — launcher v1.1.1.8+ sẽ tự tải bổ sung đúng vài tệp mở rộng còn thiếu (~20 MB) trực tiếp từ máy chủ Yostar và cài hoàn tất.",
+    "Hoặc vào phần Cài đặt / Quản lý tài nguyên trong game Azur Promilia để tải đủ gói tài nguyên Đầy đủ (Full), vuốt tắt game rồi cài lại.", SEND);
+
   add("E-GAME-VERSION", "Chưa đọc được phiên bản game và tài nguyên",
-    "Ứng dụng chưa đọc được thông tin phiên bản (GAME_VER / RES_VER) trong tệp .mani của game hoặc các tệp phiên bản không thống nhất.",
+    "Ứng dụng chưa đọc được thông tin phiên bản (GAME_VER / RES_VER) trong thư mục .res/*/ManifestFiles/ của game hoặc tệp phiên bản default_package và raw_base_package chưa đồng nhất.",
     "error", false, qa("launch_game", "detect_game", "auto_connect"),
-    "Mở Azur Promilia cho game tải đủ tài nguyên mới nhất, rồi thoát hẳn game.",
+    "Mở Azur Promilia cho game tải đủ tài nguyên mới nhất vào màn hình chính, rồi vuốt thoát hẳn game.",
     "Kiểm tra Local ADB vẫn đang kết nối và bấm \"Tìm và kiểm tra game\".", SEND);
 
   add("E-GAME-STATE", "Không kiểm tra được trạng thái game",
@@ -413,10 +421,11 @@ final class ErrorCatalog {
     "Bấm \"Cài / Cập nhật Việt hoá\" để áp dụng lại bản dịch đồng bộ mới nhất.");
 
   add("E-BACKUP", "Bản sao lưu gốc bị thiếu hoặc bị hỏng",
-    "Launcher không tìm thấy bản sao lưu tệp gốc hoặc mã kiểm tra bản sao lưu không khớp (có thể bị ứng dụng dọn rác xoá mất thư mục Android/data của launcher).",
+    "Launcher không tìm thấy bản sao lưu tệp gốc hoặc mã kiểm tra bản sao lưu không khớp (có thể bị ứng dụng dọn rác xoá mất thư mục Android/data của launcher và không tải lại được bản gốc từ máy chủ Yostar).",
     "error", false, qa("install_patch"),
+    "Giữ kết nối Wi-Fi/Internet ổn định rồi thử lại — launcher sẽ tự tải lại tệp gốc chuẩn SHA-256 từ máy chủ Yostar nếu bản sao lưu cục bộ bị thiếu.",
     "Không dùng ứng dụng dọn rác xoá dữ liệu của Azur Promilia Launcher.",
-    "Nếu muốn quay về bản tiếng Anh gốc hoàn toàn, bạn có thể vào trong game chọn sửa tệp hoặc gỡ cài lại Azur Promilia từ cửa hàng.", SEND);
+    "Nếu muốn quay về bản gốc tiếng Nhật hoàn toàn khi mất mạng, bạn có thể vào trong game chọn sửa tệp hoặc cài lại Azur Promilia JP.", SEND);
 
   add("E-JOURNAL", "Nhật ký thao tác bị hỏng",
     "Tệp nhật ký theo dõi thao tác dở dang bị lỗi cấu trúc nên ứng dụng giữ nguyên để tránh khôi phục sai.",
@@ -542,8 +551,9 @@ final class ErrorCatalog {
   {"E-VER-CHANGED", "Phiên bản game đã khác", "Game đã cập nhật"},
   {"E-GAME-RUNNING", "Hãy thoát Azur Promilia", "Game Azur Promilia hiện đang chạy"},
   {"E-GAME-STATE", "Không kiểm tra được trạng thái game"},
-  {"E-GAME-WRONG-EDITION", "bản khu vực khác", "không phải bản JP"},
-  {"E-GAME-NO-DATA", "chưa có thư mục dữ liệu", "Chưa thấy thư mục dữ liệu game", "chưa tạo dữ liệu game"},
+  {"E-GAME-WRONG-EDITION", "bản khu vực khác", "không phải bản JP", "khu vực khác:"},
+  {"E-GAME-INCOMPLETE", "No such file or directory", "ENOENT", "Thiếu tệp tài nguyên", "chưa tải đủ dữ liệu tài nguyên", "chưa tải xong gói dữ liệu tài nguyên", "Không tìm thấy tệp tài nguyên", "thiếu tệp mở rộng"},
+  {"E-GAME-NO-DATA", "chưa có thư mục dữ liệu", "Chưa thấy thư mục dữ liệu game", "chưa tạo dữ liệu game", "chưa thấy thư mục dữ liệu tài nguyên"},
   {"E-GAME-ROOT-CHANGED", "Thư mục game đã đổi", "Thư mục dữ liệu game không khớp"},
   {"E-GAME-VERSION", "Chưa đọc được bản game", "Chưa đọc được GAME_VER", "tiêu đề tài nguyên không thống nhất", "Chưa xác định được người dùng Android", "Chưa xác định được danh tính thiết bị", "Không đọc được tệp bảng kê game trên thiết bị", "Không đọc được ss_and.mani"},
   {"E-NO-GAME", "Chưa tìm thấy ứng dụng Azur Promilia", "Chưa tìm thấy gói Azur Promilia", "Chưa tìm thấy game"},
@@ -570,19 +580,19 @@ final class ErrorCatalog {
   {"E-CANCELLED", "Đã dừng tải tệp"},
   {"E-ZIP-CORRUPT", "giải nén AssetBundles", "tệp ZIP bị lỗi", "ZipException", "invalid entry crc"},
   {"E-STORAGE", "Không đủ bộ nhớ", "Không đủ dung lượng", "Bộ nhớ vùng game", "No space left", "ENOSPC"},
-  {"E-STORAGE-ACCESS", "Chưa truy cập được bộ nhớ ngoài", "Không tạo được vùng", "Không tạo được thư mục trạng thái", "Không tạo được thư mục đệm", "Vùng lưu vượt phạm vi", "Không xoá được tệp cũ", "Chưa chuyển được tệp tải", "Không thể lưu tệp bản gốc sau khi dựng", "Không lưu được tệp tải về vào bộ nhớ đệm"},
+  {"E-STORAGE-ACCESS", "Read-only file system", "EROFS", "Chưa truy cập được bộ nhớ ngoài", "Không tạo được vùng", "Không tạo được thư mục trạng thái", "Không tạo được thư mục đệm", "Vùng lưu vượt phạm vi", "Không xoá được tệp cũ", "Chưa chuyển được tệp tải", "Không thể lưu tệp bản gốc sau khi dựng", "Không lưu được tệp tải về vào bộ nhớ đệm"},
   {"E-DL-TIMEOUT", "Tải quá thời hạn", "Metadata quá lớn hoặc quá thời hạn"},
   {"E-TIMEOUT", "Thao tác vượt thời hạn", "quá thời hạn", "vượt thời hạn"},
   {"E-DL-RESPONSE", "Nguồn tải cần là HTTPS", "Máy chủ không có đích chuyển hướng", "chuyển hướng quá nhiều"},
   {"E-DL-VERIFY", "Tệp tải về không khớp", "Tệp tải về không đúng", "Kích thước metadata không khớp", "SHA256 metadata không khớp", "Tệp tải từ máy chủ Yostar sai MD5", "Tệp tải từ Yostar sai MD5", "Tệp mới máy chủ Yostar không khớp MD5", "Bản gốc dựng lại không khớp MD5", "Manifest gốc ss_and.mani từ Yostar sai MD5", "Manifest bổ sung ss_and_add.mani từ Yostar sai MD5", "Manifest bản vá ", "BZip2", "BSDIFF40"},
-  {"E-NET", "Không tải được tệp từ máy chủ Yostar"},
+  {"E-NET", "Không tải được tệp từ máy chủ Yostar", "Không tải được tệp gốc từ máy chủ Yostar"},
   {"E-FILE-MISMATCH", "Tệp bản dịch không khớp"},
   {"E-VERIFY-WRITE", "Đọc lại sau cài không khớp", "Đọc lại phục hồi không khớp", "Đọc lại bản gốc sau khi ghi sai MD5", "Tệp tạm không khớp", "Tệp tạm bản gốc sai MD5", "Không thể ghi tệp an toàn", "Không thể ghi bản gốc", "Không thể phục hồi tệp", "Không thể xoá tệp mới", "Không xoá được tệp Việt hoá riêng", "Không đồng bộ được", "Xác minh MD5 sau khôi phục thất bại", "Chưa cập nhật được biên bản"},
   {"E-FILE-CHANGED", "Tệp đã thay đổi", "Tệp đã đổi", "Tệp game đổi", "Tệp đổi", "đổi ngoài thao tác", "Tệp tạm đã tồn tại ngoài nhật ký"},
   {"E-VERIFY", "Chưa đối chiếu được kích thước", "SHA256", "kích thước"},
   {"E-BACKUP", "Backup", "Không sao lưu được", "Không đủ dung lượng để sao lưu"},
   {"E-JOURNAL", "nhật ký", "Nhật ký", "vòng lặp biên bản", "Mã nhật ký", "biên bản cũ"},
-  {"E-SECURITY", "liên kết", "vượt phạm vi", "vượt vùng ứng dụng", "không thuộc phạm vi", "Đường dẫn", "ký tự điều khiển", "tệp zip vượt giới hạn", "Tệp cấu hình gốc không được phép", "Thư mục dữ liệu game không an toàn", "URL không thuộc máy chủ chính thức Yostar"},
+  {"E-SECURITY", "SYMLINK", "liên kết tượng trưng", "liên kết", "vượt phạm vi", "vượt vùng ứng dụng", "không thuộc phạm vi", "Đường dẫn", "ký tự điều khiển", "tệp zip vượt giới hạn", "Tệp cấu hình gốc không được phép", "Thư mục dữ liệu game không an toàn", "URL không thuộc máy chủ chính thức Yostar"},
   {"E-UI-BLOCKED", "Yêu cầu bị chặn", "Tải bị chặn", "không thuộc giao diện", "Liên kết không hợp lệ"},
   {"E-MEMORY", "OutOfMemoryError", "không đủ bộ nhớ RAM"},
   {"E-ADB", "ADB"},

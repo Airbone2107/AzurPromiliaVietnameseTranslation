@@ -16,7 +16,11 @@ import javax.net.ssl.SSLHandshakeException;
 /** HTTPS-only metadata, explicit Android contracts, and size/hash-bound resumable downloads. */
 final class ChannelClient {
  interface Progress { void update(String text, int percent); }
- static final String USER_AGENT = "AzurPromilia-Android-LocalADB/1.1.1.2";
+ static final String USER_AGENT = "AzurPromilia-Android-LocalADB/1.1.1.8";
+ private static final String[] YOSTAR_ANDROID_CDNS = {
+   "https://pjs-static.azurpromilia.jp/project-3/jp/android/",
+   "https://pjs-static-back.azurpromilia.jp/project-3/jp/android/"
+ };
  private static final long RELEASE_CACHE_TTL_MS = 15L * 60L * 1000L;
  private static final int DOWNLOAD_MAX_ATTEMPTS = 4;
  private final Context context;
@@ -37,6 +41,10 @@ final class ChannelClient {
  }
 
  private static HttpURLConnection openRequest(String address, long rangeOffset) throws Exception {
+  return openRequest(address, rangeOffset, USER_AGENT);
+ }
+
+ private static HttpURLConnection openRequest(String address, long rangeOffset, String ua) throws Exception {
   URL url = new URL(address);
   for (int redirects = 0; redirects <= 5; redirects++) {
    if (!"https".equals(url.getProtocol()) || url.getUserInfo() != null) {
@@ -47,7 +55,7 @@ final class ChannelClient {
    connection.setReadTimeout(rangeOffset >= 0 ? 25000 : 15000);
    connection.setInstanceFollowRedirects(false);
    connection.setUseCaches(false);
-   connection.setRequestProperty("User-Agent", USER_AGENT);
+   connection.setRequestProperty("User-Agent", ua == null || ua.isEmpty() ? USER_AGENT : ua);
    connection.setRequestProperty("Accept", "application/json, application/octet-stream");
    if (rangeOffset >= 0) connection.setRequestProperty("Accept-Encoding", "identity");
    connection.setRequestProperty("Cache-Control", "no-cache");
@@ -282,6 +290,17 @@ final class ChannelClient {
    long originalSize=f.optLong("original_size",-1),patchSize=f.optLong("patch_size",-1);
    if(!original.matches("[a-f0-9]{64}")||!patchSha.matches("[a-f0-9]{64}")||originalSize<0||originalSize>1073741824L||patchSize<1||patchSize>1073741824L||(!local&&pZip==null&&!patchUrl.startsWith("https://")))throw new StellaException("E-PKG-MISMATCH","Gói Android Azur thiếu bản gốc hoặc patch hai chiều có xác minh.",null);
    item.put("original_sha256",original);item.put("original_size",originalSize);item.put("patch_sha256",patchSha);item.put("patch_size",patchSize);item.put("patch_url",patchUrl);
+   String tier = f.optString("tier", "");
+   if ("core".equalsIgnoreCase(tier) || "full".equalsIgnoreCase(tier)) item.put("tier", tier.toLowerCase(Locale.ROOT));
+   JSONArray prevArr = f.optJSONArray("allowed_current_sha256");
+   if (prevArr != null && prevArr.length() > 0) {
+    JSONArray cleanPrev = new JSONArray();
+    for (int pi = 0; pi < prevArr.length(); pi++) {
+     String ph = prevArr.optString(pi, "").toLowerCase(Locale.ROOT);
+     if (ph.matches("[0-9a-f]{64}")) cleanPrev.put(ph);
+    }
+    if (cleanPrev.length() > 0) item.put("allowed_current_sha256", cleanPrev);
+   }
    normalized.put(item);
    canonicalLines.add(path + ":" + size + ":" + digest + "\n");
   }
@@ -446,6 +465,95 @@ final class ChannelClient {
  }
 
  static void download(String url, File destination, long size, String digest, Progress progress) throws Exception {
+  download(url, destination, size, digest, progress, USER_AGENT);
+ }
+
+ /** Downloads an original Azur Promilia Android resource from Yostar's official CDN and verifies exact size & SHA-256. */
+ static void downloadVerifiedYostarAndroidOriginal(String filename, File destination, long expectedSize, String expectedSha256, Progress progress) throws Exception {
+  if (filename == null || !filename.matches("([a-z0-9]+\\.r|0release_(default_package|raw_base_package)_[0-9]+\\.(bytes|hash))")) {
+   throw new StellaException("E-SECURITY", "Tên tệp Yostar CDN không hợp lệ: " + filename, null);
+  }
+  if (expectedSize <= 0 || expectedSize > 536870912L || expectedSha256 == null || !expectedSha256.matches("[0-9a-fA-F]{64}")) {
+   throw new StellaException("E-DL-PARAM", "Thông tin xác minh tệp gốc không hợp lệ (" + filename + ").", null);
+  }
+  String normSha = expectedSha256.toLowerCase(Locale.ROOT);
+  if (destination.isFile() && destination.length() == expectedSize && Store.hash(destination).equalsIgnoreCase(normSha)) {
+   return;
+  }
+  File parent = destination.getParentFile();
+  if (parent != null && !parent.isDirectory() && !parent.mkdirs()) {
+   throw new IOException("Không tạo được vùng lưu tệp gốc.");
+  }
+  Exception lastErr = null;
+  for (String base : YOSTAR_ANDROID_CDNS) {
+   String url = base + filename;
+   try {
+    if (filename.endsWith(".bytes")) {
+     // Yostar serves manifest .bytes gzipped on CDN; download raw stream, auto-gunzip if 0x1f 0x8b, then verify exact size & SHA-256.
+     File tmpRaw = new File(parent, filename + ".cdn.raw");
+     File tmpOut = new File(parent, filename + ".cdn.out");
+     HttpURLConnection con = null;
+     try {
+      con = openRequest(url, -1L, "UnityPlayer/2022.3");
+      try (InputStream in = con.getInputStream(); FileOutputStream out = new FileOutputStream(tmpRaw)) {
+       byte[] buf = new byte[65536];
+       long got = 0;
+       int n;
+       while ((n = in.read(buf)) != -1) {
+        got += n;
+        if (got > expectedSize + 1048576L) throw new StellaException("E-DL-OVERSIZE", "Tệp gốc trên máy chủ Yostar vượt kích thước dự kiến (" + filename + ").", null);
+        out.write(buf, 0, n);
+       }
+       out.getFD().sync();
+      }
+      boolean isGzip = false;
+      try (InputStream headIn = new FileInputStream(tmpRaw)) {
+       int b0 = headIn.read(), b1 = headIn.read();
+       isGzip = (b0 == 0x1f && b1 == 0x8b);
+      }
+      if (isGzip) {
+       try (InputStream gz = new java.util.zip.GZIPInputStream(new BufferedInputStream(new FileInputStream(tmpRaw)), 65536);
+            FileOutputStream out = new FileOutputStream(tmpOut)) {
+        byte[] buf = new byte[65536];
+        long got = 0;
+        int n;
+        while ((n = gz.read(buf)) != -1) {
+         got += n;
+         if (got > expectedSize) throw new StellaException("E-DL-OVERSIZE", "Manifest giải nén vượt kích thước dự kiến (" + filename + ").", null);
+         out.write(buf, 0, n);
+        }
+        out.getFD().sync();
+       }
+      } else {
+       if (!tmpRaw.renameTo(tmpOut)) {
+        try (InputStream in = new FileInputStream(tmpRaw); FileOutputStream out = new FileOutputStream(tmpOut)) {
+         Store.copy(in, out);
+         out.getFD().sync();
+        }
+       }
+      }
+      if (tmpOut.length() != expectedSize || !Store.hash(tmpOut).equalsIgnoreCase(normSha)) {
+       throw new StellaException("E-DL-VERIFY", "Tệp gốc từ Yostar không khớp SHA-256 (" + filename + ").", null);
+      }
+      promotePartToDestination(tmpOut, destination, filename);
+      return;
+     } finally {
+      if (con != null) con.disconnect();
+      tmpRaw.delete();
+      tmpOut.delete();
+     }
+    } else {
+     download(url, destination, expectedSize, normSha, progress, "UnityPlayer/2022.3");
+     return;
+    }
+   } catch (Exception e) {
+    lastErr = e;
+   }
+  }
+  throw lastErr != null ? lastErr : new IOException("Không tải được tệp gốc từ máy chủ Yostar (" + filename + ").");
+ }
+
+ static void download(String url, File destination, long size, String digest, Progress progress, String ua) throws Exception {
   String shown = ErrorReport.safeUrl(url), name = nameOf(url);
   if (size < 0 || size > 1073741824L || digest == null || !digest.matches("[0-9a-fA-F]{64}")) {
    throw new StellaException("E-DL-PARAM", "Thông tin tải không hợp lệ (" + name + ").", null, "url", shown, "expectedSize", size);
@@ -480,7 +588,7 @@ final class ChannelClient {
    if (offset == 0L && part.exists()) part.delete();
    HttpURLConnection con = null;
    try {
-    con = openRequest(url, offset);
+    con = openRequest(url, offset, ua);
     int code = con.getResponseCode();
     String servedHost = con.getURL().getHost();
     if (code == 416) {
