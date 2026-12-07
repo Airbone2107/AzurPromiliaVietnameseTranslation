@@ -101,7 +101,7 @@ final class GamePatcher {
    fs.put(item);
   }
   java.util.List<String> canonical=new java.util.ArrayList<>();for(int i=0;i<fs.length();i++){JSONObject f=fs.getJSONObject(i);canonical.add(f.getString("path")+":"+f.getLong("size")+":"+f.getString("sha256")+"\n");}java.util.Collections.sort(canonical);
-  return Store.obj("platform","android","game_package",Store.GAME,"client_game_version","*","resource_version",raw.getString("resourceVersion"),"version",raw.optString("version","1.1.1.8-android-baseline"),"files",fs,"bundled",true,"manifest_sha256",Store.digest(String.join("",canonical)));
+  return Store.obj("platform","android","game_package",Store.GAME,"client_game_version","*","resource_version",raw.getString("resourceVersion"),"version",raw.optString("version","1.1.1.9-android-baseline"),"files",fs,"bundled",true,"manifest_sha256",Store.digest(String.join("",canonical)));
  }
  JSONObject install(ChannelClient channel)throws Exception{return install(channel,null);}
  JSONObject install(ChannelClient channel,JSONObject manifest)throws Exception{
