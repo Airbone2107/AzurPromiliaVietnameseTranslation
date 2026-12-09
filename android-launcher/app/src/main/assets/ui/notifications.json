@@ -1,6 +1,15 @@
 {
-  "version": "1.1.1.9",
+  "version": "1.1.1.10",
   "announcements": [
+    {
+      "id": "AZUR-LOCAL-011",
+      "title": "Cập nhật Việt hoá v1.1.1.10 (RES 3421683)",
+      "date": "2026-12-09",
+      "body": "Đồng bộ trọn bộ bản dịch mới nhất từ Launcher PC v1.1.1.10 (09/12/2026 #52) cho bản game Android mới nhất (RES 3421683): 76.934 chuỗi thoại/nội dung (tự định dạng 25.148 dòng thoại 130%), 3.454 chữ tĩnh giao diện, 46 màn hình UI bố cục chuẩn mobile và 4 bộ font UVN Vân đầy đủ dấu tiếng Việt.\n\nHỗ trợ cài trọn vẹn 31/31 tệp đảo ngược 2 chiều an toàn, tự nhận diện và tải bổ sung các tệp giao diện mở rộng từ máy chủ Yostar cho máy dùng gói Cơ bản (Basic), và giữ nguyên chữ ký số để cập nhật trực tiếp ngay trong ứng dụng.",
+      "platforms": [
+        "android"
+      ]
+    },
     {
       "id": "AZUR-LOCAL-010",
       "title": "Cập nhật Việt hoá v1.1.1.9 (RES 3386144)",

@@ -16,7 +16,7 @@ import javax.net.ssl.SSLHandshakeException;
 /** HTTPS-only metadata, explicit Android contracts, and size/hash-bound resumable downloads. */
 final class ChannelClient {
  interface Progress { void update(String text, int percent); }
- static final String USER_AGENT = "AzurPromilia-Android-LocalADB/1.1.1.9";
+ static final String USER_AGENT = "AzurPromilia-Android-LocalADB/1.1.1.10";
  private static final String[] YOSTAR_ANDROID_CDNS = {
    "https://pjs-static.azurpromilia.jp/project-3/jp/android/",
    "https://pjs-static-back.azurpromilia.jp/project-3/jp/android/"
