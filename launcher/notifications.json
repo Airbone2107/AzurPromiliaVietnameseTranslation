@@ -1,6 +1,15 @@
 {
-  "version": "1.1.1.10",
+  "version": "1.1.1.10.1",
   "announcements": [
+    {
+      "id": "AZUR-LOCAL-012",
+      "title": "Sửa lỗi E-FILE-CHANGED & E-VER-CHANGED khi cập nhật game (v1.1.1.10.1)",
+      "date": "2026-12-10",
+      "body": "Khắc phục triệt để lỗi E-FILE-CHANGED khi Azur Promilia tự cập nhật đè lên bản Việt hoá cũ (như v1.1.1.9 → RES 3421683): Launcher nay tự động tải lại đúng tệp gốc chuẩn SHA-256 từ máy chủ Yostar để tự sửa và cài đặt trọn vẹn 31/31 tệp.\n\nĐồng thời sửa lỗi E-VER-CHANGED khi bấm Khôi phục gốc sau khi game đã cập nhật phiên bản tài nguyên mới, giúp khôi phục sạch bản gốc mà không bị kẹt biên bản cũ.",
+      "platforms": [
+        "android"
+      ]
+    },
     {
       "id": "AZUR-LOCAL-011",
       "title": "Cập nhật Việt hoá v1.1.1.10 (RES 3421683)",
