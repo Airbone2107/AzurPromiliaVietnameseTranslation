@@ -13782,7 +13782,7 @@
   {
     "cn": "焰哞哞性格直率，有着一颗正义的心。虽然身材小小，但见到其他奇波遇到困难，它会毫不犹豫地冲上前使出牛劲帮忙，而它头上不灭的火苗也代表了它永不熄灭的热情。因其单纯正直不设防，赢得了不少人/奇波的喜爱。\n焰哞哞的鼻子是它的弱点，虽然外表很坚强的样子，但要是撞到了鼻子，它会疼到脆弱地哭出来。",
     "jp": "モーモは素直な性格で、正義感が強い。体は小さいが、ほかのキボが困っているのを見ると、ためらわずに駆けつけ、持ち前の力で助ける。頭上で燃え続ける炎は、尽きることのない情熱の表れだ。純粋でまっすぐ、誰に対しても無防備なため、多くの人やキボに愛されている。\nモーモの弱点は鼻。見た目はたくましいが、鼻をぶつけると痛さのあまり泣き出してしまう。",
-    "vi": "Moomo có tính cách thẳng thắn và tinh thần chính nghĩa mạnh mẽ. Tuy thân hình nhỏ bé, nhưng hễ thấy Kibo khác gặp khó khăn, nó không ngần ngại lao tới dùng sức mạnh trời phú của mình để giúp đỡ. Ngọn lửa cháy mãi không tắt trên đỉnh đầu là biểu trưng cho nhiệt huyết vô tận của nó. Nhờ sự thuần khiết, ngay thẳng và không chút phòng bị với bất kỳ ai, Moomo được rất nhiều con người lẫn Kibo yêu mến.\nĐiểm yếu của Moomo là chiếc mũi. Trông có vẻ cứng cỏi vậy thôi, nhưng hễ va trúng mũi là nó sẽ bật khóc nức nở vì quá đau."
+    "vi": "Flamoo có tính cách thẳng thắn và tinh thần chính nghĩa mạnh mẽ. Tuy thân hình nhỏ bé, nhưng hễ thấy Kibo khác gặp khó khăn, nó không ngần ngại lao tới dùng sức mạnh trời phú của mình để giúp đỡ. Ngọn lửa cháy mãi không tắt trên đỉnh đầu là biểu trưng cho nhiệt huyết vô tận của nó. Nhờ sự thuần khiết, ngay thẳng và không chút phòng bị với bất kỳ ai, Flamoo được rất nhiều con người lẫn Kibo yêu mến.\nĐiểm yếu của Flamoo là chiếc mũi. Trông có vẻ cứng cỏi vậy thôi, nhưng hễ va trúng mũi là nó sẽ bật khóc nức nở vì quá đau."
   },
   {
     "cn": "",
@@ -21207,7 +21207,7 @@
   {
     "cn": "河狸仔/焰哞哞/小芽狐进化至成长期",
     "jp": "ビリバー/モーモ/リーフォが成長期に進化する",
-    "vi": "Tiến hóa Bilibur/Moomo/Leafo lên giai đoạn Trưởng Thành"
+    "vi": "Tiến hóa Beaver/Flamoo/Leafo lên giai đoạn Trưởng Thành"
   },
   {
     "cn": "一起继续成长吧",
@@ -21217,7 +21217,7 @@
   {
     "cn": "波波河狸/焰牛牛/蓬尾狐进化至成熟期",
     "jp": "ウェイバー/フレイモ/フラテールが成体期に進化する",
-    "vi": "Tiến hóa Waver/Flaymo/Floratail lên giai đoạn Thành Thể"
+    "vi": "Tiến hóa Beaflow/Firebull/Floratail lên giai đoạn Thành Thể"
   },
   {
     "cn": "超好吃的",
@@ -47757,7 +47757,7 @@
   {
     "cn": "幻蝶",
     "jp": "ハルシヨン",
-    "vi": "Halcyon"
+    "vi": "Lepidelic"
   },
   {
     "cn": "木灵苞",
@@ -48252,17 +48252,17 @@
   {
     "cn": "焰哞哞",
     "jp": "モーモ",
-    "vi": "Moomo"
+    "vi": "Flamoo"
   },
   {
     "cn": "焰牛牛",
     "jp": "フレイモ",
-    "vi": "Flaymo"
+    "vi": "Firebull"
   },
   {
     "cn": "烈焰角牛",
     "jp": "タウリック",
-    "vi": "Tauric"
+    "vi": "Taurick"
   },
   {
     "cn": "茸茸鼠",
@@ -48312,12 +48312,12 @@
   {
     "cn": "河狸仔",
     "jp": "ビリバー",
-    "vi": "Bilibur"
+    "vi": "Beaver"
   },
   {
     "cn": "波河狸",
     "jp": "ウェイバー",
-    "vi": "Waver"
+    "vi": "Beaflow"
   },
   {
     "cn": "河狸大师",
@@ -56957,7 +56957,7 @@
   {
     "cn": "可以根据星临者选择的焰哞哞、河狸仔、小芽狐，获得对应奇波的回响道具。",
     "jp": "星臨者が選んだモーモ、ビリバー、リーフォに応じて、対応するキボの共鳴アイテムを獲得できる。",
-    "vi": "Tùy theo Moomo, Bilibur hay Leafo mà Tinh Lâm Giả đã chọn, có thể nhận được vật phẩm Cộng Hưởng Kibo tương ứng."
+    "vi": "Tùy theo Flamoo, Beaver hay Leafo mà Tinh Lâm Giả đã chọn, có thể nhận được vật phẩm Cộng Hưởng Kibo tương ứng."
   },
   {
     "cn": "惊雷锐冠",
@@ -56992,12 +56992,12 @@
   {
     "cn": "幻蝶成长为森彩灵蝶的重要道具。",
     "jp": "ハルシヨンがモルフォーレに成長するための重要アイテム。",
-    "vi": "Vật phẩm quan trọng để Halcyon trưởng thành thành Morphole."
+    "vi": "Vật phẩm quan trọng để Lepidelic trưởng thành thành Morphole."
   },
   {
     "cn": "森彩灵蝶在镜中寄寓了自己的精魂，直面映镜的幻蝶便能受其感召，在心中埋下成长为森彩灵蝶的种子。",
     "jp": "モルフォーレは鏡のなかに自身の精魂を宿しており、鏡を直視したハルシヨンはその呼びかけに応じ、心のなかにモルフォーレへと成長する種を宿す。",
-    "vi": "Morphole gửi gắm tinh hồn của mình trong gương; khi Halcyon nhìn thẳng vào gương, nó sẽ đáp lại tiếng gọi ấy và ươm mầm hạt giống trưởng thành thành Morphole trong tim."
+    "vi": "Morphole gửi gắm tinh hồn của mình trong gương; khi Lepidelic nhìn thẳng vào gương, nó sẽ đáp lại tiếng gọi ấy và ươm mầm hạt giống trưởng thành thành Morphole trong tim."
   },
   {
     "cn": "无畏荣章",
@@ -65622,7 +65622,7 @@
   {
     "cn": "可用于培育小浮蝶、浮蝶、幻蝶、森彩灵蝶的源脉。",
     "jp": "ハルウ、ハルシィ、ハルシヨン、モルフォーレの源脈の育成に使用できる。",
-    "vi": "Có thể dùng để bồi dưỡng Nguyên Mạch của Haru, Halcy, Halcyon và Morphole."
+    "vi": "Có thể dùng để bồi dưỡng Nguyên Mạch của Haru, Halcy, Lepidelic và Morphole."
   },
   {
     "cn": "木灵苞的回响",
@@ -66012,12 +66012,12 @@
   {
     "cn": "焰哞哞的回响",
     "jp": "モーモの共鳴",
-    "vi": "Cộng Hưởng Moomo"
+    "vi": "Cộng Hưởng Flamoo"
   },
   {
     "cn": "可用于培育焰哞哞、焰牛牛、烈焰角牛的源脉。",
     "jp": "モーモ、フレイモ、タウリックの源脈の育成に使用できる。",
-    "vi": "Có thể dùng để bồi dưỡng Nguyên Mạch của Moomo, Flaymo và Tauric."
+    "vi": "Có thể dùng để bồi dưỡng Nguyên Mạch của Flamoo, Firebull và Taurick."
   },
   {
     "cn": "茸茸鼠的回响",
@@ -66052,12 +66052,12 @@
   {
     "cn": "河狸仔的回响",
     "jp": "ビリバーの共鳴",
-    "vi": "Cộng Hưởng Bilibur"
+    "vi": "Cộng Hưởng Beaver"
   },
   {
     "cn": "可用于培育河狸仔、波河狸、河狸大师的源脉。",
     "jp": "ビリバー、ウェイバー、マスティーバの源脈の育成に使用できる。",
-    "vi": "Có thể dùng để bồi dưỡng Nguyên Mạch của Bilibur, Waver và Mastiva."
+    "vi": "Có thể dùng để bồi dưỡng Nguyên Mạch của Beaver, Beaflow và Mastiva."
   },
   {
     "cn": "爆爆鲨的回响",
@@ -69957,7 +69957,7 @@
   {
     "cn": "常被看作是森林的伴生妖精，通过转圈跳舞相互交流，因此还流传出了妖精之舞的神秘传说。形成这样的误解，也因为幻蝶普遍都对外来者抱有强烈的戒心，非常有领地意识。贸然接近巢穴的话，可能遭到独特魔法的反击。",
     "jp": "森とともに生きる妖精だと思われている。くるくると踊りながらコミュニケーションをとるため、『妖精の舞踏』などという変わった逸話まで囁かれているほどだ。このような誤解はハルシヨンが外部の者に対して抱く強烈な警戒心と縄張り意識に由来する。うっかり巣に踏み込もうものなら、ハルシヨンだけが使える特別な魔法で反撃されるかもしれない。",
-    "vi": "Thường bị nhầm tưởng là tinh linh sống cùng khu rừng. Vì giao tiếp bằng cách xoay tròn nhảy múa, quanh nó thậm chí còn lưu truyền những giai thoại kỳ lạ như \"Vũ Điệu Tinh Linh\". Sự hiểu lầm này bắt nguồn từ lòng cảnh giác cao độ và ý thức lãnh thổ mạnh mẽ của Halcyon đối với kẻ ngoại lai. Nếu lỡ bước vào tổ của nó, rất có thể bạn sẽ bị phản công bằng thứ ma pháp đặc biệt mà chỉ Halcyon mới dùng được."
+    "vi": "Thường bị nhầm tưởng là tinh linh sống cùng khu rừng. Vì giao tiếp bằng cách xoay tròn nhảy múa, quanh nó thậm chí còn lưu truyền những giai thoại kỳ lạ như \"Vũ Điệu Tinh Linh\". Sự hiểu lầm này bắt nguồn từ lòng cảnh giác cao độ và ý thức lãnh thổ mạnh mẽ của Lepidelic đối với kẻ ngoại lai. Nếu lỡ bước vào tổ của nó, rất có thể bạn sẽ bị phản công bằng thứ ma pháp đặc biệt mà chỉ Lepidelic mới dùng được."
   },
   {
     "cn": "岩甲蜥的身体表面十分坚硬，头部的甲壳形成盾牌状，全身突露出尖锥般的角刺。 它们昼伏夜出，在受到攻击的时候会原地抱成一团来进行防御，让敌人无可奈何。但在被逼到绝境之时，岩甲蜥也会用自己坚硬的身体撞击敌人。",
@@ -70532,17 +70532,17 @@
   {
     "cn": "焰哞哞性格直率，有着一颗正义的心。虽然身材小小，但见到其他奇波遇到困难，它会毫不犹豫地冲上前使出牛劲帮忙！",
     "jp": "モーモはまっすぐな性格で、心に正義を宿している。体は小さいが、ほかのキボが困っていると迷うことなく走っていって、持ちまえの力で助けてあげる。",
-    "vi": "Moomo có tính cách thẳng thắn và mang chính nghĩa trong tim. Dù thân hình nhỏ bé, nhưng hễ thấy Kibo khác gặp khó khăn là nó lập tức chạy tới không chút do dự, dùng sức mạnh vốn có để giúp đỡ."
+    "vi": "Flamoo có tính cách thẳng thắn và mang chính nghĩa trong tim. Dù thân hình nhỏ bé, nhưng hễ thấy Kibo khác gặp khó khăn là nó lập tức chạy tới không chút do dự, dùng sức mạnh vốn có để giúp đỡ."
   },
   {
     "cn": "焰牛牛的力气很大，能帮助的奇波也更多了。它很喜欢被需要的感觉，只要简单的夸奖便会积极地帮忙，但如果它得知自己被欺骗，则会生气地释放怒火，用头顶的尖角毫不留情地将欺骗者顶翻在地。",
     "jp": "力持ちになったフレイモは、助けられるキボも増えた。必要とされることに喜びを感じ、すこし褒めるだけで喜んで力を貸してくれる。だが、騙されていたと知ると怒りをあらわにし、頭の鋭い角で容赦なく騙した相手を突き飛ばす。",
-    "vi": "Khi trở nên khỏe mạnh hơn, Flaymo càng giúp đỡ được nhiều Kibo hơn nữa. Nó cảm thấy hạnh phúc khi được cần đến, chỉ cần khen vài câu là sẵn sàng ra tay giúp ngay. Thế nhưng khi phát hiện mình bị lừa gạt, nó sẽ nổi cơn thịnh nộ và dùng chiếc sừng nhọn trên đầu húc bay kẻ lừa đảo không chút nương tay."
+    "vi": "Khi trở nên khỏe mạnh hơn, Firebull càng giúp đỡ được nhiều Kibo hơn nữa. Nó cảm thấy hạnh phúc khi được cần đến, chỉ cần khen vài câu là sẵn sàng ra tay giúp ngay. Thế nhưng khi phát hiện mình bị lừa gạt, nó sẽ nổi cơn thịnh nộ và dùng chiếc sừng nhọn trên đầu húc bay kẻ lừa đảo không chút nương tay."
   },
   {
     "cn": "烈焰角牛的体型庞大，力气巨大无穷，个性也变得沉稳如山。它会对其他的事加以判断后再出手，不再如幼年时单纯莽撞，但它内心仍保有着赤忱的热情，遇见不平之事依然会忍不住出手相助，只是事后会选择悄悄离开，不让自己庞大的身躯吓到弱小的奇波。",
     "jp": "タウリックは巨大な体と、それに見合った強大な力を持っている。性格は山のようにどっしりと落ち着いて、幼いころのようにただ突っ走るのではなく、判断してから動くようになった。だが、熱い心はいまだにその胸のうちにある。理不尽に苦しむ者を見ると思わず手を貸しに行くが、その巨体で小さなキボを怖がらせてしまわないよう、用が済むとそそくさと去っていく。",
-    "vi": "Tauric sở hữu thân hình khổng lồ và sức mạnh to lớn tương xứng. Tính cách điềm tĩnh vững chãi như núi, không còn cứ lao bừa đi như thuở nhỏ mà đã biết phán đoán trước khi hành động. Tuy vậy, trái tim nhiệt huyết vẫn luôn rực cháy trong lồng ngực. Thấy ai chịu bất công là nó không kìm được mà tới giúp một tay, nhưng vì sợ thân hình to lớn làm các Kibo nhỏ hoảng sợ nên làm xong việc là nó vội vã rời đi ngay."
+    "vi": "Taurick sở hữu thân hình khổng lồ và sức mạnh to lớn tương xứng. Tính cách điềm tĩnh vững chãi như núi, không còn cứ lao bừa đi như thuở nhỏ mà đã biết phán đoán trước khi hành động. Tuy vậy, trái tim nhiệt huyết vẫn luôn rực cháy trong lồng ngực. Thấy ai chịu bất công là nó không kìm được mà tới giúp một tay, nhưng vì sợ thân hình to lớn làm các Kibo nhỏ hoảng sợ nên làm xong việc là nó vội vã rời đi ngay."
   },
   {
     "cn": "茸茸鼠身形椭圆，体型小巧，全身都被蓬松的绒毛覆盖，休息时可以将自己藏进去缩成一团，远看就像个飞翔的小毛球。",
@@ -70597,12 +70597,12 @@
   {
     "cn": "小脑袋里面装着不少问题的河狸仔，性格比较内向，对自己的建筑能力非常不自信，总是担心啃一半的树木会朝自己方向倒下来，因此完全离不开用作安全保护的贝壳。最大的梦想是能拥有一座自己修建的水坝巢穴，可以天天窝在里面睡大觉。",
     "jp": "小さな頭にたくさんの疑問が詰まっているビリバー。内気な性格で、自分の建築能力にまったく自信がもてず、かじりかけの木が自分のほうに倒れてくるのではないかといつも心配している。そのため、安全を確保するための貝殻が手放せない。一番の夢は自分でダムの巣を作り、そのなかで毎日ぐっすり眠ることだ。",
-    "vi": "Trong cái đầu nhỏ bé của Bilibur chứa đầy những câu hỏi. Tính cách rụt rè, hoàn toàn không tự tin vào năng lực xây dựng của bản thân, lúc nào cũng nơm nớp lo cái cây mình đang gặm sẽ đổ ập xuống người. Chính vì thế, nó chẳng bao giờ rời khỏi chiếc vỏ sò dùng để đảm bảo an toàn. Ước mơ lớn nhất của nó là tự tay xây một cái tổ đập nước và ngày nào cũng được ngủ say giấc bên trong."
+    "vi": "Trong cái đầu nhỏ bé của Beaver chứa đầy những câu hỏi. Tính cách rụt rè, hoàn toàn không tự tin vào năng lực xây dựng của bản thân, lúc nào cũng nơm nớp lo cái cây mình đang gặm sẽ đổ ập xuống người. Chính vì thế, nó chẳng bao giờ rời khỏi chiếc vỏ sò dùng để đảm bảo an toàn. Ước mơ lớn nhất của nó là tự tay xây một cái tổ đập nước và ngày nào cũng được ngủ say giấc bên trong."
   },
   {
     "cn": "正在满世界寻找素材以修建一座能代表自己最高水平的作品的波河狸，有着自己的独特建筑方法论，根据游历的地区不同，修建的巢穴和堤坝也各有不同。随着能力的成长，波河狸的自信心也开始建立，更坚持自我，不肯轻易让步。",
     "jp": "おのれの代表作となる作品に使われるべき素材を求め、世界中を旅しているウェイバー。建築には一家言あり、環境によって作る巣穴やダムが異なる。能力が上がるにつれて、ウェイバーにも自信と自負が芽生え、簡単には譲歩しなくなる。",
-    "vi": "Waver chu du khắp thế giới để tìm kiếm vật liệu xứng tầm cho tác phẩm để đời của mình. Nó có quan điểm riêng rất rõ ràng về kiến trúc, tùy theo môi trường mà xây dựng hang ổ và đập nước khác nhau. Khi năng lực tăng lên, Waver cũng dần có thêm sự tự tin và kiêu hãnh, không còn dễ dàng nhượng bộ nữa."
+    "vi": "Beaflow chu du khắp thế giới để tìm kiếm vật liệu xứng tầm cho tác phẩm để đời của mình. Nó có quan điểm riêng rất rõ ràng về kiến trúc, tùy theo môi trường mà xây dựng hang ổ và đập nước khác nhau. Khi năng lực tăng lên, Beaflow cũng dần có thêm sự tự tin và kiêu hãnh, không còn dễ dàng nhượng bộ nữa."
   },
   {
     "cn": "",
@@ -71087,12 +71087,12 @@
   {
     "cn": "凶化幻蝶",
     "jp": "狂化ハルシヨン",
-    "vi": "Halcyon Cuồng Hóa"
+    "vi": "Lepidelic Cuồng Hóa"
   },
   {
     "cn": "被苏亚完全侵蚀的幻蝶，虽然外观上保留有一定程度苏亚化前的特点，行为、性格或记忆也有一定的残留，但生命层次上已经被完全转变，在各种表现上与原生凶兽几乎完全一致。",
     "jp": "スーニヤに完全に侵蝕されたハルシヨン。外見はスーニヤの侵蝕を受けるまえの特徴がある程度残っており、かつての習性や性格、記憶も一部そのままだが、生命の在り方はすっかり変わってしまった。あらゆる面で原生の凶獣とほぼ同一の特性を示す。",
-    "vi": "Halcyon bị Hư Vô xâm thực hoàn toàn. Bề ngoài vẫn còn giữ lại phần nào đặc điểm trước khi bị Hư Vô xâm thực, một phần tập tính, tính cách và ký ức cũ cũng còn lưu lại, nhưng bản chất sự sống đã thay đổi hoàn toàn. Xét trên mọi phương diện, nó mang đặc tính gần như tương đồng với Hung Thú nguyên sinh."
+    "vi": "Lepidelic bị Hư Vô xâm thực hoàn toàn. Bề ngoài vẫn còn giữ lại phần nào đặc điểm trước khi bị Hư Vô xâm thực, một phần tập tính, tính cách và ký ức cũ cũng còn lưu lại, nhưng bản chất sự sống đã thay đổi hoàn toàn. Xét trên mọi phương diện, nó mang đặc tính gần như tương đồng với Hung Thú nguyên sinh."
   },
   {
     "cn": "凶化三角蜥",
@@ -81342,12 +81342,12 @@
   {
     "cn": "经过一番努力，小玉结缘了新的奇波，「焰哞哞」！",
     "jp": "努力の末、小玉は新たなキボ『モーモ』と縁を結んだ！",
-    "vi": "Sau bao nỗ lực, Xiaoyu đã kết duyên với Kibo mới \"Moomo\"!"
+    "vi": "Sau bao nỗ lực, Xiaoyu đã kết duyên với Kibo mới \"Flamoo\"!"
   },
   {
     "cn": "在小玉的激励下，「焰哞哞」成长为了「焰牛牛」！",
     "jp": "小玉の激励を受けて、『モーモ』が『フレイモ』へと成長した！",
-    "vi": "Nhờ sự khích lệ của Xiaoyu, \"Moomo\" đã trưởng thành thành \"Flaymo\"!"
+    "vi": "Nhờ sự khích lệ của Xiaoyu, \"Flamoo\" đã trưởng thành thành \"Firebull\"!"
   },
   {
     "cn": "修习效果提升35%\n情谊助力触发概率提升60%\n情谊助力的修习效果提高40%\n每次修习额外提升2点「勇气」。",
@@ -81357,22 +81357,22 @@
   {
     "cn": "烈焰角牛Lv.Max",
     "jp": "タウリック Lv.Max",
-    "vi": "Tauric Lv.Max"
+    "vi": "Taurick Lv.Max"
   },
   {
     "cn": "在小玉的激励下，「焰牛牛」成长为了「烈焰角牛Lv.Max」！",
     "jp": "小玉の激励を受けて、『フレイモ』が『タウリック Lv.Max』へと成長した！",
-    "vi": "Nhờ sự khích lệ của Xiaoyu, \"Flaymo\" đã trưởng thành thành \"Tauric Lv.Max\"!"
+    "vi": "Nhờ sự khích lệ của Xiaoyu, \"Firebull\" đã trưởng thành thành \"Taurick Lv.Max\"!"
   },
   {
     "cn": "经过一番努力，小玉结缘了新的奇波，「河狸仔」！",
     "jp": "努力の末、小玉は新たなキボ『ビリバー』と縁を結んだ！",
-    "vi": "Sau bao nỗ lực, Xiaoyu đã kết duyên với Kibo mới \"Bilibur\"!"
+    "vi": "Sau bao nỗ lực, Xiaoyu đã kết duyên với Kibo mới \"Beaver\"!"
   },
   {
     "cn": "在小玉的激励下，「河狸仔」成长为了「波河狸」！",
     "jp": "小玉の激励を受けて、『ビリバー』が『ウェイバー』へと成長した！",
-    "vi": "Nhờ sự khích lệ của Xiaoyu, \"Bilibur\" đã trưởng thành thành \"Waver\"!"
+    "vi": "Nhờ sự khích lệ của Xiaoyu, \"Beaver\" đã trưởng thành thành \"Beaflow\"!"
   },
   {
     "cn": "河狸大师Lv.Max",
@@ -81382,7 +81382,7 @@
   {
     "cn": "在小玉的激励下，「波河狸」成长为了「河狸大师Lv.Max」！",
     "jp": "小玉の激励を受けて、『ウェイバー』が『マスティーバ Lv.Max』へと成長した！",
-    "vi": "Nhờ sự khích lệ của Xiaoyu, \"Waver\" đã trưởng thành thành \"Mastiva Lv.Max\"!"
+    "vi": "Nhờ sự khích lệ của Xiaoyu, \"Beaflow\" đã trưởng thành thành \"Mastiva Lv.Max\"!"
   },
   {
     "cn": "经过一番努力，小玉结缘了新的奇波，「小芽狐」！",
@@ -83232,52 +83232,52 @@
   {
     "cn": "闪光焰哞哞",
     "jp": "輝くモーモ",
-    "vi": "Moomo Shiny"
+    "vi": "Flamoo Shiny"
   },
   {
     "cn": "经过一番努力，小玉结缘了新的奇波，「闪光焰哞哞」！",
     "jp": "努力の末、小玉は新たなキボ『輝くモーモ』と縁を結んだ！",
-    "vi": "Sau bao nỗ lực, Xiaoyu đã kết duyên với Kibo mới \"Moomo Shiny\"!"
+    "vi": "Sau bao nỗ lực, Xiaoyu đã kết duyên với Kibo mới \"Flamoo Shiny\"!"
   },
   {
     "cn": "闪光焰牛牛",
     "jp": "輝くフレイモ",
-    "vi": "Flaymo Shiny"
+    "vi": "Firebull Shiny"
   },
   {
     "cn": "在小玉的激励下，「闪光焰哞哞」成长为了「闪光焰牛牛」！",
     "jp": "小玉の激励を受けて、『輝くモーモ』が『輝くフレイモ』へと成長した！",
-    "vi": "Nhờ sự khích lệ của Xiaoyu, \"Moomo Shiny\" đã trưởng thành thành \"Flaymo Shiny\"!"
+    "vi": "Nhờ sự khích lệ của Xiaoyu, \"Flamoo Shiny\" đã trưởng thành thành \"Firebull Shiny\"!"
   },
   {
     "cn": "闪光烈焰角牛Lv.Max",
     "jp": "輝くタウリック Lv.Max",
-    "vi": "Tauric Shiny Lv.Max"
+    "vi": "Taurick Shiny Lv.Max"
   },
   {
     "cn": "在小玉的激励下，「闪光焰牛牛」成长为了「闪光烈焰角牛Lv.Max」！",
     "jp": "小玉の激励を受けて、『輝くフレイモ』が『輝くタウリック Lv.Max』へと成長した！",
-    "vi": "Nhờ sự khích lệ của Xiaoyu, \"Flaymo Shiny\" đã trưởng thành thành \"Tauric Shiny Lv.Max\"!"
+    "vi": "Nhờ sự khích lệ của Xiaoyu, \"Firebull Shiny\" đã trưởng thành thành \"Taurick Shiny Lv.Max\"!"
   },
   {
     "cn": "闪光河狸仔",
     "jp": "輝くビリバー",
-    "vi": "Bilibur Shiny"
+    "vi": "Beaver Shiny"
   },
   {
     "cn": "经过一番努力，小玉结缘了新的奇波，「闪光河狸仔」！",
     "jp": "努力の末、小玉は新たなキボ『輝くビリバー』と縁を結んだ！",
-    "vi": "Sau bao nỗ lực, Xiaoyu đã kết duyên với Kibo mới \"Bilibur Shiny\"!"
+    "vi": "Sau bao nỗ lực, Xiaoyu đã kết duyên với Kibo mới \"Beaver Shiny\"!"
   },
   {
     "cn": "闪光波河狸",
     "jp": "輝くウェイバー",
-    "vi": "Waver Shiny"
+    "vi": "Beaflow Shiny"
   },
   {
     "cn": "在小玉的激励下，「闪光河狸仔」成长为了「闪光波河狸」！",
     "jp": "小玉の激励を受けて、『輝くビリバー』が『輝くウェイバー』へと成長した！",
-    "vi": "Nhờ sự khích lệ của Xiaoyu, \"Bilibur Shiny\" đã trưởng thành thành \"Waver Shiny\"!"
+    "vi": "Nhờ sự khích lệ của Xiaoyu, \"Beaver Shiny\" đã trưởng thành thành \"Beaflow Shiny\"!"
   },
   {
     "cn": "闪光河狸大师Lv.Max",
@@ -83287,7 +83287,7 @@
   {
     "cn": "在小玉的激励下，「闪光波河狸」成长为了「闪光河狸大师Lv.Max」！",
     "jp": "小玉の激励を受けて、『輝くウェイバー』が『輝くマスティーバ Lv.Max』へと成長した！",
-    "vi": "Nhờ sự khích lệ của Xiaoyu, \"Waver Shiny\" đã trưởng thành thành \"Mastiva Shiny Lv.Max\"!"
+    "vi": "Nhờ sự khích lệ của Xiaoyu, \"Beaflow Shiny\" đã trưởng thành thành \"Mastiva Shiny Lv.Max\"!"
   },
   {
     "cn": "闪光小芽狐",
@@ -94877,12 +94877,12 @@
   {
     "cn": "河狸仔蛋",
     "jp": "ビリバーのタマゴ",
-    "vi": "Trứng Bilibur"
+    "vi": "Trứng Beaver"
   },
   {
     "cn": "焰哞哞蛋",
     "jp": "モーモのタマゴ",
-    "vi": "Trứng Moomo"
+    "vi": "Trứng Flamoo"
   },
   {
     "cn": "小芽狐蛋",
@@ -119047,7 +119047,7 @@
   {
     "cn": "累计释放幻蝶主动战斗技能3次",
     "jp": "ハルシヨンのアクティブスキルを3回発動する",
-    "vi": "Kích hoạt Kỹ Năng Chủ Động của Halcyon 3 lần"
+    "vi": "Kích hoạt Kỹ Năng Chủ Động của Lepidelic 3 lần"
   },
   {
     "cn": "将拱拱的等级提升至90级",
@@ -119102,7 +119102,7 @@
   {
     "cn": "累计释放幻蝶主动战斗技能10次",
     "jp": "ハルシヨンのアクティブスキルを10回発動する",
-    "vi": "Kích hoạt Kỹ Năng Chủ Động của Halcyon 10 lần"
+    "vi": "Kích hoạt Kỹ Năng Chủ Động của Lepidelic 10 lần"
   },
   {
     "cn": "累计释放帕莫拉主动战斗技能15次",
@@ -119157,7 +119157,7 @@
   {
     "cn": "累计释放幻蝶主动战斗技能15次",
     "jp": "ハルシヨンのアクティブスキルを15回発動する",
-    "vi": "Kích hoạt Kỹ Năng Chủ Động của Halcyon 15 lần"
+    "vi": "Kích hoạt Kỹ Năng Chủ Động của Lepidelic 15 lần"
   },
   {
     "cn": "将帕莫拉的亲和等级提升至2级",
@@ -119212,7 +119212,7 @@
   {
     "cn": "累计释放幻蝶主动战斗技能25次",
     "jp": "ハルシヨンのアクティブスキルを25回発動する",
-    "vi": "Kích hoạt Kỹ Năng Chủ Động của Halcyon 25 lần"
+    "vi": "Kích hoạt Kỹ Năng Chủ Động của Lepidelic 25 lần"
   },
   {
     "cn": "累计释放洛伊莱主动战斗技能50次",
@@ -119267,7 +119267,7 @@
   {
     "cn": "累计释放幻蝶主动战斗技能50次",
     "jp": "ハルシヨンのアクティブスキルを50回発動する",
-    "vi": "Kích hoạt Kỹ Năng Chủ Động của Halcyon 50 lần"
+    "vi": "Kích hoạt Kỹ Năng Chủ Động của Lepidelic 50 lần"
   },
   {
     "cn": "将洛伊莱的亲和等级提升至6级",
@@ -119322,7 +119322,7 @@
   {
     "cn": "将幻蝶的等级提升至30级",
     "jp": "ハルシヨンのレベルを30にする",
-    "vi": "Nâng cấp Halcyon lên cấp 30"
+    "vi": "Nâng cấp Lepidelic lên cấp 30"
   },
   {
     "cn": "将水灵偶的等级提升至30级",
@@ -119382,7 +119382,7 @@
   {
     "cn": "将幻蝶的等级提升至50级",
     "jp": "ハルシヨンのレベルを50にする",
-    "vi": "Nâng cấp Halcyon lên cấp 50"
+    "vi": "Nâng cấp Lepidelic lên cấp 50"
   },
   {
     "cn": "将乌尔·狼神降临的亲和等级提升至9级",
@@ -119437,7 +119437,7 @@
   {
     "cn": "将幻蝶的等级提升至60级",
     "jp": "ハルシヨンのレベルを60にする",
-    "vi": "Nâng cấp Halcyon lên cấp 60"
+    "vi": "Nâng cấp Lepidelic lên cấp 60"
   },
   {
     "cn": "将阿兹莱霆的等级提升至70级",
@@ -119492,7 +119492,7 @@
   {
     "cn": "将幻蝶的等级提升至70级",
     "jp": "ハルシヨンのレベルを70にする",
-    "vi": "Nâng cấp Halcyon lên cấp 70"
+    "vi": "Nâng cấp Lepidelic lên cấp 70"
   },
   {
     "cn": "累计释放雪绒花主动战斗技能3次",
@@ -119547,7 +119547,7 @@
   {
     "cn": "将幻蝶的等级提升至80级",
     "jp": "ハルシヨンのレベルを80にする",
-    "vi": "Nâng cấp Halcyon lên cấp 80"
+    "vi": "Nâng cấp Lepidelic lên cấp 80"
   },
   {
     "cn": "将雪绒花的等级提升至90级",
@@ -119602,7 +119602,7 @@
   {
     "cn": "将幻蝶的等级提升至90级",
     "jp": "ハルシヨンのレベルを90にする",
-    "vi": "Nâng cấp Halcyon lên cấp 90"
+    "vi": "Nâng cấp Lepidelic lên cấp 90"
   },
   {
     "cn": "累计释放薄金鬼主动战斗技能15次",
@@ -119657,7 +119657,7 @@
   {
     "cn": "将幻蝶的等级提升至100级",
     "jp": "ハルシヨンのレベルを100にする",
-    "vi": "Nâng cấp Halcyon lên cấp 100"
+    "vi": "Nâng cấp Lepidelic lên cấp 100"
   },
   {
     "cn": "将薄金鬼的亲和等级提升至2级",
@@ -119712,7 +119712,7 @@
   {
     "cn": "将幻蝶的六维潜能全部提升至E级",
     "jp": "ハルシヨンの6種の潜在能力をすべてランクEにする",
-    "vi": "Đưa toàn bộ 6 loại Tiềm Năng của Halcyon lên hạng E"
+    "vi": "Đưa toàn bộ 6 loại Tiềm Năng của Lepidelic lên hạng E"
   },
   {
     "cn": "累计释放小火球主动战斗技能50次",
@@ -119767,7 +119767,7 @@
   {
     "cn": "将幻蝶的六维潜能全部提升至D级",
     "jp": "ハルシヨンの6種の潜在能力をすべてランクDにする",
-    "vi": "Đưa toàn bộ 6 loại Tiềm Năng của Halcyon lên hạng D"
+    "vi": "Đưa toàn bộ 6 loại Tiềm Năng của Lepidelic lên hạng D"
   },
   {
     "cn": "将小火球的亲和等级提升至6级",
@@ -119822,7 +119822,7 @@
   {
     "cn": "将幻蝶的六维潜能全部提升至C级",
     "jp": "ハルシヨンの6種の潜在能力をすべてランクCにする",
-    "vi": "Đưa toàn bộ 6 loại Tiềm Năng của Halcyon lên hạng C"
+    "vi": "Đưa toàn bộ 6 loại Tiềm Năng của Lepidelic lên hạng C"
   },
   {
     "cn": "将糖啾啾的等级提升至50级",
@@ -119877,7 +119877,7 @@
   {
     "cn": "将幻蝶的六维潜能全部提升至B级",
     "jp": "ハルシヨンの6種の潜在能力をすべてランクBにする",
-    "vi": "Đưa toàn bộ 6 loại Tiềm Năng của Halcyon lên hạng B"
+    "vi": "Đưa toàn bộ 6 loại Tiềm Năng của Lepidelic lên hạng B"
   },
   {
     "cn": "将水灵偶的等级提升至50级",
@@ -119937,7 +119937,7 @@
   {
     "cn": "将幻蝶的六维潜能全部提升至A级",
     "jp": "ハルシヨンの6種の潜在能力をすべてランクAにする",
-    "vi": "Đưa toàn bộ 6 loại Tiềm Năng của Halcyon lên hạng A"
+    "vi": "Đưa toàn bộ 6 loại Tiềm Năng của Lepidelic lên hạng A"
   },
   {
     "cn": "将大白大黑的等级提升至70级",
@@ -119992,7 +119992,7 @@
   {
     "cn": "将幻蝶的六维潜能全部提升至S级",
     "jp": "ハルシヨンの6種の潜在能力をすべてランクSにする",
-    "vi": "Đưa toàn bộ 6 loại Tiềm Năng của Halcyon lên hạng S"
+    "vi": "Đưa toàn bộ 6 loại Tiềm Năng của Lepidelic lên hạng S"
   },
   {
     "cn": "累计释放莱朵斯主动战斗技能3次",
@@ -125822,12 +125822,12 @@
   {
     "cn": "累计释放焰哞哞主动战斗技能3次",
     "jp": "モーモのアクティブスキルを3回発動する",
-    "vi": "Kích hoạt Kỹ Năng Chủ Động của Moomo 3 lần"
+    "vi": "Kích hoạt Kỹ Năng Chủ Động của Flamoo 3 lần"
   },
   {
     "cn": "累计释放焰哞哞主动战斗技能10次",
     "jp": "モーモのアクティブスキルを10回発動する",
-    "vi": "Kích hoạt Kỹ Năng Chủ Động của Moomo 10 lần"
+    "vi": "Kích hoạt Kỹ Năng Chủ Động của Flamoo 10 lần"
   },
   {
     "cn": "将小雪狼的等级提升至90级",
@@ -125837,52 +125837,52 @@
   {
     "cn": "累计释放焰哞哞主动战斗技能15次",
     "jp": "モーモのアクティブスキルを15回発動する",
-    "vi": "Kích hoạt Kỹ Năng Chủ Động của Moomo 15 lần"
+    "vi": "Kích hoạt Kỹ Năng Chủ Động của Flamoo 15 lần"
   },
   {
     "cn": "累计释放焰哞哞主动战斗技能25次",
     "jp": "モーモのアクティブスキルを25回発動する",
-    "vi": "Kích hoạt Kỹ Năng Chủ Động của Moomo 25 lần"
+    "vi": "Kích hoạt Kỹ Năng Chủ Động của Flamoo 25 lần"
   },
   {
     "cn": "累计释放焰哞哞主动战斗技能50次",
     "jp": "モーモのアクティブスキルを50回発動する",
-    "vi": "Kích hoạt Kỹ Năng Chủ Động của Moomo 50 lần"
+    "vi": "Kích hoạt Kỹ Năng Chủ Động của Flamoo 50 lần"
   },
   {
     "cn": "将焰哞哞的等级提升至30级",
     "jp": "モーモのレベルを30にする",
-    "vi": "Nâng cấp Moomo lên cấp 30"
+    "vi": "Nâng cấp Flamoo lên cấp 30"
   },
   {
     "cn": "将焰哞哞的等级提升至50级",
     "jp": "モーモのレベルを50にする",
-    "vi": "Nâng cấp Moomo lên cấp 50"
+    "vi": "Nâng cấp Flamoo lên cấp 50"
   },
   {
     "cn": "将焰哞哞的等级提升至60级",
     "jp": "モーモのレベルを60にする",
-    "vi": "Nâng cấp Moomo lên cấp 60"
+    "vi": "Nâng cấp Flamoo lên cấp 60"
   },
   {
     "cn": "将焰哞哞的等级提升至70级",
     "jp": "モーモのレベルを70にする",
-    "vi": "Nâng cấp Moomo lên cấp 70"
+    "vi": "Nâng cấp Flamoo lên cấp 70"
   },
   {
     "cn": "将焰哞哞的等级提升至80级",
     "jp": "モーモのレベルを80にする",
-    "vi": "Nâng cấp Moomo lên cấp 80"
+    "vi": "Nâng cấp Flamoo lên cấp 80"
   },
   {
     "cn": "将焰哞哞的等级提升至90级",
     "jp": "モーモのレベルを90にする",
-    "vi": "Nâng cấp Moomo lên cấp 90"
+    "vi": "Nâng cấp Flamoo lên cấp 90"
   },
   {
     "cn": "将焰哞哞的等级提升至100级",
     "jp": "モーモのレベルを100にする",
-    "vi": "Nâng cấp Moomo lên cấp 100"
+    "vi": "Nâng cấp Flamoo lên cấp 100"
   },
   {
     "cn": "将小雪狼的等级提升至100级",
@@ -125892,52 +125892,52 @@
   {
     "cn": "将焰哞哞的六维潜能全部提升至E级",
     "jp": "モーモの6種の潜在能力をすべてランクEにする",
-    "vi": "Đưa toàn bộ 6 loại Tiềm Năng của Moomo lên hạng E"
+    "vi": "Đưa toàn bộ 6 loại Tiềm Năng của Flamoo lên hạng E"
   },
   {
     "cn": "将焰哞哞的六维潜能全部提升至D级",
     "jp": "モーモの6種の潜在能力をすべてランクDにする",
-    "vi": "Đưa toàn bộ 6 loại Tiềm Năng của Moomo lên hạng D"
+    "vi": "Đưa toàn bộ 6 loại Tiềm Năng của Flamoo lên hạng D"
   },
   {
     "cn": "将焰哞哞的六维潜能全部提升至C级",
     "jp": "モーモの6種の潜在能力をすべてランクCにする",
-    "vi": "Đưa toàn bộ 6 loại Tiềm Năng của Moomo lên hạng C"
+    "vi": "Đưa toàn bộ 6 loại Tiềm Năng của Flamoo lên hạng C"
   },
   {
     "cn": "将焰哞哞的六维潜能全部提升至B级",
     "jp": "モーモの6種の潜在能力をすべてランクBにする",
-    "vi": "Đưa toàn bộ 6 loại Tiềm Năng của Moomo lên hạng B"
+    "vi": "Đưa toàn bộ 6 loại Tiềm Năng của Flamoo lên hạng B"
   },
   {
     "cn": "将焰哞哞的六维潜能全部提升至A级",
     "jp": "モーモの6種の潜在能力をすべてランクAにする",
-    "vi": "Đưa toàn bộ 6 loại Tiềm Năng của Moomo lên hạng A"
+    "vi": "Đưa toàn bộ 6 loại Tiềm Năng của Flamoo lên hạng A"
   },
   {
     "cn": "将焰哞哞的六维潜能全部提升至S级",
     "jp": "モーモの6種の潜在能力をすべてランクSにする",
-    "vi": "Đưa toàn bộ 6 loại Tiềm Năng của Moomo lên hạng S"
+    "vi": "Đưa toàn bộ 6 loại Tiềm Năng của Flamoo lên hạng S"
   },
   {
     "cn": "累计释放焰牛牛主动战斗技能3次",
     "jp": "フレイモのアクティブスキルを3回発動する",
-    "vi": "Kích hoạt Kỹ Năng Chủ Động của Flaymo 3 lần"
+    "vi": "Kích hoạt Kỹ Năng Chủ Động của Firebull 3 lần"
   },
   {
     "cn": "累计释放焰牛牛主动战斗技能10次",
     "jp": "フレイモのアクティブスキルを10回発動する",
-    "vi": "Kích hoạt Kỹ Năng Chủ Động của Flaymo 10 lần"
+    "vi": "Kích hoạt Kỹ Năng Chủ Động của Firebull 10 lần"
   },
   {
     "cn": "累计释放焰牛牛主动战斗技能15次",
     "jp": "フレイモのアクティブスキルを15回発動する",
-    "vi": "Kích hoạt Kỹ Năng Chủ Động của Flaymo 15 lần"
+    "vi": "Kích hoạt Kỹ Năng Chủ Động của Firebull 15 lần"
   },
   {
     "cn": "累计释放焰牛牛主动战斗技能25次",
     "jp": "フレイモのアクティブスキルを25回発動する",
-    "vi": "Kích hoạt Kỹ Năng Chủ Động của Flaymo 25 lần"
+    "vi": "Kích hoạt Kỹ Năng Chủ Động của Firebull 25 lần"
   },
   {
     "cn": "将小雪狼的六维潜能全部提升至E级",
@@ -125947,52 +125947,52 @@
   {
     "cn": "累计释放焰牛牛主动战斗技能50次",
     "jp": "フレイモのアクティブスキルを50回発動する",
-    "vi": "Kích hoạt Kỹ Năng Chủ Động của Flaymo 50 lần"
+    "vi": "Kích hoạt Kỹ Năng Chủ Động của Firebull 50 lần"
   },
   {
     "cn": "将焰牛牛的等级提升至30级",
     "jp": "フレイモのレベルを30にする",
-    "vi": "Nâng cấp Flaymo lên cấp 30"
+    "vi": "Nâng cấp Firebull lên cấp 30"
   },
   {
     "cn": "将焰牛牛的等级提升至50级",
     "jp": "フレイモのレベルを50にする",
-    "vi": "Nâng cấp Flaymo lên cấp 50"
+    "vi": "Nâng cấp Firebull lên cấp 50"
   },
   {
     "cn": "将焰牛牛的等级提升至60级",
     "jp": "フレイモのレベルを60にする",
-    "vi": "Nâng cấp Flaymo lên cấp 60"
+    "vi": "Nâng cấp Firebull lên cấp 60"
   },
   {
     "cn": "将焰牛牛的等级提升至70级",
     "jp": "フレイモのレベルを70にする",
-    "vi": "Nâng cấp Flaymo lên cấp 70"
+    "vi": "Nâng cấp Firebull lên cấp 70"
   },
   {
     "cn": "将焰牛牛的等级提升至80级",
     "jp": "フレイモのレベルを80にする",
-    "vi": "Nâng cấp Flaymo lên cấp 80"
+    "vi": "Nâng cấp Firebull lên cấp 80"
   },
   {
     "cn": "将焰牛牛的等级提升至90级",
     "jp": "フレイモのレベルを90にする",
-    "vi": "Nâng cấp Flaymo lên cấp 90"
+    "vi": "Nâng cấp Firebull lên cấp 90"
   },
   {
     "cn": "将焰牛牛的等级提升至100级",
     "jp": "フレイモのレベルを100にする",
-    "vi": "Nâng cấp Flaymo lên cấp 100"
+    "vi": "Nâng cấp Firebull lên cấp 100"
   },
   {
     "cn": "将焰牛牛的六维潜能全部提升至E级",
     "jp": "フレイモの6種の潜在能力をすべてランクEにする",
-    "vi": "Đưa toàn bộ 6 loại Tiềm Năng của Flaymo lên hạng E"
+    "vi": "Đưa toàn bộ 6 loại Tiềm Năng của Firebull lên hạng E"
   },
   {
     "cn": "将焰牛牛的六维潜能全部提升至D级",
     "jp": "フレイモの6種の潜在能力をすべてランクDにする",
-    "vi": "Đưa toàn bộ 6 loại Tiềm Năng của Flaymo lên hạng D"
+    "vi": "Đưa toàn bộ 6 loại Tiềm Năng của Firebull lên hạng D"
   },
   {
     "cn": "将小雪狼的六维潜能全部提升至D级",
@@ -126007,52 +126007,52 @@
   {
     "cn": "将焰牛牛的六维潜能全部提升至C级",
     "jp": "フレイモの6種の潜在能力をすべてランクCにする",
-    "vi": "Đưa toàn bộ 6 loại Tiềm Năng của Flaymo lên hạng C"
+    "vi": "Đưa toàn bộ 6 loại Tiềm Năng của Firebull lên hạng C"
   },
   {
     "cn": "将焰牛牛的六维潜能全部提升至B级",
     "jp": "フレイモの6種の潜在能力をすべてランクBにする",
-    "vi": "Đưa toàn bộ 6 loại Tiềm Năng của Flaymo lên hạng B"
+    "vi": "Đưa toàn bộ 6 loại Tiềm Năng của Firebull lên hạng B"
   },
   {
     "cn": "将焰牛牛的六维潜能全部提升至A级",
     "jp": "フレイモの6種の潜在能力をすべてランクAにする",
-    "vi": "Đưa toàn bộ 6 loại Tiềm Năng của Flaymo lên hạng A"
+    "vi": "Đưa toàn bộ 6 loại Tiềm Năng của Firebull lên hạng A"
   },
   {
     "cn": "将焰牛牛的六维潜能全部提升至S级",
     "jp": "フレイモの6種の潜在能力をすべてランクSにする",
-    "vi": "Đưa toàn bộ 6 loại Tiềm Năng của Flaymo lên hạng S"
+    "vi": "Đưa toàn bộ 6 loại Tiềm Năng của Firebull lên hạng S"
   },
   {
     "cn": "累计释放烈焰角牛主动战斗技能3次",
     "jp": "タウリックのアクティブスキルを3回発動する",
-    "vi": "Kích hoạt Kỹ Năng Chủ Động của Tauric 3 lần"
+    "vi": "Kích hoạt Kỹ Năng Chủ Động của Taurick 3 lần"
   },
   {
     "cn": "累计释放烈焰角牛主动战斗技能10次",
     "jp": "タウリックのアクティブスキルを10回発動する",
-    "vi": "Kích hoạt Kỹ Năng Chủ Động của Tauric 10 lần"
+    "vi": "Kích hoạt Kỹ Năng Chủ Động của Taurick 10 lần"
   },
   {
     "cn": "累计释放烈焰角牛主动战斗技能15次",
     "jp": "タウリックのアクティブスキルを15回発動する",
-    "vi": "Kích hoạt Kỹ Năng Chủ Động của Tauric 15 lần"
+    "vi": "Kích hoạt Kỹ Năng Chủ Động của Taurick 15 lần"
   },
   {
     "cn": "累计释放烈焰角牛主动战斗技能25次",
     "jp": "タウリックのアクティブスキルを25回発動する",
-    "vi": "Kích hoạt Kỹ Năng Chủ Động của Tauric 25 lần"
+    "vi": "Kích hoạt Kỹ Năng Chủ Động của Taurick 25 lần"
   },
   {
     "cn": "累计释放烈焰角牛主动战斗技能50次",
     "jp": "タウリックのアクティブスキルを50回発動する",
-    "vi": "Kích hoạt Kỹ Năng Chủ Động của Tauric 50 lần"
+    "vi": "Kích hoạt Kỹ Năng Chủ Động của Taurick 50 lần"
   },
   {
     "cn": "将烈焰角牛的等级提升至30级",
     "jp": "タウリックのレベルを30にする",
-    "vi": "Nâng cấp Tauric lên cấp 30"
+    "vi": "Nâng cấp Taurick lên cấp 30"
   },
   {
     "cn": "将小雪狼的六维潜能全部提升至C级",
@@ -126062,52 +126062,52 @@
   {
     "cn": "将烈焰角牛的等级提升至50级",
     "jp": "タウリックのレベルを50にする",
-    "vi": "Nâng cấp Tauric lên cấp 50"
+    "vi": "Nâng cấp Taurick lên cấp 50"
   },
   {
     "cn": "将烈焰角牛的等级提升至60级",
     "jp": "タウリックのレベルを60にする",
-    "vi": "Nâng cấp Tauric lên cấp 60"
+    "vi": "Nâng cấp Taurick lên cấp 60"
   },
   {
     "cn": "将烈焰角牛的等级提升至70级",
     "jp": "タウリックのレベルを70にする",
-    "vi": "Nâng cấp Tauric lên cấp 70"
+    "vi": "Nâng cấp Taurick lên cấp 70"
   },
   {
     "cn": "将烈焰角牛的等级提升至80级",
     "jp": "タウリックのレベルを80にする",
-    "vi": "Nâng cấp Tauric lên cấp 80"
+    "vi": "Nâng cấp Taurick lên cấp 80"
   },
   {
     "cn": "将烈焰角牛的等级提升至90级",
     "jp": "タウリックのレベルを90にする",
-    "vi": "Nâng cấp Tauric lên cấp 90"
+    "vi": "Nâng cấp Taurick lên cấp 90"
   },
   {
     "cn": "将烈焰角牛的等级提升至100级",
     "jp": "タウリックのレベルを100にする",
-    "vi": "Nâng cấp Tauric lên cấp 100"
+    "vi": "Nâng cấp Taurick lên cấp 100"
   },
   {
     "cn": "将烈焰角牛的六维潜能全部提升至E级",
     "jp": "タウリックの6種の潜在能力をすべてランクEにする",
-    "vi": "Đưa toàn bộ 6 loại Tiềm Năng của Tauric lên hạng E"
+    "vi": "Đưa toàn bộ 6 loại Tiềm Năng của Taurick lên hạng E"
   },
   {
     "cn": "将烈焰角牛的六维潜能全部提升至D级",
     "jp": "タウリックの6種の潜在能力をすべてランクDにする",
-    "vi": "Đưa toàn bộ 6 loại Tiềm Năng của Tauric lên hạng D"
+    "vi": "Đưa toàn bộ 6 loại Tiềm Năng của Taurick lên hạng D"
   },
   {
     "cn": "将烈焰角牛的六维潜能全部提升至C级",
     "jp": "タウリックの6種の潜在能力をすべてランクCにする",
-    "vi": "Đưa toàn bộ 6 loại Tiềm Năng của Tauric lên hạng C"
+    "vi": "Đưa toàn bộ 6 loại Tiềm Năng của Taurick lên hạng C"
   },
   {
     "cn": "将烈焰角牛的六维潜能全部提升至B级",
     "jp": "タウリックの6種の潜在能力をすべてランクBにする",
-    "vi": "Đưa toàn bộ 6 loại Tiềm Năng của Tauric lên hạng B"
+    "vi": "Đưa toàn bộ 6 loại Tiềm Năng của Taurick lên hạng B"
   },
   {
     "cn": "将小雪狼的六维潜能全部提升至B级",
@@ -126117,12 +126117,12 @@
   {
     "cn": "将烈焰角牛的六维潜能全部提升至A级",
     "jp": "タウリックの6種の潜在能力をすべてランクAにする",
-    "vi": "Đưa toàn bộ 6 loại Tiềm Năng của Tauric lên hạng A"
+    "vi": "Đưa toàn bộ 6 loại Tiềm Năng của Taurick lên hạng A"
   },
   {
     "cn": "将烈焰角牛的六维潜能全部提升至S级",
     "jp": "タウリックの6種の潜在能力をすべてランクSにする",
-    "vi": "Đưa toàn bộ 6 loại Tiềm Năng của Tauric lên hạng S"
+    "vi": "Đưa toàn bộ 6 loại Tiềm Năng của Taurick lên hạng S"
   },
   {
     "cn": "累计释放小芽狐主动战斗技能3次",
@@ -126422,22 +126422,22 @@
   {
     "cn": "累计释放河狸仔主动战斗技能3次",
     "jp": "ビリバーのアクティブスキルを3回発動する",
-    "vi": "Kích hoạt Kỹ Năng Chủ Động của Bilibur 3 lần"
+    "vi": "Kích hoạt Kỹ Năng Chủ Động của Beaver 3 lần"
   },
   {
     "cn": "累计释放河狸仔主动战斗技能10次",
     "jp": "ビリバーのアクティブスキルを10回発動する",
-    "vi": "Kích hoạt Kỹ Năng Chủ Động của Bilibur 10 lần"
+    "vi": "Kích hoạt Kỹ Năng Chủ Động của Beaver 10 lần"
   },
   {
     "cn": "累计释放河狸仔主动战斗技能15次",
     "jp": "ビリバーのアクティブスキルを15回発動する",
-    "vi": "Kích hoạt Kỹ Năng Chủ Động của Bilibur 15 lần"
+    "vi": "Kích hoạt Kỹ Năng Chủ Động của Beaver 15 lần"
   },
   {
     "cn": "累计释放河狸仔主动战斗技能25次",
     "jp": "ビリバーのアクティブスキルを25回発動する",
-    "vi": "Kích hoạt Kỹ Năng Chủ Động của Bilibur 25 lần"
+    "vi": "Kích hoạt Kỹ Năng Chủ Động của Beaver 25 lần"
   },
   {
     "cn": "累计释放冰速狼主动战斗技能25次",
@@ -126447,52 +126447,52 @@
   {
     "cn": "累计释放河狸仔主动战斗技能50次",
     "jp": "ビリバーのアクティブスキルを50回発動する",
-    "vi": "Kích hoạt Kỹ Năng Chủ Động của Bilibur 50 lần"
+    "vi": "Kích hoạt Kỹ Năng Chủ Động của Beaver 50 lần"
   },
   {
     "cn": "将河狸仔的等级提升至30级",
     "jp": "ビリバーのレベルを30にする",
-    "vi": "Nâng cấp Bilibur lên cấp 30"
+    "vi": "Nâng cấp Beaver lên cấp 30"
   },
   {
     "cn": "将河狸仔的等级提升至50级",
     "jp": "ビリバーのレベルを50にする",
-    "vi": "Nâng cấp Bilibur lên cấp 50"
+    "vi": "Nâng cấp Beaver lên cấp 50"
   },
   {
     "cn": "将河狸仔的等级提升至60级",
     "jp": "ビリバーのレベルを60にする",
-    "vi": "Nâng cấp Bilibur lên cấp 60"
+    "vi": "Nâng cấp Beaver lên cấp 60"
   },
   {
     "cn": "将河狸仔的等级提升至70级",
     "jp": "ビリバーのレベルを70にする",
-    "vi": "Nâng cấp Bilibur lên cấp 70"
+    "vi": "Nâng cấp Beaver lên cấp 70"
   },
   {
     "cn": "将河狸仔的等级提升至80级",
     "jp": "ビリバーのレベルを80にする",
-    "vi": "Nâng cấp Bilibur lên cấp 80"
+    "vi": "Nâng cấp Beaver lên cấp 80"
   },
   {
     "cn": "将河狸仔的等级提升至90级",
     "jp": "ビリバーのレベルを90にする",
-    "vi": "Nâng cấp Bilibur lên cấp 90"
+    "vi": "Nâng cấp Beaver lên cấp 90"
   },
   {
     "cn": "将河狸仔的等级提升至100级",
     "jp": "ビリバーのレベルを100にする",
-    "vi": "Nâng cấp Bilibur lên cấp 100"
+    "vi": "Nâng cấp Beaver lên cấp 100"
   },
   {
     "cn": "将河狸仔的六维潜能全部提升至E级",
     "jp": "ビリバーの6種の潜在能力をすべてランクEにする",
-    "vi": "Đưa toàn bộ 6 loại Tiềm Năng của Bilibur lên hạng E"
+    "vi": "Đưa toàn bộ 6 loại Tiềm Năng của Beaver lên hạng E"
   },
   {
     "cn": "将河狸仔的六维潜能全部提升至D级",
     "jp": "ビリバーの6種の潜在能力をすべてランクDにする",
-    "vi": "Đưa toàn bộ 6 loại Tiềm Năng của Bilibur lên hạng D"
+    "vi": "Đưa toàn bộ 6 loại Tiềm Năng của Beaver lên hạng D"
   },
   {
     "cn": "累计释放冰速狼主动战斗技能50次",
@@ -126502,52 +126502,52 @@
   {
     "cn": "将河狸仔的六维潜能全部提升至C级",
     "jp": "ビリバーの6種の潜在能力をすべてランクCにする",
-    "vi": "Đưa toàn bộ 6 loại Tiềm Năng của Bilibur lên hạng C"
+    "vi": "Đưa toàn bộ 6 loại Tiềm Năng của Beaver lên hạng C"
   },
   {
     "cn": "将河狸仔的六维潜能全部提升至B级",
     "jp": "ビリバーの6種の潜在能力をすべてランクBにする",
-    "vi": "Đưa toàn bộ 6 loại Tiềm Năng của Bilibur lên hạng B"
+    "vi": "Đưa toàn bộ 6 loại Tiềm Năng của Beaver lên hạng B"
   },
   {
     "cn": "将河狸仔的六维潜能全部提升至A级",
     "jp": "ビリバーの6種の潜在能力をすべてランクAにする",
-    "vi": "Đưa toàn bộ 6 loại Tiềm Năng của Bilibur lên hạng A"
+    "vi": "Đưa toàn bộ 6 loại Tiềm Năng của Beaver lên hạng A"
   },
   {
     "cn": "将河狸仔的六维潜能全部提升至S级",
     "jp": "ビリバーの6種の潜在能力をすべてランクSにする",
-    "vi": "Đưa toàn bộ 6 loại Tiềm Năng của Bilibur lên hạng S"
+    "vi": "Đưa toàn bộ 6 loại Tiềm Năng của Beaver lên hạng S"
   },
   {
     "cn": "累计释放波河狸主动战斗技能3次",
     "jp": "ウェイバーのアクティブスキルを3回発動する",
-    "vi": "Kích hoạt Kỹ Năng Chủ Động của Waver 3 lần"
+    "vi": "Kích hoạt Kỹ Năng Chủ Động của Beaflow 3 lần"
   },
   {
     "cn": "累计释放波河狸主动战斗技能10次",
     "jp": "ウェイバーのアクティブスキルを10回発動する",
-    "vi": "Kích hoạt Kỹ Năng Chủ Động của Waver 10 lần"
+    "vi": "Kích hoạt Kỹ Năng Chủ Động của Beaflow 10 lần"
   },
   {
     "cn": "累计释放波河狸主动战斗技能15次",
     "jp": "ウェイバーのアクティブスキルを15回発動する",
-    "vi": "Kích hoạt Kỹ Năng Chủ Động của Waver 15 lần"
+    "vi": "Kích hoạt Kỹ Năng Chủ Động của Beaflow 15 lần"
   },
   {
     "cn": "累计释放波河狸主动战斗技能25次",
     "jp": "ウェイバーのアクティブスキルを25回発動する",
-    "vi": "Kích hoạt Kỹ Năng Chủ Động của Waver 25 lần"
+    "vi": "Kích hoạt Kỹ Năng Chủ Động của Beaflow 25 lần"
   },
   {
     "cn": "累计释放波河狸主动战斗技能50次",
     "jp": "ウェイバーのアクティブスキルを50回発動する",
-    "vi": "Kích hoạt Kỹ Năng Chủ Động của Waver 50 lần"
+    "vi": "Kích hoạt Kỹ Năng Chủ Động của Beaflow 50 lần"
   },
   {
     "cn": "将波河狸的等级提升至30级",
     "jp": "ウェイバーのレベルを30にする",
-    "vi": "Nâng cấp Waver lên cấp 30"
+    "vi": "Nâng cấp Beaflow lên cấp 30"
   },
   {
     "cn": "将冰速狼的等级提升至30级",
@@ -126562,52 +126562,52 @@
   {
     "cn": "将波河狸的等级提升至50级",
     "jp": "ウェイバーのレベルを50にする",
-    "vi": "Nâng cấp Waver lên cấp 50"
+    "vi": "Nâng cấp Beaflow lên cấp 50"
   },
   {
     "cn": "将波河狸的等级提升至60级",
     "jp": "ウェイバーのレベルを60にする",
-    "vi": "Nâng cấp Waver lên cấp 60"
+    "vi": "Nâng cấp Beaflow lên cấp 60"
   },
   {
     "cn": "将波河狸的等级提升至70级",
     "jp": "ウェイバーのレベルを70にする",
-    "vi": "Nâng cấp Waver lên cấp 70"
+    "vi": "Nâng cấp Beaflow lên cấp 70"
   },
   {
     "cn": "将波河狸的等级提升至80级",
     "jp": "ウェイバーのレベルを80にする",
-    "vi": "Nâng cấp Waver lên cấp 80"
+    "vi": "Nâng cấp Beaflow lên cấp 80"
   },
   {
     "cn": "将波河狸的等级提升至90级",
     "jp": "ウェイバーのレベルを90にする",
-    "vi": "Nâng cấp Waver lên cấp 90"
+    "vi": "Nâng cấp Beaflow lên cấp 90"
   },
   {
     "cn": "将波河狸的等级提升至100级",
     "jp": "ウェイバーのレベルを100にする",
-    "vi": "Nâng cấp Waver lên cấp 100"
+    "vi": "Nâng cấp Beaflow lên cấp 100"
   },
   {
     "cn": "将波河狸的六维潜能全部提升至E级",
     "jp": "ウェイバーの6種の潜在能力をすべてランクEにする",
-    "vi": "Đưa toàn bộ 6 loại Tiềm Năng của Waver lên hạng E"
+    "vi": "Đưa toàn bộ 6 loại Tiềm Năng của Beaflow lên hạng E"
   },
   {
     "cn": "将波河狸的六维潜能全部提升至D级",
     "jp": "ウェイバーの6種の潜在能力をすべてランクDにする",
-    "vi": "Đưa toàn bộ 6 loại Tiềm Năng của Waver lên hạng D"
+    "vi": "Đưa toàn bộ 6 loại Tiềm Năng của Beaflow lên hạng D"
   },
   {
     "cn": "将波河狸的六维潜能全部提升至C级",
     "jp": "ウェイバーの6種の潜在能力をすべてランクCにする",
-    "vi": "Đưa toàn bộ 6 loại Tiềm Năng của Waver lên hạng C"
+    "vi": "Đưa toàn bộ 6 loại Tiềm Năng của Beaflow lên hạng C"
   },
   {
     "cn": "将波河狸的六维潜能全部提升至B级",
     "jp": "ウェイバーの6種の潜在能力をすべてランクBにする",
-    "vi": "Đưa toàn bộ 6 loại Tiềm Năng của Waver lên hạng B"
+    "vi": "Đưa toàn bộ 6 loại Tiềm Năng của Beaflow lên hạng B"
   },
   {
     "cn": "将冰速狼的等级提升至50级",
@@ -126617,12 +126617,12 @@
   {
     "cn": "将波河狸的六维潜能全部提升至A级",
     "jp": "ウェイバーの6種の潜在能力をすべてランクAにする",
-    "vi": "Đưa toàn bộ 6 loại Tiềm Năng của Waver lên hạng A"
+    "vi": "Đưa toàn bộ 6 loại Tiềm Năng của Beaflow lên hạng A"
   },
   {
     "cn": "将波河狸的六维潜能全部提升至S级",
     "jp": "ウェイバーの6種の潜在能力をすべてランクSにする",
-    "vi": "Đưa toàn bộ 6 loại Tiềm Năng của Waver lên hạng S"
+    "vi": "Đưa toàn bộ 6 loại Tiềm Năng của Beaflow lên hạng S"
   },
   {
     "cn": "累计释放河狸大师主动战斗技能3次",
@@ -139197,7 +139197,7 @@
   {
     "cn": "召唤烈焰角牛",
     "jp": "タウリックを召喚する",
-    "vi": "Triệu hồi Tauric"
+    "vi": "Triệu hồi Taurick"
   },
   {
     "cn": "召唤萝冠灵狐",
@@ -139612,7 +139612,7 @@
   {
     "cn": "<lbcenterDesc><b>于黑夜中燃起的不熄火焰</b></lbcenterDesc>远古时代的剥夺之兽帕尔曼·查查曾降下了永恒的「黑夜之灾」。\n它爬到极高的山顶上吞噬了乌尔，令黑暗笼罩大地，黑暗所到之处，剥夺之兽便会变得强大。\n只有打败帕尔曼·查查，让它吐出乌尔，才能让光明重归大地。可是在黑暗中，兽人们无法辨认方向，无法找到帕尔曼·查查究竟在哪里，而他们也被剥夺之兽袭击损伤惨重。为了能够帮助兽人，烈焰角牛们聚集了起来，燃起不会熄灭的火焰，让黑夜如白昼一般，以火焰引领大家前进的方向。\n然而火焰的存在也变成了剥夺之兽的靶子，一只只烈焰角牛在黑暗中倒下，它们被剥夺之兽啃食，头上的火苗摇摇欲坠，最初的烈焰角牛大军也逐渐变成了零星的几个火苗。但它们依然没有退却，最后一只烈焰角牛带领大家来到山顶上，用自己的火苗帮助大家击败了帕尔曼·查查，而它也就此化为了火星，整个烈焰角牛种群至此只剩下一只年幼的焰哞哞。\n帕尔曼·查查被打败，它在逃跑前吐出了乌尔。但乌尔的力量已经被吞噬殆尽，变成了一具黑黢黢的空壳，没有任何力量可言。于是，最后剩下的那只焰哞哞便钻进了乌尔里，用自己微弱的火焰重新点燃乌尔，而那些曾经死去的烈焰角牛也化身为灵，飞向乌尔，大地上于是重新拥有了光明。\n<lbcenterDesc><b>于亡者之水中以身躯铸成堤坝</b></lbcenterDesc>那邪恶的剥夺之兽帕尔曼·查查，并未因失败，而放弃对大地的破坏。\n它再度降下了「洪水之灾」，巨大洪水狂暴涌来，吞噬着陆地。\n喜欢水流的河狸仔们起初十分喜悦，然而渐渐的，它们却从水中品尝到了某些的腥咸味道，那是在洪水中失去亲人的兽人们留下的眼泪。河狸仔不喜欢水中这些咸咸的味道，它们对兽人们的痛苦感同身受，于是它们开始与兽人们一起修建堤坝。然而洪水比想象中猛烈，无论河狸仔多么努力地啃食树木建造堤坝，都会有更加汹涌的浪潮涌来。\n一只河狸仔游到水中看到了洪水的来源——那是一个被帕尔曼·查查撕咬出来的巨大地面空洞，地面世界与死者世界的界限被撕裂，因而「普切」中的水全部涌了上来。这些亡者之水会将所有生者卷走，最终大地上将再无生灵。然而那片空洞却不是能用普通的木材、石料填补的，于是河狸大师率领着河狸仔与波河狸进入水中，用身体填补大地的空洞。这是它们至高的建筑杰作，也是它们团结的最好证明。\n当整个空洞被填满，亡者之水不再向地面涌出，乌尔蒸发掉了多余的水分，陆地与河流的界限再次分明。河狸仔们建造的堤坝耸立在陆地上，只是已经没有了河狸仔的身影。\n<lbcenterDesc><b>于恒冰之途令繁花重绽</b></lbcenterDesc>曾经大地上锦约与丰约自然轮回，植物在丰约缩在地里，到锦约发芽、开花，到下一年的锦约结满果实。然而帕尔曼·查查降下了「恒冰之灾」，它呼出的寒气，让地面上凝结出厚重且无法融化的冰层。地面上的植物都畏惧严寒的力量，深埋地下，不愿再生长，锦约于是不再到来。\n祖赞卡向祖灵们询问如何才能令恒冰破裂、令温暖之日重临？祖灵回答，只有生长的力量才能使冰层破壳。\n祖赞卡尝试与植物们对话，却只听到一片沉默。此时调皮的萝冠灵狐却发出了叫声，它告诉祖赞卡，植物们并非不愿意生长，只是被冰封太久失去了力量。它于是将自己的力量分给深埋底下的种子，并轻声细语地安抚它们，种子获得了力量颤抖着破土而出，最后终于顶裂冰层。\n那之后萝冠灵狐便带着小草狐和蓬尾狐们踏上了漫长的恒冰之途。它们轻柔地与每一株植物对话，分享自己的力量，让它们重新拥有破土而生的力量和勇气。冰层一点点破碎，然而萝冠灵狐们也越来越疲惫，但它们还是坚持着鼓励完最后一粒种子。\n当锦约再次到来，微风拂过，大地重新焕发生机，只有萝冠灵狐和它的族人们躺倒在柔软的草地上，嘴角露出幸福的笑容，陷入了永远的沉睡。",
     "jp": "<lbcenterDesc><b>闇夜に消えぬ炎を灯した者</b></lbcenterDesc>太古の略奪の獣、ファルマン・チャチャは永遠に続く『闇夜の災い』をもたらした。\nファルマン・チャチャは高い山頂に登るとウルを喰らい、大地を闇で覆った。闇のなかで略奪の獣は力を増す。\nファルマン・チャチャを倒してウルを吐き出させなければ、大地に光は戻らない。しかし、闇のなかで獣人たちは方向を見失い、ファルマン・チャチャの居場所がわからぬまま略奪の獣の襲撃で深手を負ってしまった。タウリックは彼らを救うために集い、消えることのない炎を燃え上がらせて闇夜を白昼のごとく照らし、その炎でもって進むべき道筋を示した。\nだが、略奪の獣は炎を目印としてタウリックたちに襲いかかった。タウリックたちは次々と闇に倒れ、略奪の獣に食いちぎられた。頭上の炎は揺らめき、かつての頼もしいタウリックの群れはわずかな火種にまで減ってしまった。しかし、それでも彼らは退かなかった。最後のタウリックは仲間たちを山頂へ導き、みずからの炎でファルマン・チャチャを倒すと小さな火種となって消えてしまった。タウリックの群れに残されたのはまだ幼い一頭のモーモだけとなった。\n敗れたファルマン・チャチャは逃げるまえにウルを吐き出した。だが、ウルの力はすでに奪い尽くされ、黒ずんだ空っぽの殻と化していてなんの力も残されてはいなかった。最後に残されたモーモはウルのなかに潜り込み、みずからの微かな炎でウルの火を再び灯した。死んだタウリックたちもアウラとなってウルのもとへ舞い上がった。こうして大地は再び光を取り戻したのだ。 \n<lbcenterDesc><b>死者の水のなかで、みずからの体を堤防とした者たち</b></lbcenterDesc>邪悪なる略奪の獣ファルマン・チャチャは、敗れてもなお大地の破壊を諦めてはいなかった。\nファルマン・チャチャは大地に再び『洪水の災い』をもたらした。巨大な洪水が激しい勢いで押し寄せて、陸を飲み込んだ。\n水を愛するビリバーたちははじめこそ大いに喜んだが、それも水に混じる塩辛さに気づくまでのこと――それは洪水で家族を失った獣人たちの涙だった。ビリバーはこの味を嫌い、獣人たちの苦しみを思って、彼らとともに堤防を築きはじめた。だが、洪水は彼らが思うよりずっと激しく、ビリバーたちがどれほど懸命に木をかじって堤防を築いても、さらなる大波が押し寄せてきた。\nそんななか一頭のビリバーが潜った水のなかで洪水の原因を見つけた――それはファルマン・チャチャが噛み裂いた地底の大きな穴だった。地上にある生者の世界と地下にある死者の世界の境界が引き裂かれたせいで、『プチェ』の水がすべて流れ込んでいたのだ。死者の世界の水はすべての生者を飲み込み、やがて地上を虚無の地とする。ただの木や石ではその穴を埋めることはできない。マスティーバはビリバーとウェイバーを率いて水に潜り、みずからの体でその穴を埋めた。それは彼らの最高の建築傑作で、結束の証でもあった。\n穴が塞がれ死者の世界の水が地上に流れなくなると、ウルが増えすぎた水を蒸発させて陸と川の境界が戻った。ビリバーたちが築いた堤防は変わらず陸にそびえたっていたが、そこにビリバーたちの姿はなかった。\n<lbcenterDesc><b>永久凍土の道に花を咲かせた者</b></lbcenterDesc>かつて大地には錦朔と豊朔の自然な巡りがあった。植物は豊朔に地中で眠りにつき、錦朔に芽吹いて花を咲かせ、そして次の錦朔には実を結んで大地に満ちる。しかし、ファルマン・チャチャは『凍土の災い』をもたらし、吐く息で大地に分厚く溶けない氷を張った。地上の植物は冷気を恐れて地中に深く潜り、再び芽吹くことを拒んだ。こうして、錦朔は訪れなくなった。\nソザンカは御霊に問うた――「どうすればあの氷を砕き、暖かな日々を取り戻せるのか？」御霊はこう答えた――「芽吹きの力だけが氷を破ることができる」\nソザンカは植物たちに語りかけたが、返ってくるのは沈黙だけだった。そのとき、悪戯好きなクローネックが鳴き声をあげた。クローネックはソザンカに、植物たちは芽吹くことを拒んでいるのではなく、長く氷に閉じ込められていたせいで力を失ってしまっただけだと教えた。クローネックはみずからの力を深く埋もれた種に分け与え、優しく語りかけて慰めた。種はついに力を得て、震えながら土を破り、氷を押し上げて割った。\nそしてクローネックはリーフォとフラテールを連れて、長い永久凍土の道を歩き出した。彼らは目にした植物すべてに優しく語りかけてみずからの力を分け与え、再び土を破って生きる力と勇気を取り戻させた。氷はすこしずつ砕けていったが、クローネックたちは次第に弱っていった。それでもクローネックたちは最後の種が芽吹くまで励まし続けた。\n再び錦朔が訪れたとき、大地はそよ風の息吹を取り戻していた。クローネックとその群れは柔らかな草原に横たわり、口元に幸せそうな笑みを浮かべたまま永遠の眠りへと落ちていった。",
-    "vi": "<lbcenterDesc><b>Kẻ Thắp Ngọn Lửa Bất Diệt Trong Đêm Tối</b></lbcenterDesc>Cổ thú cướp bóc Falman Chacha đã mang đến \"Tai Họa Đêm Tối\" bất tận.\nFalman Chacha trèo lên đỉnh núi cao nuốt chửng Uru, bao phủ đại địa trong bóng tối. Trong bóng tối, lũ thú cướp bóc ngày càng mạnh mẽ.\nNếu không đánh bại Falman Chacha để buộc nó nhả Uru ra, ánh sáng sẽ không thể trở lại đại địa. Nhưng trong màn đêm, các Thú Nhân mất phương hướng, chưa kịp biết Falman Chacha ẩn nấp nơi đâu đã bị lũ thú cướp bóc tập kích trọng thương. Đàn Tauric tụ hội để cứu giúp họ, thắp lên ngọn lửa bất diệt soi sáng đêm đen như ban ngày, dùng chính ngọn lửa ấy chỉ dẫn lối đi phía trước.\nThế nhưng, lũ thú cướp bóc lại lấy ánh lửa làm mục tiêu mà lao vào tấn công đàn Tauric. Từng con Tauric lần lượt ngã xuống trong bóng tối, bị lũ thú cướp bóc xé xác. Ngọn lửa trên đầu chập chờn, bầy Tauric hùng mạnh thuở nào nay chỉ còn sót lại vài đốm lửa tàn. Dẫu vậy, chúng vẫn không lùi bước. Con Tauric cuối cùng dẫn dắt đồng đội lên tới đỉnh núi, dùng ngọn lửa của chính mình đánh bại Falman Chacha rồi tan biến thành một đốm tàn tro nhỏ bé. Cả bầy Tauric chỉ còn sót lại duy nhất một chú Moomo còn rất nhỏ.\nFalman Chacha bại trận đã nhả Uru ra trước khi bỏ chạy. Nhưng sức mạnh của Uru đã bị rút cạn, chỉ còn là lớp vỏ trống rỗng đen sạm chẳng còn chút sinh lực. Chú Moomo cuối cùng bèn chui vào bên trong Uru, dùng ngọn lửa yếu ớt của chính mình thắp sáng lại ngọn lửa của Uru. Những Tauric đã hy sinh cũng hóa thành Linh Khí bay lên bên cạnh Uru. Nhờ thế, đại địa đã tìm lại được ánh sáng. \n<lbcenterDesc><b>Những Kẻ Lấy Thân Mình Làm Đê Chắn Giữa Dòng Nước Của Cõi Chết</b></lbcenterDesc>Ác thú cướp bóc Falman Chacha dẫu bại trận vẫn không từ bỏ dã tâm hủy diệt đại địa.\nFalman Chacha lại giáng xuống đại địa \"Tai Họa Hồng Thủy\". Cơn đại hồng thủy cuồn cuộn ập tới nhấn chìm đất liền.\nĐàn Bilibur vốn yêu nước ban đầu vô cùng thích thú, cho đến khi nhận ra vị mặn chát hòa trong dòng nước -- đó chính là nước mắt của những Thú Nhân mất gia đình trong cơn lũ. Bilibur ghét vị mặn ấy, thương cảm nỗi thống khổ của các Thú Nhân nên bắt đầu cùng họ đắp đê. Nhưng cơn lũ dữ dội hơn chúng tưởng rất nhiều; dù Bilibur ra sức gặm gỗ dựng đê đến đâu, những con sóng lớn hơn vẫn cứ ào ạt ập tới.\nGiữa lúc ấy, một chú Bilibur lặn xuống nước đã tìm ra nguyên nhân của trận lũ -- một hố sâu khổng lồ dưới lòng đất do Falman Chacha cắn xé tạo nên. Vì ranh giới giữa thế giới người sống trên mặt đất và thế giới người chết dưới lòng đất bị xé toạc, toàn bộ nước từ \"Puche\" đã tràn lên. Dòng nước của cõi chết sẽ nuốt chửng mọi sinh linh, biến mặt đất thành vùng đất hư vô. Gỗ đá tầm thường không thể lấp nổi cái hố đó. Mastiva dẫn đầu Bilibur và Weiber lặn xuống đáy nước, dùng chính thân thể mình lấp kín lỗ hổng ấy. Đó là kiệt tác kiến trúc vĩ đại nhất của chúng, và cũng là minh chứng cho tình đoàn kết.\nKhi lỗ hổng được bịt kín và nước cõi chết ngừng tràn lên, Uru làm bốc hơi lượng nước dư thừa, khôi phục ranh giới giữa đất liền và sông ngòi. Con đê Bilibur dựng nên vẫn sừng sững trên mặt đất như xưa, nhưng bóng dáng của những chú Bilibur thì không còn thấy đâu nữa.\n<lbcenterDesc><b>Kẻ Khiến Hoa Nở Trên Con Đường Băng Giá Vĩnh Cửu</b></lbcenterDesc>Thuở xưa, đại địa vốn có vòng tuần hoàn tự nhiên giữa Cẩm Kỳ và Phong Kỳ. Thực vật ngủ yên dưới lòng đất vào Phong Kỳ, nảy mầm nở hoa vào Cẩm Kỳ, rồi đến Cẩm Kỳ kế tiếp lại kết trái trĩu cành khắp mặt đất. Nhưng Falman Chacha đã mang đến \"Tai Họa Băng Giá\", dùng hơi thở phủ lên đại địa lớp băng dày vĩnh cửu không tan. Thực vật trên mặt đất sợ hãi cái lạnh, chui sâu xuống lòng đất và từ chối nảy mầm trở lại. Thế là Cẩm Kỳ chẳng còn ghé thăm nữa.\nSozanka hỏi Ngài Ngự Linh: \"Làm sao mới có thể phá tan lớp băng kia, mang những ngày ấm áp trở lại?\" Ngài Ngự Linh đáp: \"Chỉ có sức mạnh của sự nảy mầm mới có thể phá vỡ băng giá.\"\nSozanka cất tiếng gọi thực vật, nhưng đáp lại chỉ là sự im lặng. Đúng lúc ấy, một chú Corovulpe tinh nghịch cất tiếng kêu. Corovulpe nói với Sozanka rằng thực vật không phải từ chối nảy mầm, mà chỉ vì bị giam cầm dưới lớp băng quá lâu nên đã cạn kiệt sức lực. Corovulpe san sẻ sức mạnh của chính mình cho những hạt giống vùi sâu, dịu dàng trò chuyện và an ủi chúng. Cuối cùng hạt giống đã có lại sức mạnh, run rẩy đội đất vươn lên, đẩy nứt lớp băng dày.\nRồi Corovulpe dẫn theo Leafo và Floratail bước đi trên con đường băng giá vĩnh cửu dài đằng đẵng. Chúng dịu dàng trò chuyện với mọi loài cây gặp trên đường, san sẻ sức mạnh để chúng lấy lại sinh lực và dũng khí phá đất vươn lên. Lớp băng dần vỡ tan từng chút một, nhưng đám Corovulpe cũng ngày càng kiệt sức. Dẫu vậy, chúng vẫn tiếp tục cổ vũ cho đến khi hạt giống cuối cùng nảy mầm.\nKhi Cẩm Kỳ trở lại, đại địa đã tìm lại hơi thở của làn gió nhẹ. Corovulpe cùng bầy đàn nằm xuống thảm cỏ mềm mại, mang theo nụ cười hạnh phúc trên môi mà chìm vào giấc ngủ vĩnh hằng."
+    "vi": "<lbcenterDesc><b>Kẻ Thắp Ngọn Lửa Bất Diệt Trong Đêm Tối</b></lbcenterDesc>Cổ thú cướp bóc Falman Chacha đã mang đến \"Tai Họa Đêm Tối\" bất tận.\nFalman Chacha trèo lên đỉnh núi cao nuốt chửng Uru, bao phủ đại địa trong bóng tối. Trong bóng tối, lũ thú cướp bóc ngày càng mạnh mẽ.\nNếu không đánh bại Falman Chacha để buộc nó nhả Uru ra, ánh sáng sẽ không thể trở lại đại địa. Nhưng trong màn đêm, các Thú Nhân mất phương hướng, chưa kịp biết Falman Chacha ẩn nấp nơi đâu đã bị lũ thú cướp bóc tập kích trọng thương. Đàn Taurick tụ hội để cứu giúp họ, thắp lên ngọn lửa bất diệt soi sáng đêm đen như ban ngày, dùng chính ngọn lửa ấy chỉ dẫn lối đi phía trước.\nThế nhưng, lũ thú cướp bóc lại lấy ánh lửa làm mục tiêu mà lao vào tấn công đàn Taurick. Từng con Taurick lần lượt ngã xuống trong bóng tối, bị lũ thú cướp bóc xé xác. Ngọn lửa trên đầu chập chờn, bầy Taurick hùng mạnh thuở nào nay chỉ còn sót lại vài đốm lửa tàn. Dẫu vậy, chúng vẫn không lùi bước. Con Taurick cuối cùng dẫn dắt đồng đội lên tới đỉnh núi, dùng ngọn lửa của chính mình đánh bại Falman Chacha rồi tan biến thành một đốm tàn tro nhỏ bé. Cả bầy Taurick chỉ còn sót lại duy nhất một chú Flamoo còn rất nhỏ.\nFalman Chacha bại trận đã nhả Uru ra trước khi bỏ chạy. Nhưng sức mạnh của Uru đã bị rút cạn, chỉ còn là lớp vỏ trống rỗng đen sạm chẳng còn chút sinh lực. Chú Flamoo cuối cùng bèn chui vào bên trong Uru, dùng ngọn lửa yếu ớt của chính mình thắp sáng lại ngọn lửa của Uru. Những Taurick đã hy sinh cũng hóa thành Linh Khí bay lên bên cạnh Uru. Nhờ thế, đại địa đã tìm lại được ánh sáng. \n<lbcenterDesc><b>Những Kẻ Lấy Thân Mình Làm Đê Chắn Giữa Dòng Nước Của Cõi Chết</b></lbcenterDesc>Ác thú cướp bóc Falman Chacha dẫu bại trận vẫn không từ bỏ dã tâm hủy diệt đại địa.\nFalman Chacha lại giáng xuống đại địa \"Tai Họa Hồng Thủy\". Cơn đại hồng thủy cuồn cuộn ập tới nhấn chìm đất liền.\nĐàn Beaver vốn yêu nước ban đầu vô cùng thích thú, cho đến khi nhận ra vị mặn chát hòa trong dòng nước -- đó chính là nước mắt của những Thú Nhân mất gia đình trong cơn lũ. Beaver ghét vị mặn ấy, thương cảm nỗi thống khổ của các Thú Nhân nên bắt đầu cùng họ đắp đê. Nhưng cơn lũ dữ dội hơn chúng tưởng rất nhiều; dù Beaver ra sức gặm gỗ dựng đê đến đâu, những con sóng lớn hơn vẫn cứ ào ạt ập tới.\nGiữa lúc ấy, một chú Beaver lặn xuống nước đã tìm ra nguyên nhân của trận lũ -- một hố sâu khổng lồ dưới lòng đất do Falman Chacha cắn xé tạo nên. Vì ranh giới giữa thế giới người sống trên mặt đất và thế giới người chết dưới lòng đất bị xé toạc, toàn bộ nước từ \"Puche\" đã tràn lên. Dòng nước của cõi chết sẽ nuốt chửng mọi sinh linh, biến mặt đất thành vùng đất hư vô. Gỗ đá tầm thường không thể lấp nổi cái hố đó. Mastiva dẫn đầu Beaver và Weiber lặn xuống đáy nước, dùng chính thân thể mình lấp kín lỗ hổng ấy. Đó là kiệt tác kiến trúc vĩ đại nhất của chúng, và cũng là minh chứng cho tình đoàn kết.\nKhi lỗ hổng được bịt kín và nước cõi chết ngừng tràn lên, Uru làm bốc hơi lượng nước dư thừa, khôi phục ranh giới giữa đất liền và sông ngòi. Con đê Beaver dựng nên vẫn sừng sững trên mặt đất như xưa, nhưng bóng dáng của những chú Beaver thì không còn thấy đâu nữa.\n<lbcenterDesc><b>Kẻ Khiến Hoa Nở Trên Con Đường Băng Giá Vĩnh Cửu</b></lbcenterDesc>Thuở xưa, đại địa vốn có vòng tuần hoàn tự nhiên giữa Cẩm Kỳ và Phong Kỳ. Thực vật ngủ yên dưới lòng đất vào Phong Kỳ, nảy mầm nở hoa vào Cẩm Kỳ, rồi đến Cẩm Kỳ kế tiếp lại kết trái trĩu cành khắp mặt đất. Nhưng Falman Chacha đã mang đến \"Tai Họa Băng Giá\", dùng hơi thở phủ lên đại địa lớp băng dày vĩnh cửu không tan. Thực vật trên mặt đất sợ hãi cái lạnh, chui sâu xuống lòng đất và từ chối nảy mầm trở lại. Thế là Cẩm Kỳ chẳng còn ghé thăm nữa.\nSozanka hỏi Ngài Ngự Linh: \"Làm sao mới có thể phá tan lớp băng kia, mang những ngày ấm áp trở lại?\" Ngài Ngự Linh đáp: \"Chỉ có sức mạnh của sự nảy mầm mới có thể phá vỡ băng giá.\"\nSozanka cất tiếng gọi thực vật, nhưng đáp lại chỉ là sự im lặng. Đúng lúc ấy, một chú Corovulpe tinh nghịch cất tiếng kêu. Corovulpe nói với Sozanka rằng thực vật không phải từ chối nảy mầm, mà chỉ vì bị giam cầm dưới lớp băng quá lâu nên đã cạn kiệt sức lực. Corovulpe san sẻ sức mạnh của chính mình cho những hạt giống vùi sâu, dịu dàng trò chuyện và an ủi chúng. Cuối cùng hạt giống đã có lại sức mạnh, run rẩy đội đất vươn lên, đẩy nứt lớp băng dày.\nRồi Corovulpe dẫn theo Leafo và Floratail bước đi trên con đường băng giá vĩnh cửu dài đằng đẵng. Chúng dịu dàng trò chuyện với mọi loài cây gặp trên đường, san sẻ sức mạnh để chúng lấy lại sinh lực và dũng khí phá đất vươn lên. Lớp băng dần vỡ tan từng chút một, nhưng đám Corovulpe cũng ngày càng kiệt sức. Dẫu vậy, chúng vẫn tiếp tục cổ vũ cho đến khi hạt giống cuối cùng nảy mầm.\nKhi Cẩm Kỳ trở lại, đại địa đã tìm lại hơi thở của làn gió nhẹ. Corovulpe cùng bầy đàn nằm xuống thảm cỏ mềm mại, mang theo nụ cười hạnh phúc trên môi mà chìm vào giấc ngủ vĩnh hằng."
   },
   {
     "cn": "守则一 祭祀祖先与祖灵时，应心怀敬畏\n守则二 珍惜族人生命\n守则三 不可以浪费食物\n守则四 远离卡拉玛娜以北的禁区\n守则五 在狩猎时，应当相互合作\n守则六 不能狩猎照顾幼崽的猎物和猎物幼崽\n守则七 不可以伤害白狼\n守则八 塔娜圆满的夜晚，不可以踢别人屁股\n守则九 禁止半夜去舔菜鸡的叶片\n守则十 打雷时，不要大声说话",
@@ -142362,17 +142362,17 @@
   {
     "cn": "烈焰角牛鞍具",
     "jp": "タウリックの鞍",
-    "vi": "Yên Cưỡi Tauric"
+    "vi": "Yên Cưỡi Taurick"
   },
   {
     "cn": "为骑行烈焰角牛准备的鞍具。",
     "jp": "タウリックに騎乗するための鞍。",
-    "vi": "Yên dùng để cưỡi Tauric."
+    "vi": "Yên dùng để cưỡi Taurick."
   },
   {
     "cn": "为了适应烈焰角牛的体型而制造的鞍具，能够更好地贴合烈焰角牛的背部线条，让骑行者与烈焰角牛共同享受这段奇妙的骑行之旅。",
     "jp": "タウリックの体型に合わせて作られた鞍。タウリックの背中のラインにフィットし、乗り手とタウリックがともに素晴らしい騎乗の旅を楽しめるようにしてくれる。",
-    "vi": "Chiếc yên được chế tác vừa vặn theo vóc dáng của Tauric. Yên ôm sát đường cong lưng của Tauric, giúp người cưỡi và Tauric cùng nhau tận hưởng chuyến hành trình cưỡi thú tuyệt vời."
+    "vi": "Chiếc yên được chế tác vừa vặn theo vóc dáng của Taurick. Yên ôm sát đường cong lưng của Taurick, giúp người cưỡi và Taurick cùng nhau tận hưởng chuyến hành trình cưỡi thú tuyệt vời."
   },
   {
     "cn": "利牙虎鞍具",
@@ -150232,12 +150232,12 @@
   {
     "cn": "异色幻蝶",
     "jp": "異彩のハルシヨン",
-    "vi": "Halcyon Dị Sắc"
+    "vi": "Lepidelic Dị Sắc"
   },
   {
     "cn": "星彩幻蝶",
     "jp": "星彩のハルシヨン",
-    "vi": "Halcyon Cosmos"
+    "vi": "Lepidelic Cosmos"
   },
   {
     "cn": "异色木灵苞",
@@ -151032,17 +151032,17 @@
   {
     "cn": "星彩焰哞哞",
     "jp": "星彩のモーモ",
-    "vi": "Moomo Cosmos"
+    "vi": "Flamoo Cosmos"
   },
   {
     "cn": "星彩焰牛牛",
     "jp": "星彩のフレイモ",
-    "vi": "Flaymo Cosmos"
+    "vi": "Firebull Cosmos"
   },
   {
     "cn": "星彩烈焰角牛",
     "jp": "星彩のタウリック",
-    "vi": "Tauric Cosmos"
+    "vi": "Taurick Cosmos"
   },
   {
     "cn": "星彩茸茸鼠",
@@ -151102,12 +151102,12 @@
   {
     "cn": "星彩河狸仔",
     "jp": "星彩のビリバー",
-    "vi": "Bilibur Cosmos"
+    "vi": "Beaver Cosmos"
   },
   {
     "cn": "星彩波河狸",
     "jp": "星彩のウェイバー",
-    "vi": "Waver Cosmos"
+    "vi": "Beaflow Cosmos"
   },
   {
     "cn": "河狸大师的头衔并非自封，而是凭借其作品征服了所在区域的所有奇波之后，由它们「授予」的尊称。尽管外形上变得更加威严沉稳，但河狸大师相当平和谦虚，看到没有合适巢穴的奇波还会主动出手，帮忙搭建一个精致又美观的量身定做小屋。",
@@ -153142,12 +153142,12 @@
   {
     "cn": "可以孵化出河狸仔的蛋",
     "jp": "ビリバーが孵化するタマゴ",
-    "vi": "Trứng nở ra Bilibur"
+    "vi": "Trứng nở ra Beaver"
   },
   {
     "cn": "可以孵化出焰哞哞的蛋",
     "jp": "モーモが孵化するタマゴ",
-    "vi": "Trứng nở ra Moomo"
+    "vi": "Trứng nở ra Flamoo"
   },
   {
     "cn": "可以孵化出小芽狐的蛋",
@@ -154387,7 +154387,7 @@
   {
     "cn": "烈焰角牛系",
     "jp": "タウリック系",
-    "vi": "Dòng Tauric"
+    "vi": "Dòng Taurick"
   },
   {
     "cn": "绒翼鼠系",
@@ -154602,12 +154602,12 @@
   {
     "cn": "烈焰角牛初始装扮",
     "jp": "タウリック",
-    "vi": "Tauric"
+    "vi": "Taurick"
   },
   {
     "cn": "烈焰角牛原本的装扮。",
     "jp": "タウリックが生まれ持った、もともとの姿。",
-    "vi": "Dáng vẻ nguyên bản vốn có từ lúc sinh ra của Tauric."
+    "vi": "Dáng vẻ nguyên bản vốn có từ lúc sinh ra của Taurick."
   },
   {
     "cn": "萝冠灵狐初始装扮",
@@ -154687,7 +154687,7 @@
   {
     "cn": "一套适用于烈焰角牛的装扮，沸腾、燃烧，无遮无挡！",
     "jp": "タウリック用の装い。沸き立ち、燃え上がり、遮るものはなにもない！",
-    "vi": "Trang phục dành cho Tauric. Sục sôi, bùng cháy, không gì có thể cản bước!"
+    "vi": "Trang phục dành cho Taurick. Sục sôi, bùng cháy, không gì có thể cản bước!"
   },
   {
     "cn": "幽夜礼仪",
@@ -155842,12 +155842,12 @@
   {
     "cn": "获取「烈焰角牛·热力对抗」装扮后解锁",
     "jp": "装飾「タウリック・熱き対峙」獲得で解放",
-    "vi": "Mở khóa khi nhận được Trang Trí \"Tauric - Đối Đầu Rực Lửa\""
+    "vi": "Mở khóa khi nhận được Trang Trí \"Taurick - Đối Đầu Rực Lửa\""
   },
   {
     "cn": "拳与火，都在烧。\n获取「烈焰角牛·热力对抗」装扮后解锁",
     "jp": "拳も炎も、燃え盛る。\n装飾「タウリック・熱き対峙」獲得で解放",
-    "vi": "Cả nắm đấm lẫn ngọn lửa đều rực cháy.\nMở khóa khi nhận được Trang Trí \"Tauric - Đối Đầu Rực Lửa\""
+    "vi": "Cả nắm đấm lẫn ngọn lửa đều rực cháy.\nMở khóa khi nhận được Trang Trí \"Taurick - Đối Đầu Rực Lửa\""
   },
   {
     "cn": "「幽夜礼仪」",
@@ -160422,7 +160422,7 @@
   {
     "cn": "烈焰冲锋",
     "jp": "タウリックの突撃",
-    "vi": "Tauric Đột Kích"
+    "vi": "Taurick Đột Kích"
   },
   {
     "cn": "熔岩爆发",
@@ -160432,7 +160432,7 @@
   {
     "cn": "烈焰猛砸",
     "jp": "タウリックの猛撃",
-    "vi": "Tauric Mãnh Kích"
+    "vi": "Taurick Mãnh Kích"
   },
   {
     "cn": "连斩",
@@ -161117,12 +161117,12 @@
   {
     "cn": "幻蝶磷粉",
     "jp": "ハルシヨンの燐粉",
-    "vi": "Lân Phấn Của Halcyon"
+    "vi": "Lân Phấn Của Lepidelic"
   },
   {
     "cn": "幻蝶舞",
     "jp": "ハルシヨンの舞",
-    "vi": "Vũ Điệu Của Halcyon"
+    "vi": "Vũ Điệu Của Lepidelic"
   },
   {
     "cn": "木苞冲击",
@@ -162182,7 +162182,7 @@
   {
     "cn": "焰哞冲击",
     "jp": "モーモの突撃",
-    "vi": "Xung Kích Của Moomo"
+    "vi": "Xung Kích Của Flamoo"
   },
   {
     "cn": "火苗力压",
@@ -162192,12 +162192,12 @@
   {
     "cn": "哞哞顶",
     "jp": "モーモの角突き",
-    "vi": "Sừng Húc Của Moomo"
+    "vi": "Sừng Húc Của Flamoo"
   },
   {
     "cn": "焰牛冲击",
     "jp": "フレイモの突撃",
-    "vi": "Xung Kích Của Flaymo"
+    "vi": "Xung Kích Của Firebull"
   },
   {
     "cn": "火焰强压",
@@ -162207,22 +162207,22 @@
   {
     "cn": "焰牛顶",
     "jp": "フレイモの角突き",
-    "vi": "Sừng Húc Của Flaymo"
+    "vi": "Sừng Húc Của Firebull"
   },
   {
     "cn": "烈焰冲击",
     "jp": "タウリックの突撃",
-    "vi": "Tauric Đột Kích"
+    "vi": "Taurick Đột Kích"
   },
   {
     "cn": "烈焱重压",
     "jp": "タウリックの重圧",
-    "vi": "Trọng Áp Của Tauric"
+    "vi": "Trọng Áp Của Taurick"
   },
   {
     "cn": "烈焰顶",
     "jp": "タウリックの角突き",
-    "vi": "Sừng Húc Của Tauric"
+    "vi": "Sừng Húc Của Taurick"
   },
   {
     "cn": "赤焰轰击",
@@ -162362,7 +162362,7 @@
   {
     "cn": "狸仔水流",
     "jp": "ビリバーの水流",
-    "vi": "Dòng Nước Của Bilibur"
+    "vi": "Dòng Nước Của Beaver"
   },
   {
     "cn": "河流潮旋",
@@ -162377,7 +162377,7 @@
   {
     "cn": "波狸水流",
     "jp": "ウェイバーの水流",
-    "vi": "Dòng Nước Của Waver"
+    "vi": "Dòng Nước Của Beaflow"
   },
   {
     "cn": "海流潮旋",
@@ -184477,12 +184477,12 @@
   {
     "cn": "形似雕像上的奇波「焰哞哞」，温热的火焰环绕着它的周身…要选择它作为同伴吗？",
     "jp": "彫像のキボに似た姿の『モーモ』。温かい炎が全身を包み込んでいる……\nこの子を仲間に選ぼうか？",
-    "vi": "\"Moomo\" có dáng vẻ giống Kibo trên bức tượng. Ngọn lửa ấm áp bao bọc lấy toàn thân... Chọn bé này làm bạn đồng hành chứ?"
+    "vi": "\"Flamoo\" có dáng vẻ giống Kibo trên bức tượng. Ngọn lửa ấm áp bao bọc lấy toàn thân... Chọn bé này làm bạn đồng hành chứ?"
   },
   {
     "cn": "形似雕像上的奇波「河狸仔」，体内隐隐传来甘泉流动的回响…要选择它作为同伴吗？",
     "jp": "彫像のキボに似た姿の『ビリバー』。体内から清らかな泉が流れるような響きがかすかに伝わってくる……\nこの子を仲間に選ぼうか？",
-    "vi": "\"Bilibur\" có dáng vẻ giống Kibo trên bức tượng. Từ bên trong cơ thể khẽ vọng ra thanh âm như dòng suối trong lành chảy xiết... Chọn bé này làm bạn đồng hành chứ?"
+    "vi": "\"Beaver\" có dáng vẻ giống Kibo trên bức tượng. Từ bên trong cơ thể khẽ vọng ra thanh âm như dòng suối trong lành chảy xiết... Chọn bé này làm bạn đồng hành chứ?"
   },
   {
     "cn": "星临者做出了自己的选择，与传说中的奇波建立了星结。\n霜刃狼乌尔对未曾见过的奇波兴奋不已，忒拉拉提议星临者与自己来一场「奇波对决」…",
@@ -185517,7 +185517,7 @@
   {
     "cn": "米砂召唤「烈焰角牛」现身摧毁汲源塔。\n成功后，烈焰角牛回归星脉，众人前往下一座汲源塔。",
     "jp": "メーツァが『タウリック』を呼び出し、カルマドレイナーを破壊した。\n役目を終えたタウリックは星脈へ戻った。一行はつぎの装置へ向かう。",
-    "vi": "Metsa triệu hồi \"Tauric\" để phá hủy Thiết Bị Hút Nghiệp Lực.\nHoàn thành sứ mệnh, Tauric trở về với Tinh Mạch. Cả nhóm tiếp tục tiến về phía thiết bị tiếp theo."
+    "vi": "Metsa triệu hồi \"Taurick\" để phá hủy Thiết Bị Hút Nghiệp Lực.\nHoàn thành sứ mệnh, Taurick trở về với Tinh Mạch. Cả nhóm tiếp tục tiến về phía thiết bị tiếp theo."
   },
   {
     "cn": "米砂再次召唤山谷守护者，「萝冠灵狐」现身破坏了汲源塔。\n成功后，萝冠灵狐回归星脉，众人前往下一座汲源塔。",
@@ -210327,7 +210327,7 @@
   {
     "cn": "…角牛先是收紧腰腹…双臂发力，然后…",
     "jp": "えと、タウリックはおなかをぎゅっと硬くして……\n両腕に力を込めて、それから……",
-    "vi": "Ờm, Tauric siết chặt bụng lại...\ndồn sức vào hai cánh tay, rồi sau đó..."
+    "vi": "Ờm, Taurick siết chặt bụng lại...\ndồn sức vào hai cánh tay, rồi sau đó..."
   },
   {
     "cn": "卡塔露总能抓住各种学习的机会呢。",
@@ -215802,12 +215802,12 @@
   {
     "cn": "等一下…乌奇，我们刚才收集的那几十筐幻蝶粉尘呢？",
     "jp": "いや、ちょっと待って……ねえウーチ、ハルシヨンの粉塵はどこ？\nさっき、何十カゴ分もボクたちで集めただろ？",
-    "vi": "Không, khoan đã... Này Uchi, phấn bụi Halcyon đâu hết rồi?\nLúc nãy hai đứa mình vừa gom được cả mấy chục giỏ cơ mà?"
+    "vi": "Không, khoan đã... Này Uchi, phấn bụi Lepidelic đâu hết rồi?\nLúc nãy hai đứa mình vừa gom được cả mấy chục giỏ cơ mà?"
   },
   {
     "cn": "唉，都怪这些小家伙的恶作剧，你收集的粉尘都变成梦飞走啦。",
     "jp": "はあ……いいか、キミたちが集めた粉塵は全部、なくなったのだ。\nハルシヨンに夢にされて消えちゃったのだ。",
-    "vi": "Haiz... Nghe này, toàn bộ phấn bụi hai người gom được đều biến mất sạch rồi.\nBị Halcyon hóa thành giấc mơ tan biến hết rồi đấy."
+    "vi": "Haiz... Nghe này, toàn bộ phấn bụi hai người gom được đều biến mất sạch rồi.\nBị Lepidelic hóa thành giấc mơ tan biến hết rồi đấy."
   },
   {
     "cn": "呼呼~~",
@@ -227927,12 +227927,12 @@
   {
     "cn": "「现在帕米奇迹坊正在举行调查募集活动，只要将一张幻蝶的画片交给帕米邮局的咕咕，呱呱就会提供奖励哦！快来参加吧！」",
     "jp": "「ただいまパミーの奇跡工房で調査募集イベントを開催中！\nハルシヨンの写真を一枚、パミー郵便局のポポ宛に送れば、コロコロからご褒美がもらえるよ！\nさぁ、参加してみよう！」",
-    "vi": "\"Xưởng Kỳ Tích Pammy đang mở sự kiện khảo sát!\nGửi một tấm ảnh Halcyon cho Popo ở Bưu Cục Pammy để nhận thưởng từ Korokoro nhé!\""
+    "vi": "\"Xưởng Kỳ Tích Pammy đang mở sự kiện khảo sát!\nGửi một tấm ảnh Lepidelic cho Popo ở Bưu Cục Pammy để nhận thưởng từ Korokoro nhé!\""
   },
   {
     "cn": "唔唔……是幻蝶啊！明白了！呱呱已经提前把对应的奖励放在我这里了，请查收咕噗！",
     "jp": "ふむふむ……ハルシヨンですね！問題ありません！\nコロコロからの報酬はもう預かってます。受け取ってください！",
-    "vi": "Ừm ừm... Là Halcyon nhỉ! Không thành vấn đề!\nTôi đã giữ sẵn phần thưởng từ Korokoro rồi. Xin ngài nhận lấy ạ!"
+    "vi": "Ừm ừm... Là Lepidelic nhỉ! Không thành vấn đề!\nTôi đã giữ sẵn phần thưởng từ Korokoro rồi. Xin ngài nhận lấy ạ!"
   },
   {
     "cn": "「现在帕米奇迹坊正在举行调查募集活动，只要将一张红宝虫的画片交给帕米邮局的咕咕，呱呱就会提供奖励哦！快来参加吧！」",
@@ -228177,17 +228177,17 @@
   {
     "cn": "我向璐璐卡学习了新的药品调配配方，但是发现欠缺一些幻蝶的麟粉。",
     "jp": "ルルカから新しい薬の調合を教わったの。\nだけど、ハルシヨンの鱗粉が足りなくて……",
-    "vi": "Mình mới được Luruka chỉ cho cách pha chế loại thuốc mới.\nNhưng mà đang thiếu bột vảy của Halcyon..."
+    "vi": "Mình mới được Luruka chỉ cho cách pha chế loại thuốc mới.\nNhưng mà đang thiếu bột vảy của Lepidelic..."
   },
   {
     "cn": "要想获得它们只能去找雾叶密林中的幻蝶，但我实在不敢去那边…",
     "jp": "霧隠れの森にいるハルシヨンが落とすらしいんだけど、\n私じゃ怖くてとても行けないの。",
-    "vi": "Nghe bảo Halcyon ở trong Rừng Ẩn Sương có rơi ra thứ đó,\nnhưng mình sợ lắm, chẳng dám vào đó đâu."
+    "vi": "Nghe bảo Lepidelic ở trong Rừng Ẩn Sương có rơi ra thứ đó,\nnhưng mình sợ lắm, chẳng dám vào đó đâu."
   },
   {
     "cn": "能不能请你去帮我收集一些幻蝶的麟粉？我会提供对等的报酬的！",
     "jp": "だからお願い。私の代わりにハルシヨンの鱗粉を集めてきてもらえないかな？\nもちろんお礼はちゃんとするから！",
-    "vi": "Nên là làm ơn nhé. Cậu đi gom bột vảy Halcyon giúp mình được không?\nTất nhiên mình sẽ trả ơn đàng hoàng mà!"
+    "vi": "Nên là làm ơn nhé. Cậu đi gom bột vảy Lepidelic giúp mình được không?\nTất nhiên mình sẽ trả ơn đàng hoàng mà!"
   },
   {
     "cn": "这些麟粉的色泽洁净，应该能满足贝特西的需要。",
@@ -228197,7 +228197,7 @@
   {
     "cn": "星临者，你回来了！你找到幻蝶的麟粉了吗？",
     "jp": "星臨者、戻ってきたんだね！ハルシヨンの鱗粉は見つかった？",
-    "vi": "Tinh Lâm Giả, cậu về rồi à! Cậu tìm thấy bột vảy Halcyon chưa?"
+    "vi": "Tinh Lâm Giả, cậu về rồi à! Cậu tìm thấy bột vảy Lepidelic chưa?"
   },
   {
     "cn": "给你，这些够了吗？",
@@ -240372,7 +240372,7 @@
   {
     "cn": "多亏有幻蝶们，我才没有真的走进去…",
     "jp": "ハルシヨンが助けてくれなかったら、本当に森の奥まで行ってたかも……",
-    "vi": "Nếu không có các bạn Halcyon cứu, chắc em đã đi tuốt vào tận sâu trong rừng rồi..."
+    "vi": "Nếu không có các bạn Lepidelic cứu, chắc em đã đi tuốt vào tận sâu trong rừng rồi..."
   },
   {
     "cn": "我了解了。谢谢你，潘妮。",
@@ -242687,7 +242687,7 @@
   {
     "cn": "焰哞哞，你的火焰是不是燃烧得更加炽烈了？力量好像也变强了，毛发也变得更光亮！",
     "jp": "モーモ、きみの炎はまえよりも激しく燃えてるよね？\n力も強くなったみたいだし、毛並みもつやつやしてるし！",
-    "vi": "Moomo, ngọn lửa của cậu bùng cháy dữ dội hơn trước rồi đúng không?\nSức mạnh cũng có vẻ tăng lên, bộ lông lại còn bóng mượt nữa chứ!"
+    "vi": "Flamoo, ngọn lửa của cậu bùng cháy dữ dội hơn trước rồi đúng không?\nSức mạnh cũng có vẻ tăng lên, bộ lông lại còn bóng mượt nữa chứ!"
   },
   {
     "cn": "这难道是变强的前奏？",
@@ -242737,7 +242737,7 @@
   {
     "cn": "焰哞哞，要珍惜使用训练场的机会啊。",
     "jp": "モーモ、せっかく訓練場を使えるんだから、この機会を大切にね。",
-    "vi": "Moomo, hiếm lắm mới được dùng bãi tập, nhớ tận dụng cơ hội này thật tốt nhé."
+    "vi": "Flamoo, hiếm lắm mới được dùng bãi tập, nhớ tận dụng cơ hội này thật tốt nhé."
   },
   {
     "cn": "哞哞~",
@@ -242772,12 +242772,12 @@
   {
     "cn": "（焰哞哞好像很喜欢这个红果，眼睛都看直了。）",
     "jp": "（モーモ、このエイプルを見て目を輝かせている。すごく気に入ったみたい）",
-    "vi": "(Moomo nhìn quả Aple này mà mắt sáng rực lên. Trông có vẻ thích lắm)"
+    "vi": "(Flamoo nhìn quả Aple này mà mắt sáng rực lên. Trông có vẻ thích lắm)"
   },
   {
     "cn": "（不过它还是把果子塞到了我手里。）",
     "jp": "（でも結局、モーモはそのエイプルを僕にくれた……）|（でも結局、モーモはそのエイプルを私にくれた……）",
-    "vi": "(Nhưng cuối cùng, Moomo lại đưa quả Aple đó cho tôi...)|(Nhưng cuối cùng, Moomo lại đưa quả Aple đó cho mình...)"
+    "vi": "(Nhưng cuối cùng, Flamoo lại đưa quả Aple đó cho tôi...)|(Nhưng cuối cùng, Flamoo lại đưa quả Aple đó cho mình...)"
   },
   {
     "cn": "（树上有抓痕，地上有羽毛，这棵树的果实看来相当受欢迎。）",
@@ -242827,7 +242827,7 @@
   {
     "cn": "（焰哞哞在这里迟迟不愿离开，看来是嘴馋了。）",
     "jp": "（モーモはここをなかなか離れようとしない。食べたがってるってこと……？）",
-    "vi": "(Moomo cứ đứng mãi không chịu rời khỏi đây. Là đang thèm ăn sao...?)"
+    "vi": "(Flamoo cứ đứng mãi không chịu rời khỏi đây. Là đang thèm ăn sao...?)"
   },
   {
     "cn": "（再摘几个红果吧。）",
@@ -242872,7 +242872,7 @@
   {
     "cn": "这个姿态，这个进攻节奏！焰哞哞很有实力嘛！",
     "jp": "この構えと攻撃のリズム！おいモーモ、なかなかやるじゃないか！",
-    "vi": "Tư thế với nhịp tấn công này! Này Moomo, nhóc cũng cừ ra phết đấy chứ!"
+    "vi": "Tư thế với nhịp tấn công này! Này Flamoo, nhóc cũng cừ ra phết đấy chứ!"
   },
   {
     "cn": "怎么还有…这个数量也太多了！",
@@ -242882,7 +242882,7 @@
   {
     "cn": "不过焰哞哞看起来游刃有余，它的弱点似乎也没给它造成影响…",
     "jp": "ただ、モーモは余裕そうだし、弱点も特に影響していないみたいだな……",
-    "vi": "Dù vậy, trông Moomo vẫn còn ung dung lắm, điểm yếu của nó cũng chẳng thấy ảnh hưởng gì..."
+    "vi": "Dù vậy, trông Flamoo vẫn còn ung dung lắm, điểm yếu của nó cũng chẳng thấy ảnh hưởng gì..."
   },
   {
     "cn": "但谜狼的数量还是太多了！",
@@ -242922,7 +242922,7 @@
   {
     "cn": "焰哞哞这个表情…是在紧张吧？",
     "jp": "モーモ、その顔……緊張しているのか？",
-    "vi": "Moomo, vẻ mặt đó... nhóc đang căng thẳng à?"
+    "vi": "Flamoo, vẻ mặt đó... nhóc đang căng thẳng à?"
   },
   {
     "cn": "如果想要向加杜问问题，现在应该是最好的时机了。",
@@ -242932,7 +242932,7 @@
   {
     "cn": "焰哞哞？",
     "jp": "モーモ？",
-    "vi": "Moomo?"
+    "vi": "Flamoo?"
   },
   {
     "cn": "哞哞！",
@@ -242997,7 +242997,7 @@
   {
     "cn": "别怕，我们一起好好「说服」这些家伙…！",
     "jp": "怖がらないでビリバー。\nいっしょにあの子たちを『説得』しよう……！",
-    "vi": "Đừng sợ, Bilibur.\nCùng nhau \"thuyết phục\" mấy đứa kia nào...!"
+    "vi": "Đừng sợ, Beaver.\nCùng nhau \"thuyết phục\" mấy đứa kia nào...!"
   },
   {
     "cn": "嘎啊…",
@@ -243032,12 +243032,12 @@
   {
     "cn": "河狸仔对着河边的一块残损木块嗅了很久。",
     "jp": "破損した木片――\nビリバーは川辺にあったそれをしばらくの間嗅いでいる。",
-    "vi": "Một mảnh gỗ bị vỡ nát—\nBilibur dừng lại bên bờ nước, hít hà mảnh gỗ ấy suốt một lúc lâu."
+    "vi": "Một mảnh gỗ bị vỡ nát—\nBeaver dừng lại bên bờ nước, hít hà mảnh gỗ ấy suốt một lúc lâu."
   },
   {
     "cn": "看起来，河狸仔从这东西上感受到了什么…",
     "jp": "どうやら、ビリバーはあれからなにかを感じ取っているみたいだ……|どうやら、ビリバーはあれからなにかを感じ取っているみたいね……",
-    "vi": "Xem ra Bilibur cảm nhận được gì đó từ mảnh gỗ kia rồi...|Xem ra Bilibur cảm nhận được gì đó từ mảnh gỗ kia thì phải..."
+    "vi": "Xem ra Beaver cảm nhận được gì đó từ mảnh gỗ kia rồi...|Xem ra Beaver cảm nhận được gì đó từ mảnh gỗ kia thì phải..."
   },
   {
     "cn": "咿咻。",
@@ -243072,7 +243072,7 @@
   {
     "cn": "而河狸仔若是能够修好堤坝的话，想必也能在灵的层面上更接近那位先祖吧…嚯嚯嚯。",
     "jp": "もしも、ビリバーがあの堤防を修復することができれば、\nきっとアウラの面においても、あの先祖に近づくことができるだろう……ほっほっほ。",
-    "vi": "Nếu Bilibur có thể tu sửa lại con đê đó,\nchắc chắn ngay cả về mặt Linh Khí, nhóc ấy cũng sẽ tiến gần hơn tới bậc tổ tiên kia... Hô hô hô."
+    "vi": "Nếu Beaver có thể tu sửa lại con đê đó,\nchắc chắn ngay cả về mặt Linh Khí, nhóc ấy cũng sẽ tiến gần hơn tới bậc tổ tiên kia... Hô hô hô."
   },
   {
     "cn": "（但这样一来，快锦鱼恐怕又会…）",
@@ -243147,12 +243147,12 @@
   {
     "cn": "不过，修筑的难度也不低吧…能做到吗？",
     "jp": "でも、その工事は難しいかも……ビリバー、できる？",
-    "vi": "Nhưng công trình này chắc sẽ khó lắm đấy... Bilibur, cậu làm được không?"
+    "vi": "Nhưng công trình này chắc sẽ khó lắm đấy... Beaver, cậu làm được không?"
   },
   {
     "cn": "河狸仔的表情好自信啊！好，那我们一起加油吧！",
     "jp": "ビリバーの表情、なんだかすごく自信があるみたい！\nよし、じゃあいっしょに頑張ろう！",
-    "vi": "Nhìn vẻ mặt Bilibur có vẻ tự tin lắm đây!\nĐược rồi, cùng cố gắng nào!"
+    "vi": "Nhìn vẻ mặt Beaver có vẻ tự tin lắm đây!\nĐược rồi, cùng cố gắng nào!"
   },
   {
     "cn": "「尘石」…研磨之后或许能用来制作成品质优良的砂浆。",
@@ -243202,7 +243202,7 @@
   {
     "cn": "不能让它们阻挠河狸仔的计划。",
     "jp": "あの子たちにビリバーの計画を邪魔させるわけにはいかない。",
-    "vi": "Không thể để chúng phá hỏng kế hoạch của Bilibur được!"
+    "vi": "Không thể để chúng phá hỏng kế hoạch của Beaver được!"
   },
   {
     "cn": "啊，星临者，你来了…",
@@ -243212,7 +243212,7 @@
   {
     "cn": "河狸仔的试炼…情况怎么样？",
     "jp": "ビリバーの試練……どうでしたか？",
-    "vi": "Thử thách của Bilibur... kết quả sao rồi?"
+    "vi": "Thử thách của Beaver... kết quả sao rồi?"
   },
   {
     "cn": "非常成功。",
@@ -244292,7 +244292,7 @@
   {
     "cn": "闪闪发亮的粉尘啊…让我想起了那些幻蝶呢。",
     "jp": "",
-    "vi": "Bụi lấp lánh à... làm em nhớ đến những con Halcyon."
+    "vi": "Bụi lấp lánh à... làm em nhớ đến những con Lepidelic."
   },
   {
     "cn": "或许久俐姐姐也是在梦里见到了祖灵嘟啦也说不定？",
@@ -276917,7 +276917,7 @@
   {
     "cn": "唔唔…是幻蝶啊！明白了！呱呱已经提前把对应的奖励放在我这里了，请查收咕噗！",
     "jp": "ふむふむ……ハルシヨンですね！問題ありません！\nコロコロからの報酬はもう預かってます。受け取ってください！",
-    "vi": "Ừm ừm... Là Halcyon nhỉ! Không thành vấn đề!\nTôi đã giữ sẵn phần thưởng từ Korokoro rồi. Xin ngài nhận lấy ạ!"
+    "vi": "Ừm ừm... Là Lepidelic nhỉ! Không thành vấn đề!\nTôi đã giữ sẵn phần thưởng từ Korokoro rồi. Xin ngài nhận lấy ạ!"
   },
   {
     "cn": "唔唔…是红宝虫啊！明白了！呱呱已经提前把对应的奖励放在我这里了，请查收咕噗！",
@@ -298587,7 +298587,7 @@
   {
     "cn": "像是烈焰角牛，在夏露露村的神话中就曾从无尽的黑暗中为兽人们取回了火焰。",
     "jp": "シャルル村の神話では……\nタウリックは闇の世界から、獣人たちに炎を取り戻した。",
-    "vi": "Trong thần thoại làng Charlulu...\nTauric đã giành lại ngọn lửa từ thế giới bóng tối cho các Thú Nhân."
+    "vi": "Trong thần thoại làng Charlulu...\nTaurick đã giành lại ngọn lửa từ thế giới bóng tối cho các Thú Nhân."
   },
   {
     "cn": "有一种说法是，这些遍布大地的焰羽树，就是当时自天空散落而下的火种。",
@@ -307072,7 +307072,7 @@
   {
     "cn": "<color=#fed196>烈焰角牛</color>、<color=#fed196>萝冠灵狐</color>、<color=#fed196>河狸大师</color>，这三只奇波都是百约之前就栖息在这片山谷中的强者。",
     "jp": "<color=#fed196>タウリック</color>、<color=#fed196>クローネック</color>、それから<color=#fed196>マスティーバ</color>……\nみんな、百朔前からこの谷に住んでいた強い力を持つキボなの。",
-    "vi": "<color=#fed196>Tauric</color>, <color=#fed196>Corovulpe</color>, và cả <color=#fed196>Mastiva</color> nữa...\nHọ đều là những Kibo sở hữu sức mạnh phi thường, đã sinh sống tại thung lũng này từ trăm Kỳ trước."
+    "vi": "<color=#fed196>Taurick</color>, <color=#fed196>Corovulpe</color>, và cả <color=#fed196>Mastiva</color> nữa...\nHọ đều là những Kibo sở hữu sức mạnh phi thường, đã sinh sống tại thung lũng này từ trăm Kỳ trước."
   },
   {
     "cn": "它们在我封印灾陨者之时提供了十分重要的帮助，自愿融入到这片山谷的星脉之中，保护大地不被苏亚侵蚀。",
@@ -307137,7 +307137,7 @@
   {
     "cn": "谢谢你，烈焰角牛！",
     "jp": "ありがとう、タウリック！",
-    "vi": "Cảm ơn cậu, Tauric!"
+    "vi": "Cảm ơn cậu, Taurick!"
   },
   {
     "cn": "哞！",
@@ -307147,7 +307147,7 @@
   {
     "cn": "烈焰角牛重返星脉之中了，星临者我们前往下一处汲源塔吧！",
     "jp": "タウリックは星脈に還ったわ。\n星臨者、つぎのカルマドレイナーへ行きましょう！",
-    "vi": "Tauric đã trở về với Tinh Mạch rồi.\nTinh Lâm Giả, chúng ta đi tới Thiết Bị Hút Nghiệp Lực tiếp theo thôi!"
+    "vi": "Taurick đã trở về với Tinh Mạch rồi.\nTinh Lâm Giả, chúng ta đi tới Thiết Bị Hút Nghiệp Lực tiếp theo thôi!"
   },
   {
     "cn": "到了！这就是第二座汲源塔！",
@@ -329822,7 +329822,7 @@
   {
     "cn": "好多幻蝶，它们这是在…邀请潘妮跳舞？",
     "jp": "ハルシヨンがこんなに……ペニーをダンスに誘ってるのかな？",
-    "vi": "Nhiều Halcyon thế này... Chúng đang rủ Penny khiêu vũ à?"
+    "vi": "Nhiều Lepidelic thế này... Chúng đang rủ Penny khiêu vũ à?"
   },
   {
     "cn": "啦~",
@@ -329832,7 +329832,7 @@
   {
     "cn": "这里也不是幻蝶的栖息地，为什么有这么多幻蝶？",
     "jp": "ハルシヨンの生息地はここじゃない。なのに、なんでこんな大量に……",
-    "vi": "Đây đâu phải nơi sinh sống của Halcyon. Sao lại tụ tập đông đến thế này..."
+    "vi": "Đây đâu phải nơi sinh sống của Lepidelic. Sao lại tụ tập đông đến thế này..."
   },
   {
     "cn": "你们要对小潘妮做什么！",
@@ -329892,7 +329892,7 @@
   {
     "cn": "直到幻蝶们出现！我的脚才肯停下来。",
     "jp": "でもハルシヨンが来てくれたら、足が言うことを聞くようになったの！",
-    "vi": "Nhờ có các bạn Halcyon bay tới, chân em mới chịu nghe lời lại đấy!"
+    "vi": "Nhờ có các bạn Lepidelic bay tới, chân em mới chịu nghe lời lại đấy!"
   },
   {
     "cn": "有受伤吗？",
@@ -329937,7 +329937,7 @@
   {
     "cn": "幻蝶们看起来也没有生气，放心吧。现在该送潘妮回家了。",
     "jp": "大丈夫、ハルシヨンも怒ってないみたいだし。\nそれじゃペニーを家に送ろうか。",
-    "vi": "Không sao đâu, nhìn Halcyon cũng đâu có giận.\nThôi, đưa Penny về nhà nào."
+    "vi": "Không sao đâu, nhìn Lepidelic cũng đâu có giận.\nThôi, đưa Penny về nhà nào."
   },
   {
     "cn": "忒拉拉，完成任务！",
@@ -330392,7 +330392,7 @@
   {
     "cn": "幻蝶们对环境的变化特别敏感，栖息地变成这样怪不得要跑…",
     "jp": "ハルシヨンは環境の変化に敏感でさ。\n住んでるとこがこうなっちゃったから逃げ回ってたんだよ。",
-    "vi": "Halcyon vốn rất nhạy cảm với sự thay đổi của môi trường.\nChắc vì nơi ở thành ra thế này nên chúng mới phải chạy tán loạn khắp nơi đấy."
+    "vi": "Lepidelic vốn rất nhạy cảm với sự thay đổi của môi trường.\nChắc vì nơi ở thành ra thế này nên chúng mới phải chạy tán loạn khắp nơi đấy."
   },
   {
     "cn": "所以它们迁徙到了森林的外围，还想阻止村民们进入森林。",
@@ -330422,7 +330422,7 @@
   {
     "cn": "破坏幻蝶的家，诱惑无辜的村民，还让我误会了幻蝶…都是它们干的！",
     "jp": "ハルシヨンの住み家をむちゃくちゃにしたり、村のみんなを連れ去ったり。\nアタシがハルシヨンを誤解しちゃったのも……全部アイツらのせいだ！",
-    "vi": "Vừa phá nát chỗ ở của Halcyon, vừa dụ dân làng đi mất.\nCả chuyện tui hiểu lầm Halcyon nữa... Tất cả đều tại lũ khốn đó!"
+    "vi": "Vừa phá nát chỗ ở của Lepidelic, vừa dụ dân làng đi mất.\nCả chuyện tui hiểu lầm Lepidelic nữa... Tất cả đều tại lũ khốn đó!"
   },
   {
     "cn": "啦啦~",
@@ -330432,7 +330432,7 @@
   {
     "cn": "幻蝶，怎么了？",
     "jp": "ハルシヨン、どうした？",
-    "vi": "Sao thế, Halcyon?"
+    "vi": "Sao thế, Lepidelic?"
   },
   {
     "cn": "它们似乎想阻止我们。",
@@ -330482,7 +330482,7 @@
   {
     "cn": "幻蝶和浮蝶们也来了！",
     "jp": "ハルシヨンとハルシィたちも来てくれた！",
-    "vi": "Các bạn Halcyon với Halcy cũng tới rồi kìa!"
+    "vi": "Các bạn Lepidelic với Halcy cũng tới rồi kìa!"
   },
   {
     "cn": "啦~啦啦~",
@@ -330492,7 +330492,7 @@
   {
     "cn": "哇，幻蝶在跳舞！好漂亮！",
     "jp": "わぁ、ハルシヨンが踊ってる！きれい！",
-    "vi": "Oa, Halcyon đang nhảy múa kìa! Đẹp quá!"
+    "vi": "Oa, Lepidelic đang nhảy múa kìa! Đẹp quá!"
   },
   {
     "cn": "啦啦~♪",
@@ -330517,7 +330517,7 @@
   {
     "cn": "嗯，能帮幻蝶夺回家园，真是太好了！",
     "jp": "ハルシヨンたちの家を取り返せて、本当によかったね！",
-    "vi": "Giành lại được nhà cho các bạn Halcyon, thật tốt quá rồi!"
+    "vi": "Giành lại được nhà cho các bạn Lepidelic, thật tốt quá rồi!"
   },
   {
     "cn": "就是…鳞粉太多，鼻子痒痒的…阿嚏！阿嚏！",
@@ -330527,7 +330527,7 @@
   {
     "cn": "咳咳…星临者，我们快去把幻蝶回家的好消息告诉大家吧！",
     "jp": "コホンコホン、星臨者、はやく戻ろう！\nハルシヨンが住み家に戻れたことをみんなにも伝えなきゃ！",
-    "vi": "Khụ khụ, Tinh Lâm Giả, mau về thôi!\nPhải báo cho mọi người biết Halcyon đã về lại tổ ấm rồi nữa!"
+    "vi": "Khụ khụ, Tinh Lâm Giả, mau về thôi!\nPhải báo cho mọi người biết Lepidelic đã về lại tổ ấm rồi nữa!"
   },
   {
     "cn": "星临者！姐姐！我感受到了气息的波动，果然是你们回来了！",
@@ -330547,7 +330547,7 @@
   {
     "cn": "我和你说哦，幻蝶还帮了我们好大的忙…",
     "jp": "聞いてくれよ、ハルシヨンにすごく助けられてさ……",
-    "vi": "Nghe chị kể này, mấy bạn Halcyon đã giúp bọn chị nhiều lắm..."
+    "vi": "Nghe chị kể này, mấy bạn Lepidelic đã giúp bọn chị nhiều lắm..."
   },
   {
     "cn": "将密林里发生的事都告诉了璐璐卡…",
@@ -332102,17 +332102,17 @@
   {
     "cn": "经过了一段时间的相处，焰哞哞似乎有一些改变。",
     "jp": "しばらく一緒に過ごすうちに、モーモにもすこし変化が表れた。",
-    "vi": "Sau một thời gian đồng hành cùng nhau, trên người Moomo cũng dần xuất hiện đôi chút thay đổi."
+    "vi": "Sau một thời gian đồng hành cùng nhau, trên người Flamoo cũng dần xuất hiện đôi chút thay đổi."
   },
   {
     "cn": "（张扬的气势、高大的身材、结实有力的臂膀，焰哞哞也能变成这个样子吗？）",
     "jp": "（威風堂々とした気迫、逞しい体、がっしりとした力強い腕。\nモーモもこんなふうになれるのかな？）",
-    "vi": "(Khí thế uy phong lẫm liệt, thân hình vạm vỡ, đôi tay rắn chắc đầy uy lực.\nLiệu Moomo có thể trở thành như vậy không nhỉ?)"
+    "vi": "(Khí thế uy phong lẫm liệt, thân hình vạm vỡ, đôi tay rắn chắc đầy uy lực.\nLiệu Flamoo có thể trở thành như vậy không nhỉ?)"
   },
   {
     "cn": "能量正在聚集，焰哞哞——",
     "jp": "エネルギーがモーモに集まってる……",
-    "vi": "Năng lượng đang tụ lại quanh Moomo..."
+    "vi": "Năng lượng đang tụ lại quanh Flamoo..."
   },
   {
     "cn": "什么事都没有发生…",
@@ -332157,12 +332157,12 @@
   {
     "cn": "等一下！焰哞哞——",
     "jp": "……って、ちょっと待って！モーモ――",
-    "vi": "...Ơ, khoan đã! Moomo—"
+    "vi": "...Ơ, khoan đã! Flamoo—"
   },
   {
     "cn": "满怀信心的焰哞哞一头撞向木桩，伴随着碰撞发出的巨响，木桩纹丝不动，焰哞哞却身子一软倒下了。\n过了好一会，它才清醒过来。",
     "jp": "自信満々のモーモが木の杭に頭から突っ込み、轟音が響く。\nだが、木の杭は微動だにせず、モーモはその場にぐったりと倒れ込んだ。\nその後しばらくしたところで、モーモはようやく意識を取り戻した。",
-    "vi": "Tràn đầy tự tin, Moomo lao thẳng đầu vào cọc gỗ, vang lên một tiếng rầm lớn.\nThế nhưng chiếc cọc gỗ vẫn chẳng hề nhúc nhích, còn Moomo thì ngã vật ra đất, nằm bẹp dí.\nPhải một lúc lâu sau, Moomo mới lờ mờ tỉnh lại."
+    "vi": "Tràn đầy tự tin, Flamoo lao thẳng đầu vào cọc gỗ, vang lên một tiếng rầm lớn.\nThế nhưng chiếc cọc gỗ vẫn chẳng hề nhúc nhích, còn Flamoo thì ngã vật ra đất, nằm bẹp dí.\nPhải một lúc lâu sau, Flamoo mới lờ mờ tỉnh lại."
   },
   {
     "cn": "（摸一摸）",
@@ -332172,7 +332172,7 @@
   {
     "cn": "（焰哞哞的毛发可以抵御大多数的攻击，但是鼻子却是弱点，触感十分柔软。）",
     "jp": "（モーモは体毛でほとんどの攻撃を防げるけど、鼻が弱点なんだよね。\nしかもその鼻は触り心地がとても柔らかいんだよね）",
-    "vi": "(Moomo có thể dùng bộ lông đỡ hầu hết đòn tấn công, nhưng chiếc mũi lại là điểm yếu.\nHơn nữa sờ vào chiếc mũi đó lại còn mềm mại cực kỳ nữa chứ)"
+    "vi": "(Flamoo có thể dùng bộ lông đỡ hầu hết đòn tấn công, nhưng chiếc mũi lại là điểm yếu.\nHơn nữa sờ vào chiếc mũi đó lại còn mềm mại cực kỳ nữa chứ)"
   },
   {
     "cn": "（一方面可以让手指陷进去，另一方面到达某个极限之后，手指又会被弹出来，充满趣味性。）",
@@ -332217,7 +332217,7 @@
   {
     "cn": "话虽如此，还是先给焰哞哞重新树立信心吧，它的脑袋现在已经完全垂下来了。",
     "jp": "とはいえ、まずはモーモに自信を取り戻させてあげる必要がある。\n頭がすっかり垂れ下がっているからな。",
-    "vi": "Dù sao đi nữa, trước mắt cần giúp Moomo lấy lại tự tin đã.\nNhìn xem, đầu nó rũ hẳn xuống rồi kìa."
+    "vi": "Dù sao đi nữa, trước mắt cần giúp Flamoo lấy lại tự tin đã.\nNhìn xem, đầu nó rũ hẳn xuống rồi kìa."
   },
   {
     "cn": "…你可以去找缇娜娜拿几个红果，好些奇波都爱吃这个。",
@@ -332277,12 +332277,12 @@
   {
     "cn": "欸？焰哞哞你去哪？",
     "jp": "モーモ、どこに行くの？",
-    "vi": "Moomo, cậu chạy đi đâu vậy?"
+    "vi": "Flamoo, cậu chạy đi đâu vậy?"
   },
   {
     "cn": "焰哞哞！",
     "jp": "モーモ！",
-    "vi": "Moomo!"
+    "vi": "Flamoo!"
   },
   {
     "cn": "成熟沉稳，英武帅气的加杜！轻轻松松就能驮负一整捆薰风木！不愧是成熟期的奇波啊。",
@@ -332337,7 +332337,7 @@
   {
     "cn": "（焰哞哞好像很羡慕加杜，应该是因为它们很强壮吧？）",
     "jp": "（モーモはガヤックをすごく羨ましがってるようだ。\nおそらくあの子たちがとても力強いからだろう）|（モーモはガヤックをすごく羨ましがってるみたい。\nおそらくあの子たちがとても力強いからだね）",
-    "vi": "(Xem ra Moomo đang rất ngưỡng mộ các Gayak.\nChắc hẳn là vì chúng rất khỏe mạnh.)|(Có vẻ Moomo đang rất ngưỡng mộ các Gayak.\nChắc hẳn là vì chúng rất khỏe mạnh nhỉ.)"
+    "vi": "(Xem ra Flamoo đang rất ngưỡng mộ các Gayak.\nChắc hẳn là vì chúng rất khỏe mạnh.)|(Có vẻ Flamoo đang rất ngưỡng mộ các Gayak.\nChắc hẳn là vì chúng rất khỏe mạnh nhỉ.)"
   },
   {
     "cn": "欸？那些加杜呢？",
@@ -332432,7 +332432,7 @@
   {
     "cn": "焰哞哞啊，腿应该不是靠临时拉伸就能立刻变长的…",
     "jp": "モーモ、その場で伸ばしたからって、足は長くならないと思うよ……",
-    "vi": "Moomo, nhóc có đứng tại chỗ vươn người ra thì chân cũng chẳng dài thêm được đâu..."
+    "vi": "Flamoo, nhóc có đứng tại chỗ vươn người ra thì chân cũng chẳng dài thêm được đâu..."
   },
   {
     "cn": "说起来您为什么要找那些加杜呢？",
@@ -332447,7 +332447,7 @@
   {
     "cn": "焰哞哞在战斗中发现了自己的弱点，觉得自己是因为弱点才没法继续成长。",
     "jp": "モーモは戦っている最中に、自分の弱点に気づいたんだよ。\nそのせいで、これ以上成長はできないって思ってる。|モーモは戦っている最中に、自分の弱点に気づいたの。\nそのせいで、これ以上成長はできないって思ってる。",
-    "vi": "Trong lúc chiến đấu, Moomo đã nhận ra điểm yếu của bản thân.\nVì thế nó nghĩ mình không thể trưởng thành thêm được nữa.|Trong lúc chiến đấu, Moomo nhận ra điểm yếu của bản thân đấy.\nVì thế nó nghĩ mình không thể trưởng thành thêm được nữa."
+    "vi": "Trong lúc chiến đấu, Flamoo đã nhận ra điểm yếu của bản thân.\nVì thế nó nghĩ mình không thể trưởng thành thêm được nữa.|Trong lúc chiến đấu, Flamoo nhận ra điểm yếu của bản thân đấy.\nVì thế nó nghĩ mình không thể trưởng thành thêm được nữa."
   },
   {
     "cn": "确实是还没长大的奇波会有的心思。",
@@ -332472,7 +332472,7 @@
   {
     "cn": "这…焰哞哞在摇头？我说的哪里不对吗？",
     "jp": "あれ……モーモが首を振っている……？私、なにか変なことでも言ったかな？",
-    "vi": "Ơ kìa... Moomo đang lắc đầu kìa...? Tôi vừa nói gì kỳ lạ sao?"
+    "vi": "Ơ kìa... Flamoo đang lắc đầu kìa...? Tôi vừa nói gì kỳ lạ sao?"
   },
   {
     "cn": "它看起来好像有些愧疚？",
@@ -332482,7 +332482,7 @@
   {
     "cn": "嗯，可能是觉得我们为了它白跑一趟而有些难过吧。",
     "jp": "うん……たぶん、モーモは申し訳なく思ってるんだと思う。\n僕たちがここに来たことが無駄足になったから。|うん……たぶん、モーモは申し訳なく思ってるんだと思うよ。\n私たちがここに来たことが無駄足になったから。",
-    "vi": "Ừ... có lẽ Moomo đang cảm thấy có lỗi.\nVì khiến chúng ta tốn công vô ích tới tận đây.|Ừm... có lẽ Moomo đang cảm thấy có lỗi đấy.\nVì khiến tụi mình tốn công vô ích tới tận đây."
+    "vi": "Ừ... có lẽ Flamoo đang cảm thấy có lỗi.\nVì khiến chúng ta tốn công vô ích tới tận đây.|Ừm... có lẽ Flamoo đang cảm thấy có lỗi đấy.\nVì khiến tụi mình tốn công vô ích tới tận đây."
   },
   {
     "cn": "这个声音是？",
@@ -332522,7 +332522,7 @@
   {
     "cn": "它在跟焰哞哞打招呼啊！",
     "jp": "あっ、モーモに挨拶しているぞ！",
-    "vi": "Á, nó đang chào hỏi Moomo kìa!"
+    "vi": "Á, nó đang chào hỏi Flamoo kìa!"
   },
   {
     "cn": "欸，怎么又摔跤了。",
@@ -332542,12 +332542,12 @@
   {
     "cn": "加杜疑惑的不是不知道焰哞哞的问题该怎么回答。",
     "jp": "モーモの質問にどう答えればいいかわからない……\nだからガヤックは困っているんじゃないかな？",
-    "vi": "Không biết phải trả lời câu hỏi của Moomo thế nào...\nNên Gayak mới thấy khó xử chăng?"
+    "vi": "Không biết phải trả lời câu hỏi của Flamoo thế nào...\nNên Gayak mới thấy khó xử chăng?"
   },
   {
     "cn": "而是觉得「有弱点」这件事对于幼年期的奇波来说就不是问题，它们不明白焰哞哞为何会为此烦恼。",
     "jp": "「弱点がある」っていうことは、幼少期のキボにとっては問題でもなんでもないよね？\nだから、なぜモーモがそんなことで悩んでいるのか理解できないんだよ。",
-    "vi": "\"Có điểm yếu\" vốn dĩ đâu phải vấn đề gì to tát đối với Kibo còn nhỏ đúng không?\nVì thế nên chúng mới chẳng hiểu tại sao Moomo lại phiền lòng vì chuyện đó."
+    "vi": "\"Có điểm yếu\" vốn dĩ đâu phải vấn đề gì to tát đối với Kibo còn nhỏ đúng không?\nVì thế nên chúng mới chẳng hiểu tại sao Flamoo lại phiền lòng vì chuyện đó."
   },
   {
     "cn": "哞、哞哞，哞。",
@@ -332562,7 +332562,7 @@
   {
     "cn": "是哦，焰哞哞好像重新打起精神来了。",
     "jp": "そうみたいだな。モーモも元気を取り戻したみたいだ。",
-    "vi": "Xem ra đúng thế thật. Moomo cũng lấy lại tinh thần rồi kìa."
+    "vi": "Xem ra đúng thế thật. Flamoo cũng lấy lại tinh thần rồi kìa."
   },
   {
     "cn": "欸，它们这是要走了吗？",
@@ -332612,7 +332612,7 @@
   {
     "cn": "好像是加杜在鼓励焰哞哞呢。",
     "jp": "ガヤック、モーモを励ましてるんじゃない？",
-    "vi": "Chắc Gayak đang khích lệ Moomo đấy nhỉ?"
+    "vi": "Chắc Gayak đang khích lệ Flamoo đấy nhỉ?"
   },
   {
     "cn": "",
@@ -332662,7 +332662,7 @@
   {
     "cn": "要不…要不就都给焰哞哞吧！我看它一直忍着想把果子给加杜，自己都没能吃上。",
     "jp": "そうだ……これ、全部モーモにあげようか！\nこの子、ずっとガヤックにエイプルをあげたくて我慢していたみたいだし、\n結局自分では食べられてなかったからな。",
-    "vi": "Đúng rồi... hay là cho hết Moomo đi!\nNhóc này hình như cứ nhịn ăn mãi vì muốn để dành Aple cho Gayak,\ncuối cùng bản thân chẳng được miếng nào cả."
+    "vi": "Đúng rồi... hay là cho hết Flamoo đi!\nNhóc này hình như cứ nhịn ăn mãi vì muốn để dành Aple cho Gayak,\ncuối cùng bản thân chẳng được miếng nào cả."
   },
   {
     "cn": "来，这些都给你。",
@@ -332682,7 +332682,7 @@
   {
     "cn": "布塞拉，这种温馨的时刻，应该摸摸焰哞哞的头，而不是鼻子吧。",
     "jp": "ブセラ、こういうほっこりするような状況でモーモの鼻を撫でるのは違うんじゃない？\nなでるなら頭でしょ、頭？",
-    "vi": "Busera, trong khung cảnh ấm áp thế này mà xoa mũi Moomo thì hơi sai sai rồi đấy?\nMuốn xoa thì phải xoa đầu chứ, xoa đầu ấy?"
+    "vi": "Busera, trong khung cảnh ấm áp thế này mà xoa mũi Flamoo thì hơi sai sai rồi đấy?\nMuốn xoa thì phải xoa đầu chứ, xoa đầu ấy?"
   },
   {
     "cn": "啊！手不知不觉就…",
@@ -332697,7 +332697,7 @@
   {
     "cn": "这样看来焰哞哞的鼻子不只是弱点。",
     "jp": "どうやら、モーモの鼻っていうのはただの弱点じゃなくて……",
-    "vi": "Xem ra, chiếc mũi của Moomo không chỉ đơn thuần là điểm yếu đâu..."
+    "vi": "Xem ra, chiếc mũi của Flamoo không chỉ đơn thuần là điểm yếu đâu..."
   },
   {
     "cn": "也算是魅力点啊。",
@@ -332827,7 +332827,7 @@
   {
     "cn": "（搞清楚水域发生了什么事情，或许也有助于河狸仔的「作品」设计…）",
     "jp": "（水域でなにが起きてるのかがはっきりすれば、\nビリバーの『作品』の設計にも役立つかもしれない……）",
-    "vi": "(Nếu làm rõ được chuyện gì đang xảy ra dưới vùng nước đó,\nbiết đâu sẽ giúp ích cho bản thiết kế \"tác phẩm\" của Bilibur...)"
+    "vi": "(Nếu làm rõ được chuyện gì đang xảy ra dưới vùng nước đó,\nbiết đâu sẽ giúp ích cho bản thiết kế \"tác phẩm\" của Beaver...)"
   },
   {
     "cn": "咿咻咻？",
@@ -332957,7 +332957,7 @@
   {
     "cn": "是河狸仔从湖边捡来的。",
     "jp": "ビリバーが湖のほとりで拾ったんだよ。",
-    "vi": "Là Bilibur nhặt được ở bên bờ hồ đấy."
+    "vi": "Là Beaver nhặt được ở bên bờ hồ đấy."
   },
   {
     "cn": "这样啊…如果原本堤坝的一部分出现在这种地方，想必是彻底毁坏了吧…真遗憾，有机会的话，我还想亲眼看看传说中河狸一族的伟大作品呢…",
@@ -332982,7 +332982,7 @@
   {
     "cn": "「担心河狸仔的鲁莽举动会破坏伟大先祖的杰作，所以要出手阻止」它们是这样说的哦。",
     "jp": "「ビリバーの軽率な行動が、偉大なる先祖の傑作を破壊するのを心配し、\n阻止しようとした」と言ってるのだ。",
-    "vi": "\"Vì lo hành động khinh suất của Bilibur sẽ hủy hoại kiệt tác của bậc tiền nhân vĩ đại,\nnên mới ra tay ngăn cản\" — nó bảo thế đấy."
+    "vi": "\"Vì lo hành động khinh suất của Beaver sẽ hủy hoại kiệt tác của bậc tiền nhân vĩ đại,\nnên mới ra tay ngăn cản\" — nó bảo thế đấy."
   },
   {
     "cn": "那你们也未免太小瞧它了吧。",
@@ -333002,7 +333002,7 @@
   {
     "cn": "在河狸仔辛苦努力，完成工程之后…",
     "jp": "ビリバーが懸命に頑張り、工事を完成させたあと……",
-    "vi": "Sau khi Bilibur dốc hết sức hoàn thành công trình..."
+    "vi": "Sau khi Beaver dốc hết sức hoàn thành công trình..."
   },
   {
     "cn": "回去向村里的大家宣布这个好消息吧。",
@@ -333012,7 +333012,7 @@
   {
     "cn": "咦？这不是星临者和河狸仔吗？你们怎么和汐灵偶打起来了？",
     "jp": "あれ、星臨者とビリバーじゃないか？なんでタイダレストと戦ってるのだ？",
-    "vi": "Ủa, chẳng phải Tinh Lâm Giả với Bilibur kia sao? Sao lại đánh nhau với Tidalest thế?"
+    "vi": "Ủa, chẳng phải Tinh Lâm Giả với Beaver kia sao? Sao lại đánh nhau với Tidalest thế?"
   },
   {
     "cn": "你向露米解释了前因后果。",
@@ -333022,7 +333022,7 @@
   {
     "cn": "嚯嚯…你们回来了啊。河狸仔的作品完成情况如何？",
     "jp": "ほっほっほ……戻ってきたか。\nビリバーの作品の出来はどうだったかのう？",
-    "vi": "Hô hô hô... về rồi đấy à.\nTác phẩm của Bilibur thế nào rồi?"
+    "vi": "Hô hô hô... về rồi đấy à.\nTác phẩm của Beaver thế nào rồi?"
   },
   {
     "cn": "十分顺利。",
@@ -333067,7 +333067,7 @@
   {
     "cn": "不过话说回来，河狸仔这下可算是迈出成功的第一步了呀。",
     "jp": "ともかくビリバーも、これで成功への第一歩を\n踏み出したわけじゃな。",
-    "vi": "Dù sao thì Bilibur cũng đã bước được bước đầu tiên\ntrên con đường thành công rồi."
+    "vi": "Dù sao thì Beaver cũng đã bước được bước đầu tiên\ntrên con đường thành công rồi."
   },
   {
     "cn": "现在是不是该让琉麻兑现承诺，好好做一顿庆功宴了？",
@@ -333107,12 +333107,12 @@
   {
     "cn": "灵偶们居然对河狸仔表现出如此尊敬的态度…",
     "jp": "タイダレストたちがビリバーにこれほど敬意を表しているなんて……",
-    "vi": "Không ngờ bầy Tidalest lại tỏ lòng kính trọng với Bilibur đến mức này..."
+    "vi": "Không ngờ bầy Tidalest lại tỏ lòng kính trọng với Beaver đến mức này..."
   },
   {
     "cn": "是河狸仔通过自己的努力获得了这份尊敬。",
     "jp": "ビリバーがすごく頑張ったんだよ。それでタイダレストからの尊敬を勝ち取ったんだ。|ビリバーがすごく頑張ったんだよ。それでタイダレストからの尊敬を勝ち取ったの。",
-    "vi": "Bilibur đã rất nỗ lực đấy. Nhờ vậy mà nhóc ấy giành được sự tôn trọng từ bầy Tidalest.|Bilibur đã rất nỗ lực đấy. Nhờ vậy mà nhóc ấy giành được sự tôn trọng từ bầy Tidalest đó."
+    "vi": "Beaver đã rất nỗ lực đấy. Nhờ vậy mà nhóc ấy giành được sự tôn trọng từ bầy Tidalest.|Beaver đã rất nỗ lực đấy. Nhờ vậy mà nhóc ấy giành được sự tôn trọng từ bầy Tidalest đó."
   },
   {
     "cn": "只要后辈们始终为了族群的荣光而努力，就一定可以取得超越先祖的成就。",
@@ -346037,7 +346037,7 @@
   {
     "cn": "以重新出现的稀有鱼类为线索，帮助河狸仔完成河堤改建工作，帮助它从精神上赶超自己的先祖。",
     "jp": "再び姿を現した希少な魚類をヒントに、ビリバーの堤防改修作業を手伝おう。ビリバーの心が先祖を超えられるように。",
-    "vi": "Lần theo manh mối từ loài cá quý hiếm vừa xuất hiện trở lại, hãy giúp Bilibur tu sửa con đê để trái tim của nhóc ấy có thể vượt qua cả bậc tiền nhân."
+    "vi": "Lần theo manh mối từ loài cá quý hiếm vừa xuất hiện trở lại, hãy giúp Beaver tu sửa con đê để trái tim của nhóc ấy có thể vượt qua cả bậc tiền nhân."
   },
   {
     "cn": "谁动了它的窝",
@@ -346057,7 +346057,7 @@
   {
     "cn": "想要变强，想要克服软弱的缺点！但是究竟怎么样才能做到？焰哞哞一动不动，陷入沉思…",
     "jp": "強くなりたい！気の弱さを克服したい！だが、どうすればいいんだろうか？モーモは微動だにせず、考え込んでしまった……",
-    "vi": "Muốn trở nên mạnh mẽ hơn! Muốn vượt qua sự nhút nhát của bản thân! Nhưng phải làm sao mới được đây? Moomo đứng bất động, chìm sâu vào suy tư..."
+    "vi": "Muốn trở nên mạnh mẽ hơn! Muốn vượt qua sự nhút nhát của bản thân! Nhưng phải làm sao mới được đây? Flamoo đứng bất động, chìm sâu vào suy tư..."
   },
   {
     "cn": "沿着飞翔的轨迹",
@@ -347177,12 +347177,12 @@
   {
     "cn": "焰哞哞的红果",
     "jp": "モーモのエイプル",
-    "vi": "Aple Của Moomo"
+    "vi": "Aple Của Flamoo"
   },
   {
     "cn": "和焰哞哞一同采集到的红果。",
     "jp": "モーモと一緒に採集したエイプル。",
-    "vi": "Quả Aple hái cùng Moomo."
+    "vi": "Quả Aple hái cùng Flamoo."
   },
   {
     "cn": "看上去又大又红，似乎很甜的样子。",
@@ -348217,12 +348217,12 @@
   {
     "cn": "幻蝶的麟粉",
     "jp": "ハルシヨンの鱗粉",
-    "vi": "Phấn Vảy Halcyon"
+    "vi": "Phấn Vảy Lepidelic"
   },
   {
     "cn": "幻蝶掉落的麟粉。",
     "jp": "ハルシヨンが落とした鱗粉。",
-    "vi": "Phấn vảy rơi ra từ Halcyon."
+    "vi": "Phấn vảy rơi ra từ Lepidelic."
   },
   {
     "cn": "在夏露露村的文化里，可以用于祈祷、制药等多种用途。",
@@ -349477,17 +349477,17 @@
   {
     "cn": "幻蝶粉尘",
     "jp": "ハルシヨンの粉",
-    "vi": "Bột Halcyon"
+    "vi": "Bột Lepidelic"
   },
   {
     "cn": "幻蝶洒下的梦幻粉尘。",
     "jp": "ハルシヨンが撒き散らした幻想的な粉塵。",
-    "vi": "Lớp bụi phấn huyền ảo do Halcyon rắc xuống."
+    "vi": "Lớp bụi phấn huyền ảo do Lepidelic rắc xuống."
   },
   {
     "cn": "纷飞的幻蝶扇动华美鳞翅，以星光般的粉尘，织就令植物亦陷温柔沉眠的梦。",
     "jp": "舞い上がるハルシヨンが華麗な鱗翅を羽ばたかせ、星屑のような粉塵で、植物さえも柔らかな眠りへと誘う夢を織りなす。",
-    "vi": "Halcyon tung bay, vỗ đôi cánh vảy lộng lẫy, dùng làn bụi tựa ánh sao dệt nên giấc mộng ru cả thảo mộc vào giấc ngủ dịu êm."
+    "vi": "Lepidelic tung bay, vỗ đôi cánh vảy lộng lẫy, dùng làn bụi tựa ánh sao dệt nên giấc mộng ru cả thảo mộc vào giấc ngủ dịu êm."
   },
   {
     "cn": "红热之土",
@@ -353317,7 +353317,7 @@
   {
     "cn": "获得河狸仔",
     "jp": "ビリバーを獲得",
-    "vi": "Nhận được Bilibur"
+    "vi": "Nhận được Beaver"
   },
   {
     "cn": "获得小芽狐",
@@ -353327,12 +353327,12 @@
   {
     "cn": "",
     "jp": "モーモを獲得",
-    "vi": "Nhận được Moomo"
+    "vi": "Nhận được Flamoo"
   },
   {
     "cn": "获得焰哞哞",
     "jp": "",
-    "vi": "Thu nhận Moomo"
+    "vi": "Thu nhận Flamoo"
   },
   {
     "cn": "刚刚缔结契约的伙伴迫不及待想要证明自己的实力。",
@@ -353762,12 +353762,12 @@
   {
     "cn": "河狸仔很快就要迎来奇波生涯的第一次「试炼」了。村里的大厨琉麻婆婆决定犒劳一下它…",
     "jp": "ビリバーはもうすぐ、キボとしての生涯で最初の『試練』を迎える。村の料理人ルマおばあちゃんは、彼を労うことに決めた……",
-    "vi": "Bilibur sắp đón nhận \"thử thách\" đầu tiên trong đời Kibo. Bà Ruma, đầu bếp của làng, quyết định khao nó một bữa..."
+    "vi": "Beaver sắp đón nhận \"thử thách\" đầu tiên trong đời Kibo. Bà Ruma, đầu bếp của làng, quyết định khao nó một bữa..."
   },
   {
     "cn": "与河狸仔一同品尝烤鱼。",
     "jp": "ビリバーと一緒に焼き魚を味わう。",
-    "vi": "Cùng Bilibur thưởng thức món cá nướng."
+    "vi": "Cùng Beaver thưởng thức món cá nướng."
   },
   {
     "cn": "这份特别的烤鱼是用到了什么稀有的种类吗？去找渔夫拉尼问问看。",
@@ -353792,7 +353792,7 @@
   {
     "cn": "河狸仔因为发现了在湖岸旁的漂流残木而激动，或许村长知道这个木块的来头。",
     "jp": "ビリバーは湖畔で流木の残骸を見つけて興奮している。村長ならこの木片のことを知っているかもしれない。",
-    "vi": "Bilibur phấn khích khi tìm thấy mảnh gỗ trôi dạt bên bờ hồ. Có lẽ Trưởng làng biết điều gì đó về mảnh gỗ này."
+    "vi": "Beaver phấn khích khi tìm thấy mảnh gỗ trôi dạt bên bờ hồ. Có lẽ Trưởng làng biết điều gì đó về mảnh gỗ này."
   },
   {
     "cn": "琪琪雅可能会知道这位「大师」的事情，去问问她吧。",
@@ -353807,7 +353807,7 @@
   {
     "cn": "河狸仔神情落寞，似乎是对此感到为难…",
     "jp": "ビリバーは寂しそうな表情をしている。どうやらこの件について困惑しているようだ……",
-    "vi": "Bilibur mang vẻ mặt buồn bã. Xem ra nó đang cảm thấy bối rối về chuyện này..."
+    "vi": "Beaver mang vẻ mặt buồn bã. Xem ra nó đang cảm thấy bối rối về chuyện này..."
   },
   {
     "cn": "既然舍弃哪一边都会难过，不如去湖边尝试一下其他的办法。",
@@ -353817,17 +353817,17 @@
   {
     "cn": "将尘石交给河狸仔。",
     "jp": "片塵石をビリバーに渡す。",
-    "vi": "Đưa Đá Phiến Trần cho Bilibur."
+    "vi": "Đưa Đá Phiến Trần cho Beaver."
   },
   {
     "cn": "将软木交给河狸仔。",
     "jp": "軟らかい木をビリバーに渡そう。",
-    "vi": "Đưa Gỗ Mềm cho Bilibur."
+    "vi": "Đưa Gỗ Mềm cho Beaver."
   },
   {
     "cn": "将纤维交给河狸仔。",
     "jp": "繊維をビリバーに渡そう。",
-    "vi": "Đưa Sợi cho Bilibur."
+    "vi": "Đưa Sợi cho Beaver."
   },
   {
     "cn": "你们正准备动手修复，几只奇波冒了出来，似乎想要阻止你们…",
@@ -353837,17 +353837,17 @@
   {
     "cn": "赶走奇波，河狸仔开始按照自己的想法施工。",
     "jp": "キボを追い払い、ビリバーは自分の思い通りに施工をはじめた。",
-    "vi": "Xua đuổi đám Kibo xong, Bilibur bắt đầu thi công theo đúng ý mình."
+    "vi": "Xua đuổi đám Kibo xong, Beaver bắt đầu thi công theo đúng ý mình."
   },
   {
     "cn": "第二天，河狸仔居然真的完成堤坝的修建！",
     "jp": "翌日、ビリバーはなんと本当に堤防の建設を完了させた！",
-    "vi": "Hôm sau, Bilibur quả thực đã hoàn thành việc xây dựng con đê!"
+    "vi": "Hôm sau, Beaver quả thực đã hoàn thành việc xây dựng con đê!"
   },
   {
     "cn": "回去准备庆功宴，好好犒劳一下河狸仔！",
     "jp": "戻って祝宴の準備をして、ビリバーをしっかり労おう！",
-    "vi": "Quay về chuẩn bị tiệc mừng để thưởng công thật hậu hĩnh cho Bilibur!"
+    "vi": "Quay về chuẩn bị tiệc mừng để thưởng công thật hậu hĩnh cho Beaver!"
   },
   {
     "cn": "把好消息告诉琉麻婆婆，顺便向琪琪雅表示感谢。",
@@ -353862,7 +353862,7 @@
   {
     "cn": "一起去村口，见证河狸仔的努力所获得的认可。",
     "jp": "一緒に村の入り口へ向かい、ビリバーの努力が認められる様子を見守ろう。",
-    "vi": "Cùng nhau đến lối vào làng để chứng kiến nỗ lực của Bilibur được công nhận."
+    "vi": "Cùng nhau đến lối vào làng để chứng kiến nỗ lực của Beaver được công nhận."
   },
   {
     "cn": "和卡库对话",
@@ -353977,47 +353977,47 @@
   {
     "cn": "焰哞哞渴望变强！雕像附近，或许会有帮它成长的线索。",
     "jp": "モーモは強くなりたいと渇望している！彫像の近くに、成長を助ける手がかりがあるかもしれない。",
-    "vi": "Moomo khao khát trở nên mạnh mẽ hơn! Gần bức tượng có thể có manh mối giúp nó trưởng thành."
+    "vi": "Flamoo khao khát trở nên mạnh mẽ hơn! Gần bức tượng có thể có manh mối giúp nó trưởng thành."
   },
   {
     "cn": "焰哞哞没能变换形态，因而有些丧气…",
     "jp": "モーモは姿を変えることに失敗してしまい、落ち込んでいる……",
-    "vi": "Moomo thất bại trong việc thay đổi ngoại hình nên đang ủ rũ..."
+    "vi": "Flamoo thất bại trong việc thay đổi ngoại hình nên đang ủ rũ..."
   },
   {
     "cn": "前往夏露露村的训练场，帮助焰哞哞变强！",
     "jp": "シャルル村の訓練場へ向かい、モーモが強くなるのを手伝おう！",
-    "vi": "Đến bãi tập ở làng Charlulu để giúp Moomo trở nên mạnh mẽ hơn!"
+    "vi": "Đến bãi tập ở làng Charlulu để giúp Flamoo trở nên mạnh mẽ hơn!"
   },
   {
     "cn": "陪着焰哞哞在拉鲁的训练场训练，然而打木桩的过程中，发生一些意外…",
     "jp": "モーモに付き添ってラルの訓練場で訓練していた。しかし、切り株を叩いている最中に、ちょっとしたアクシデントが起きてしまい……",
-    "vi": "Đồng hành cùng Moomo luyện tập ở bãi tập của Ral. Nhưng khi đang húc vào gốc cây thì một sự cố nhỏ đã xảy ra..."
+    "vi": "Đồng hành cùng Flamoo luyện tập ở bãi tập của Ral. Nhưng khi đang húc vào gốc cây thì một sự cố nhỏ đã xảy ra..."
   },
   {
     "cn": "焰哞哞疼得泪眼汪汪，帮它揉揉鼻子吧。",
     "jp": "モーモは痛みのあまり目に涙を浮かべている。鼻をさすってあげよう。",
-    "vi": "Moomo đau đến rơm rớm nước mắt. Hãy xoa mũi cho nó nào."
+    "vi": "Flamoo đau đến rơm rớm nước mắt. Hãy xoa mũi cho nó nào."
   },
   {
     "cn": "触摸焰哞哞鼻子，怎么…这么舒服…",
     "jp": "モーモの鼻に触れる。なぜ……こんなに心地よいのだろう……",
-    "vi": "Chạm vào mũi của Moomo. Sao mà... êm ái dễ chịu thế này..."
+    "vi": "Chạm vào mũi của Flamoo. Sao mà... êm ái dễ chịu thế này..."
   },
   {
     "cn": "别再摸焰哞哞的鼻子了！去找缇娜娜拿几个红果，好好安抚焰哞哞。",
     "jp": "もうモーモの鼻に触るのはやめよう！ティナナのところへ行ってエイプルをいくつかもらい、モーモをしっかりなだめよう。",
-    "vi": "Thôi đừng sờ mũi Moomo nữa! Hãy đến chỗ Tinana xin vài quả Aple để dỗ dành Moomo thật tốt."
+    "vi": "Thôi đừng sờ mũi Flamoo nữa! Hãy đến chỗ Tinana xin vài quả Aple để dỗ dành Flamoo thật tốt."
   },
   {
     "cn": "水果摊现在已经没有红果了…正当你和焰哞哞面面相觑时，村口传来了熙熙攘攘的声音…",
     "jp": "果物屋台にはもうエイプルがないようだ……モーモと顔を見合わせていると、村の門のまえから賑やかな声が聞こえてきた……",
-    "vi": "Sạp trái cây hình như đã hết Aple... Đang lúc nhìn nhau với Moomo thì nghe thấy tiếng nói náo nhiệt từ trước cổng làng..."
+    "vi": "Sạp trái cây hình như đã hết Aple... Đang lúc nhìn nhau với Flamoo thì nghe thấy tiếng nói náo nhiệt từ trước cổng làng..."
   },
   {
     "cn": "见到高大的加杜，焰哞哞渴望变得像它们一样强壮！",
     "jp": "大きなガヤックを見て、モーモは彼らのようにたくましくなりたいと渇望した！",
-    "vi": "Nhìn thấy Gayak to lớn, Moomo khao khát được vạm vỡ như chúng!"
+    "vi": "Nhìn thấy Gayak to lớn, Flamoo khao khát được vạm vỡ như chúng!"
   },
   {
     "cn": "采集三个红果，作为询问加杜变强方法的报酬。",
@@ -354047,22 +354047,22 @@
   {
     "cn": "布塞拉正试图安慰焰哞哞，一群不速之客循着你们的声音靠近…",
     "jp": "ブセラはモーモを慰めようとしているが、あなたたちの声を聞きつけて、招かれざる客が近づいてくる……",
-    "vi": "Busera đang cố an ủi Moomo, nhưng tiếng nói của các bạn đã thu hút một vị khách không mời mà đến..."
+    "vi": "Busera đang cố an ủi Flamoo, nhưng tiếng nói của các bạn đã thu hút một vị khách không mời mà đến..."
   },
   {
     "cn": "焰哞哞在你和布塞拉面前挡住谜狼。危急关头，加杜们从一旁出现…",
     "jp": "モーモはあなたとブセラの前に立ってミステルフを阻んだ。危機一髪というそのとき、横からガヤックたちが現れた……",
-    "vi": "Moomo đứng chắn trước bạn và Busera để cản Mistelf. Đúng lúc ngàn cân treo sợi tóc, đàn Gayak xuất hiện từ bên cạnh..."
+    "vi": "Flamoo đứng chắn trước bạn và Busera để cản Mistelf. Đúng lúc ngàn cân treo sợi tóc, đàn Gayak xuất hiện từ bên cạnh..."
   },
   {
     "cn": "焰哞哞鼓起勇气，向加杜询问变强的方式…",
     "jp": "モーモは勇気を振り絞り、ガヤックに強くなる方法を尋ねた……",
-    "vi": "Moomo lấy hết can đảm hỏi Gayak cách để trở nên mạnh mẽ hơn..."
+    "vi": "Flamoo lấy hết can đảm hỏi Gayak cách để trở nên mạnh mẽ hơn..."
   },
   {
     "cn": "将焰哞哞的红果交给加杜，但加杜们对于焰哞哞的问题似乎有些困惑…",
     "jp": "モーモのエイプルをガヤックに渡すが、ガヤックたちはモーモからの問いかけにひどく困惑しているようで……",
-    "vi": "Đưa quả Aple của Moomo cho Gayak, nhưng đàn Gayak lại tỏ ra vô cùng bối rối trước câu hỏi của Moomo..."
+    "vi": "Đưa quả Aple của Flamoo cho Gayak, nhưng đàn Gayak lại tỏ ra vô cùng bối rối trước câu hỏi của Flamoo..."
   },
   {
     "cn": "看起来，可爱的鼻子也不算是弱点嘛…",
@@ -354527,7 +354527,7 @@
   {
     "cn": "幻蝶围绕着潘妮翩翩起舞，似乎要把她带往更远的地方…",
     "jp": "ハルシヨンがペニーの周りを舞い踊り、彼女をもっと遠い場所へ連れて行こうとしているようだ……",
-    "vi": "Halcyon đang bay lượn quanh Penny, dường như định dẫn cô bé đi đến một nơi xa hơn..."
+    "vi": "Lepidelic đang bay lượn quanh Penny, dường như định dẫn cô bé đi đến một nơi xa hơn..."
   },
   {
     "cn": "确认了潘妮的安全后，与忒拉拉一同护送她回到夏露露村。",
@@ -354582,17 +354582,17 @@
   {
     "cn": "跟随浮蝶来到之前找到潘妮的地点，许多幻蝶在这里聚集，似乎想要传达某些信息…",
     "jp": "ハルシィを追って、以前ペニーを見つけた場所までやって来た。そこにはたくさんのハルシヨンが集まっており、なにかを伝えようとしているようだ……",
-    "vi": "Đi theo Halcy đến nơi từng tìm thấy Penny trước đây. Rất nhiều Halcyon đang tụ tập tại đó, dường như muốn truyền đạt điều gì..."
+    "vi": "Đi theo Halcy đến nơi từng tìm thấy Penny trước đây. Rất nhiều Lepidelic đang tụ tập tại đó, dường như muốn truyền đạt điều gì..."
   },
   {
     "cn": "在森林深处，幻蝶们曾经的栖息地，感受到了一股污秽的气息！",
     "jp": "森の奥深く、ハルシヨンたちがかつて生息していた場所で、穢れた気配を感じる！",
-    "vi": "Sâu trong khu rừng, nơi các Halcyon từng sinh sống, bạn cảm nhận được một luồng khí tức ô uế!"
+    "vi": "Sâu trong khu rừng, nơi các Lepidelic từng sinh sống, bạn cảm nhận được một luồng khí tức ô uế!"
   },
   {
     "cn": "污秽气息的来源正是凶兽，蛊惑村民们的也并非幻蝶。",
     "jp": "穢れた気配の源は凶獣であり、村民たちを惑わしていたのもハルシヨンではなかった。",
-    "vi": "Nguồn gốc của luồng khí tức ô uế là Hung Thú, và kẻ mê hoặc dân làng cũng không phải là Halcyon."
+    "vi": "Nguồn gốc của luồng khí tức ô uế là Hung Thú, và kẻ mê hoặc dân làng cũng không phải là Lepidelic."
   },
   {
     "cn": "密林深处盘踞的凶兽，正是造成一切的元凶——将其击败吧！",
@@ -354632,7 +354632,7 @@
   {
     "cn": "利用山谷守护者——「烈焰角牛」的力量，破坏第一座汲源塔。",
     "jp": "谷の守護者――『タウリック』の力を利用して、ひとつ目のカルマドレイナーを破壊する。",
-    "vi": "Tận dụng sức mạnh của Người Bảo Hộ Thung Lũng \"Tauric\" để phá hủy Thiết Bị Hút Nghiệp Lực đầu tiên."
+    "vi": "Tận dụng sức mạnh của Người Bảo Hộ Thung Lũng \"Taurick\" để phá hủy Thiết Bị Hút Nghiệp Lực đầu tiên."
   },
   {
     "cn": "利用山谷守护者——「萝冠灵狐」的力量，破坏第二座汲源塔。",
@@ -357492,22 +357492,22 @@
   {
     "cn": "与焰哞哞缔结星结契约",
     "jp": "モーモとスターリンクする",
-    "vi": "Tinh Thệ với Moomo"
+    "vi": "Tinh Thệ với Flamoo"
   },
   {
     "cn": "选择焰哞哞",
     "jp": "モーモを選ぶ",
-    "vi": "Chọn Moomo"
+    "vi": "Chọn Flamoo"
   },
   {
     "cn": "与河狸仔缔结星结契约",
     "jp": "ビリバーとスターリンクする",
-    "vi": "Tinh Thệ với Bilibur"
+    "vi": "Tinh Thệ với Beaver"
   },
   {
     "cn": "选择河狸仔",
     "jp": "ビリバーを選ぶ",
-    "vi": "Chọn Bilibur"
+    "vi": "Chọn Beaver"
   },
   {
     "cn": "激活狼嚎平原的星脉节点",
@@ -359972,12 +359972,12 @@
   {
     "cn": "",
     "jp": "ビリバーを獲得する",
-    "vi": "Thu nhận Bilibur"
+    "vi": "Thu nhận Beaver"
   },
   {
     "cn": "获得河狸仔",
     "jp": "",
-    "vi": "Nhận được Bilibur"
+    "vi": "Nhận được Beaver"
   },
   {
     "cn": "",
@@ -359992,7 +359992,7 @@
   {
     "cn": "获得焰哞哞",
     "jp": "モーモを獲得する",
-    "vi": "Thu nhận Moomo"
+    "vi": "Thu nhận Flamoo"
   },
   {
     "cn": "与忒拉拉进行一次奇波对决",
@@ -360502,7 +360502,7 @@
   {
     "cn": "与河狸仔分享烤鱼",
     "jp": "ビリバーと焼き魚を分かち合う",
-    "vi": "Chia sẻ cá nướng với Bilibur"
+    "vi": "Chia sẻ cá nướng với Beaver"
   },
   {
     "cn": "品尝烤鱼",
@@ -360512,7 +360512,7 @@
   {
     "cn": "将特制塔塔辣烤鱼交给河狸仔。",
     "jp": "特製タタの激辛焼き魚をビリバーに渡す。",
-    "vi": "Trao Cá nướng siêu cay Tata đặc biệt cho Bilibur."
+    "vi": "Trao Cá nướng siêu cay Tata đặc biệt cho Beaver."
   },
   {
     "cn": "找拉尼打听",
@@ -360587,12 +360587,12 @@
   {
     "cn": "帮河狸仔解决烦恼",
     "jp": "ビリバーの悩みを解決する",
-    "vi": "Giải quyết nỗi lo của Bilibur"
+    "vi": "Giải quyết nỗi lo của Beaver"
   },
   {
     "cn": "安慰河狸仔",
     "jp": "ビリバーを慰める",
-    "vi": "An ủi Bilibur"
+    "vi": "An ủi Beaver"
   },
   {
     "cn": "商量办法",
@@ -360632,7 +360632,7 @@
   {
     "cn": "与河狸仔对话",
     "jp": "ビリバーと話す",
-    "vi": "Trò chuyện với Bilibur"
+    "vi": "Trò chuyện với Beaver"
   },
   {
     "cn": "等待到第二天",
@@ -360762,7 +360762,7 @@
   {
     "cn": "与焰哞哞交谈",
     "jp": "モーモと話す",
-    "vi": "Trò chuyện với Moomo"
+    "vi": "Trò chuyện với Flamoo"
   },
   {
     "cn": "前往三神兽雕像",
@@ -360772,12 +360772,12 @@
   {
     "cn": "帮助焰哞哞训练",
     "jp": "モーモの特訓を手伝う",
-    "vi": "Giúp Moomo tập luyện đặc biệt"
+    "vi": "Giúp Flamoo tập luyện đặc biệt"
   },
   {
     "cn": "训练焰哞哞",
     "jp": "モーモを訓練する",
-    "vi": "Huấn luyện Moomo"
+    "vi": "Huấn luyện Flamoo"
   },
   {
     "cn": "找到木桩进行训练",
@@ -360792,7 +360792,7 @@
   {
     "cn": "安抚焰哞哞",
     "jp": "モーモをなだめる",
-    "vi": "Dỗ dành Moomo"
+    "vi": "Dỗ dành Flamoo"
   },
   {
     "cn": "安抚",
@@ -360822,7 +360822,7 @@
   {
     "cn": "帮焰哞哞采集红果",
     "jp": "モーモのエイプル採集を手伝う",
-    "vi": "Giúp Moomo hái Aple"
+    "vi": "Giúp Flamoo hái Aple"
   },
   {
     "cn": "询问火花雀",
@@ -360867,12 +360867,12 @@
   {
     "cn": "鼓励焰哞哞",
     "jp": "モーモを励ます",
-    "vi": "Cổ vũ Moomo"
+    "vi": "Cổ vũ Flamoo"
   },
   {
     "cn": "将焰哞哞的红果交给加杜",
     "jp": "モーモのエイプルをガヤックに渡す",
-    "vi": "Trao Aple của Moomo cho Gayak"
+    "vi": "Trao Aple của Flamoo cho Gayak"
   },
   {
     "cn": "交付红果",
@@ -360882,7 +360882,7 @@
   {
     "cn": "将焰哞哞的红果交给加杜。",
     "jp": "モーモのエイプルをガヤックに渡す。",
-    "vi": "Trao Aple của Moomo cho Gayak."
+    "vi": "Trao Aple của Flamoo cho Gayak."
   },
   {
     "cn": "回夏露露村",
@@ -361312,7 +361312,7 @@
   {
     "cn": "查看收集粉尘的村民",
     "jp": "ハルシヨンの粉を集める村民の様子を見に行く",
-    "vi": "Đến xem tình hình dân làng đang thu thập Bột Halcyon"
+    "vi": "Đến xem tình hình dân làng đang thu thập Bột Lepidelic"
   },
   {
     "cn": "查看收集水晶的村民",
@@ -361352,7 +361352,7 @@
   {
     "cn": "将风铃草*1、幻蝶粉尘*1、纯净水晶*1、洁净之水*1、红热之土*1浇灌给世界树幼苗",
     "jp": "ウィンベル1個、ハルシヨンの粉1個、純粋な水晶1個、清らかな水1個、紅熱の土1個をイグドラシルの苗に注ぐ",
-    "vi": "Rót 1 Winbell, 1 Bột Halcyon, 1 Thủy Tinh Thuần Khiết, 1 Nước Tinh Khiết và 1 Đất Hồng Nhiệt vào chồi non Yggdrasil"
+    "vi": "Rót 1 Winbell, 1 Bột Lepidelic, 1 Thủy Tinh Thuần Khiết, 1 Nước Tinh Khiết và 1 Đất Hồng Nhiệt vào chồi non Yggdrasil"
   },
   {
     "cn": "与米砂对话",
@@ -361402,7 +361402,7 @@
   {
     "cn": "击败幻蝶",
     "jp": "ハルシヨンを倒す",
-    "vi": "Đánh bại Halcyon"
+    "vi": "Đánh bại Lepidelic"
   },
   {
     "cn": "击退拦路的奇波",
