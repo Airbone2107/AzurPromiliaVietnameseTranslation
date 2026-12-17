@@ -13,6 +13,8 @@ final class PatchEngine {
  private final Shell shell;
  private final JSONArray files;
  private final String resourceVersion;
+ private final String defaultResourceVersion;
+ private final String rawResourceVersion;
  private final JSONObject payload;
  private final File journal;
  private final String uid;
@@ -26,13 +28,23 @@ final class PatchEngine {
   root="/storage/emulated/"+uid+"/Android/data/"+Store.GAME+"/files/.res";
   if(pending(c)){JSONObject tx=Store.read(journal);manifest=tx.optJSONObject("payload");}
   if(manifest==null){try(InputStream in=c.getAssets().open("patch/manifest.json")){manifest=new JSONObject(new String(Store.slurp(in,4194304),StandardCharsets.UTF_8));}}
-  payload=manifest;resourceVersion=manifest.getString("resourceVersion");if(!resourceVersion.matches("[0-9]{1,16}"))throw new StellaException("E-MANIFEST-INVALID","Phiên bản tài nguyên không hợp lệ.",null);
+  payload=manifest;
+  String rawResField=manifest.getString("resourceVersion");
+  String optRawRes=manifest.optString("rawResourceVersion","").trim();
+  if(!VersionCompatibility.isValidResource(rawResField))throw new StellaException("E-MANIFEST-INVALID","Phiên bản tài nguyên không hợp lệ.",null);
+  defaultResourceVersion=VersionCompatibility.defaultSlot(rawResField);
+  rawResourceVersion=optRawRes.isEmpty()?VersionCompatibility.rawSlot(rawResField):optRawRes;
+  if(!defaultResourceVersion.matches("[0-9]{1,16}")||!rawResourceVersion.matches("[0-9]{1,16}"))throw new StellaException("E-MANIFEST-INVALID","Phiên bản tài nguyên không hợp lệ.",null);
+  resourceVersion=VersionCompatibility.canonicalResource(defaultResourceVersion,rawResourceVersion);
   files=manifest.getJSONArray("files");
   if(files.length()<1||files.length()>5000)throw new StellaException("E-MANIFEST-INVALID","Danh sách tài nguyên không hợp lệ.",null);
   HashSet<String> unique=new HashSet<>(); boolean manifests=false;
   for(int i=0;i<files.length();i++){
    JSONObject f=files.getJSONObject(i);String rel=f.getString("relative");
-   if(!rel.matches("(default_package|raw_base_package)/(BundleFiles/[a-z0-9]+\\.r|ManifestFiles/0release_(default_package|raw_base_package)_"+resourceVersion+"\\.(bytes|hash))")||!unique.add(rel))throw new StellaException("E-SECURITY","Đường dẫn payload không hợp lệ.",null);
+   boolean okRel=rel.matches("(default_package|raw_base_package)/BundleFiles/[a-z0-9]+\\.r")
+     ||rel.matches("default_package/ManifestFiles/0release_default_package_"+defaultResourceVersion+"\\.(bytes|hash)")
+     ||rel.matches("raw_base_package/ManifestFiles/0release_raw_base_package_"+rawResourceVersion+"\\.(bytes|hash)");
+   if(!okRel||!unique.add(rel))throw new StellaException("E-SECURITY","Đường dẫn payload không hợp lệ.",null);
    if(rel.contains("/ManifestFiles/"))manifests=true;else if(manifests)throw new StellaException("E-MANIFEST-INVALID","Thứ tự manifest không hợp lệ.",null);
    if(!f.getString("patch").matches("patch/[0-9]{2,4}\\.xorp")){File pf=new File(f.getString("patch"));File allowed=Store.external(c,"downloads");if(!pf.getCanonicalPath().startsWith(allowed.getCanonicalPath()+"/")||!pf.getName().matches("[a-f0-9]{64}\\.xorp"))throw new StellaException("E-SECURITY","Tên patch không hợp lệ.",null);}
    for(String k:new String[]{"originalSha256","candidateSha256","patchSha256"})if(!f.getString(k).matches("[a-f0-9]{64}"))throw new StellaException("E-MANIFEST-INVALID","Hash payload không hợp lệ.",null);
@@ -59,7 +71,8 @@ final class PatchEngine {
    if(!MISSING_MARKER.equals(hashOrMissing(path)))throw new StellaException("E-FILE-CHANGED","Tệp game vừa xuất hiện ngoài thao tác: "+baseName(path),null,"file",baseName(path));
    return;
   }
-  if(!hash(path).equals(want))throw new StellaException("E-VERIFY-WRITE","SHA-256 không khớp: "+baseName(path),null,"file",baseName(path));
+  String actual=hash(path);
+  if(!actual.equals(want))throw new StellaException("E-VERIFY-WRITE","SHA-256 không khớp: "+baseName(path),null,"file",baseName(path),"expectedSha256",want,"actualSha256",actual);
  }
  private void localRequire(File f,String h)throws Exception{if(!f.isFile()||!Store.hash(f).equals(h))throw new StellaException("E-BACKUP","Tệp chuẩn bị không khớp SHA-256: "+f.getName(),null,"file",f.getName());}
  private void cp(String from,String to)throws Exception{sh("cp "+Store.q(from)+" "+Store.q(to));}
@@ -95,8 +108,9 @@ final class PatchEngine {
   for(int z=0;z<files.length();z++){String path=remote(files.getJSONObject(z));paths.append(Store.q(path)).append(' ').append(Store.q(path.substring(0,path.lastIndexOf('/')))).append(' ');}
   String symOut=sh("for p in "+paths+"; do if [ -L \"$p\" ]; then echo SYMLINK; exit 0; fi; done; echo OK").trim();
   if(symOut.contains("SYMLINK"))throw new StellaException("E-SECURITY","Phát hiện liên kết tượng trưng (symlink) bất thường trong thư mục dữ liệu game.",null);
-  long targetVer=Long.parseLong(resourceVersion);
   for(String pkg:new String[]{"default_package","raw_base_package"}){
+   String expectedPkgVer="default_package".equals(pkg)?defaultResourceVersion:rawResourceVersion;
+   long targetVer=Long.parseLong(expectedPkgVer);
    String mfDir=root+"/"+pkg+"/ManifestFiles";
    if(!sh("if [ -d "+Store.q(mfDir)+" ]; then echo OK; else echo NO; fi").trim().equals("OK"))throw new StellaException("E-GAME-NO-DATA","Game chưa tải thư mục ManifestFiles cho "+pkg+". Hãy mở Azur Promilia JP tải đủ dữ liệu trước.",null);
    String names=sh("ls -1 "+Store.q(mfDir));
@@ -104,27 +118,28 @@ final class PatchEngine {
    long highestFound=-1L;
    String prefix="0release_"+pkg+"_";
    for(String token:names.split("\\s+")){
-    if(token.equals(prefix+resourceVersion+".bytes"))hasExpected=true;
+    if(token.equals(prefix+expectedPkgVer+".bytes"))hasExpected=true;
     if(token.startsWith(prefix)&&token.endsWith(".bytes")){
      String num=token.substring(prefix.length(),token.length()-6);
      if(num.matches("[0-9]{1,16}")){long v=Long.parseLong(num);if(v>highestFound)highestFound=v;}
     }
    }
-   String verMark=sh("if [ -f "+Store.q(mfDir+"/0release_"+pkg+".version")+" ]; then cat "+Store.q(mfDir+"/0release_"+pkg+".version")+"; fi").trim();
-   if(!verMark.isEmpty()&&verMark.matches("[0-9]{1,16}")&&!verMark.equals(resourceVersion))throw new StellaException("E-VER-CHANGED","Game đang dùng phiên bản tài nguyên "+verMark+" (khác "+resourceVersion+"). Cần gói Việt hóa tương ứng.",null);
-   if(!hasExpected)throw new StellaException("E-VER-CHANGED","Game không còn manifest phiên bản tài nguyên "+resourceVersion+". Cần gói Việt hóa tương ứng.",null);
-   if(highestFound>targetVer)throw new StellaException("E-VER-CHANGED","Game đã có phiên bản tài nguyên mới hơn ("+highestFound+" > "+resourceVersion+"). Cần gói Việt hóa tương ứng.",null);
+   String verMark=sh("if [ -f "+Store.q(mfDir+"/0release_"+pkg+".version")+" ]; then cat "+Store.q(mfDir+"/0release_"+pkg+".version")+"; elif [ -f "+Store.q(root+"/"+pkg+"/0release_"+pkg+".version")+" ]; then cat "+Store.q(root+"/"+pkg+"/0release_"+pkg+".version")+"; fi").trim();
+   boolean hasVerMark=!verMark.isEmpty()&&verMark.matches("[0-9]{1,16}");
+   if(hasVerMark&&!verMark.equals(expectedPkgVer))throw new StellaException("E-VER-CHANGED","Game đang dùng "+pkg+" phiên bản "+verMark+" (khác "+expectedPkgVer+"). Cần gói Việt hóa tương ứng.",null);
+   if(!hasExpected)throw new StellaException("E-VER-CHANGED","Game không còn manifest "+pkg+" phiên bản "+expectedPkgVer+". Cần gói Việt hóa tương ứng.",null);
+   if(!hasVerMark&&highestFound>targetVer)throw new StellaException("E-VER-CHANGED","Game đã có phiên bản tài nguyên "+pkg+" mới hơn ("+highestFound+" > "+expectedPkgVer+"). Cần gói Việt hóa tương ứng.",null);
   }
  }
  JSONObject check()throws Exception{
   if(pending(context))throw new StellaException("E-RECOVERY-REQUIRED","Có phiên cài chưa hoàn tất. Hãy chọn Khôi phục phiên gián đoạn trước.",null);
-  gamePresent();int original=0,vietnamese=0,unknown=0,missing=0;String firstMissing="";
+  gamePresent();int original=0,vietnamese=0,unknown=0,missing=0;String firstMissing="",firstUnknown="",firstUnknownSha="";
   for(int i=0;i<files.length();i++){
    JSONObject f=files.getJSONObject(i);String h=hashOrMissing(remote(f));
    if(MISSING_MARKER.equals(h)){missing++;if(firstMissing.isEmpty())firstMissing=f.getString("relative");}
    else if(h.equals(f.getString("originalSha256")))original++;
    else if(h.equals(f.getString("candidateSha256")))vietnamese++;
-   else unknown++;
+   else {unknown++;if(firstUnknown.isEmpty()){firstUnknown=f.getString("relative");firstUnknownSha=h;}}
    RuntimeState.update("Đối chiếu tài nguyên "+(i+1)+"/"+files.length()+"",(i+1)*100/files.length());
   }
   String state=missing>0?"Thiếu tệp tài nguyên":unknown>0?"Không tương thích":vietnamese==files.length()?"Đã cài Việt hóa":original==files.length()?"Bản gốc tương thích":"Đang trộn bản gốc / Việt hóa";
@@ -132,7 +147,7 @@ final class PatchEngine {
   JSONObject r=Store.obj("original",original,"vietnamese",vietnamese,"unknown",unknown,"missing",missing,"resourceVersion",resourceVersion,"state",state,"total",files.length());
   Store.write(Store.internal(context,"last-check.json"),r);
   if(missing>0)throw new StellaException("E-GAME-INCOMPLETE","Thiếu "+missing+"/"+files.length()+" tệp tài nguyên game (ví dụ: "+baseName(firstMissing)+"). Hãy mở Azur Promilia JP tải đủ dữ liệu tài nguyên hoặc cài lại khi có mạng.",null,"file",firstMissing,"missingCount",missing,"totalCount",files.length());
-  if(unknown>0)throw new StellaException("E-FILE-CHANGED","Có "+unknown+"/"+files.length()+" tệp khác bản hỗ trợ. Launcher dừng để tránh chép đè sai dữ liệu.",null);
+  if(unknown>0)throw new StellaException("E-FILE-CHANGED","Có "+unknown+"/"+files.length()+" tệp khác bản hỗ trợ (ví dụ: "+baseName(firstUnknown)+"). Launcher dừng để tránh chép đè sai dữ liệu.",null,"file",firstUnknown,"actualSha256",firstUnknownSha,"unknownCount",unknown,"totalCount",files.length());
   RuntimeState.update(state+" · "+vietnamese+"/"+files.length()+" tệp Việt hóa",100);return r;
  }
  JSONObject checkForLaunch()throws Exception{JSONObject r=check();if(r.getInt("original")!=files.length()&&r.getInt("vietnamese")!=files.length())throw new StellaException("E-GAME-STATE","Dữ liệu đang trộn bản gốc và Việt hóa. Hãy cài lại hoặc khôi phục bản gốc trước khi mở game.",null);return r;}
@@ -153,8 +168,8 @@ final class PatchEngine {
   }
   sh("am force-stop "+Store.q(Store.GAME));
   JSONArray entries=new JSONArray();String id=UUID.randomUUID().toString().replace("-","");
-  int missingCore=0,missingFull=0,presentDefaultBundles=0,totalDefaultBundles=0;
-  String firstMissingCore="",firstMissingFull="";
+  int missingCore=0,missingFull=0,presentDefaultBundles=0,totalDefaultBundles=0,healedCount=0;
+  String firstMissingCore="",firstMissingFull="",firstHealed="";
   for(int i=0;i<files.length();i++){
    JSONObject f=files.getJSONObject(i);String rel=f.getString("relative");
    RuntimeState.update("Kiểm tra tệp game "+(i+1)+"/"+files.length()+"",i*12/files.length());
@@ -167,11 +182,14 @@ final class PatchEngine {
     }else{
      missingFull++;if(firstMissingFull.isEmpty())firstMissingFull=rel;
     }
-    entries.put(Store.obj("before",MISSING_MARKER,"after",restore?MISSING_MARKER:f.getString("candidateSha256"),"existedBefore",false,"skip",restore));
+    entries.put(Store.obj("before",MISSING_MARKER,"after",restore?MISSING_MARKER:f.getString("candidateSha256"),"existedBefore",false,"skip",restore,"healed",false));
    }else{
     if(isDefBundle)presentDefaultBundles++;
-    if(!known(f,h))throw new StellaException("E-FILE-CHANGED","Tệp game đã thay đổi ngoài bản hỗ trợ: "+rel+". Chưa ghi tệp nào.",null,"file",rel);
-    entries.put(Store.obj("before",h,"after",f.getString(restore?"originalSha256":"candidateSha256"),"existedBefore",true,"skip",false));
+    boolean healed=!known(f,h);
+    if(healed){
+     healedCount++;if(firstHealed.isEmpty())firstHealed=rel;
+    }
+    entries.put(Store.obj("before",h,"after",f.getString(restore?"originalSha256":"candidateSha256"),"existedBefore",true,"skip",false,"healed",healed));
    }
   }
   if(!restore){
@@ -185,6 +203,9 @@ final class PatchEngine {
       null,"file",sample,"missingCount",totalMissing,"missingCore",missingCore,"missingFull",missingFull,"totalCount",files.length());
    }
   }
+  if(healedCount>0){
+   DiagnosticLog.log(context,restore?"restore":"install","Phát hiện "+healedCount+"/"+files.length()+" tệp khác bản gốc (ví dụ: "+baseName(firstHealed)+"); tự động đồng bộ bản gốc chuẩn từ Yostar CDN.");
+  }
   JSONObject tx=Store.obj("id",id,"restore",restore,"state","preparing","entries",entries,"resourceVersion",resourceVersion,"binding",deviceBinding(),"payload",payload);
   Store.write(journal,tx); // Durable before any target staging. Recovery can discard a partial preparation.
   try{
@@ -193,24 +214,28 @@ final class PatchEngine {
     JSONObject f=files.getJSONObject(i),e=entries.getJSONObject(i);
     if(e.optBoolean("skip",false))continue;
     String rel=f.getString("relative"),dest=remote(f),before=e.getString("before");
-    boolean existed=e.optBoolean("existedBefore",true);
-    RuntimeState.update((existed?"Chuẩn bị và sao lưu ":"Tải bổ sung & chuẩn bị ")+(i+1)+"/"+files.length()+"",12+i*53/files.length());
+    boolean existed=e.optBoolean("existedBefore",true),healed=e.optBoolean("healed",false);
+    RuntimeState.update((!existed?"Tải bổ sung & chuẩn bị ":healed?"Đồng bộ bản gốc chuẩn & chuẩn bị ":"Chuẩn bị và sao lưu ")+(i+1)+"/"+files.length()+"",12+i*53/files.length());
     File current=new File(prep,i+".current"),output=new File(prep,i+".output"),original=new File(originals,rel);
     if(!original.getParentFile().isDirectory()&&!original.getParentFile().mkdirs())throw new StellaException("E-BACKUP","Không tạo được thư mục bản gốc.",null);
     if(!existed){
      // Missing Full-tier (tags=[1]) pack on Basic-Download device: fetch cryptographically verified original from Yostar Android CDN!
      require(dest,MISSING_MARKER);
-     ensureOriginalFromCacheOrYostar(rel,original,f.getLong("originalSize"),f.getString("originalSha256"),true);
+     ensureOriginalFromCacheOrYostar(rel,original,f.getLong("originalSize"),f.getString("originalSha256"),true,false,before);
     }else{
      String backup=backup(id,rel);mkdirParent(backup);require(dest,before);cp(dest,backup);require(backup,before);
-     cp(backup,current.getAbsolutePath());localRequire(current,before);
      boolean isOriginal=before.equals(f.getString("originalSha256"));
-     if(isOriginal){copyFile(current,original);}
-     else if(before.equals(f.getString("candidateSha256"))){
+     boolean isCandidate=before.equals(f.getString("candidateSha256"));
+     if(isOriginal){
+      cp(backup,current.getAbsolutePath());localRequire(current,before);
+      copyFile(current,original);
+     }else if(isCandidate){
+      cp(backup,current.getAbsolutePath());localRequire(current,before);
       transform(current,original,f,false);localRequire(original,f.getString("originalSha256"));
      }else{
-      // Upgrading from an earlier official Vietnamese version (e.g. v1.1.1.2 -> v1.1.1.8)
-      ensureOriginalFromCacheOrYostar(rel,original,f.getLong("originalSize"),f.getString("originalSha256"),false);
+      // Either upgrading from an earlier official Vietnamese version (allowedCurrentSha256)
+      // OR auto-healing a drifted/hybridized file left behind after an in-place game update.
+      ensureOriginalFromCacheOrYostar(rel,original,f.getLong("originalSize"),f.getString("originalSha256"),false,healed,before);
      }
     }
     localRequire(original,f.getString("originalSha256"));
@@ -249,16 +274,22 @@ final class PatchEngine {
    throw failure;
   }
  }
- private void ensureOriginalFromCacheOrYostar(String rel,File original,long origSize,String origSha256,boolean missingOnPhone)throws Exception{
+ private void ensureOriginalFromCacheOrYostar(String rel,File original,long origSize,String origSha256,boolean missingOnPhone,boolean healedUnknown,String actualBefore)throws Exception{
   if(original.isFile()&&original.length()==origSize&&Store.hash(original).equals(origSha256))return;
   String fname=baseName(rel);
+  String dlLabel=missingOnPhone?"Tải tệp gốc bổ sung ("+fname+"): ":"Đồng bộ bản gốc chuẩn Yostar ("+fname+"): ";
   try{
-   ChannelClient.downloadVerifiedYostarAndroidOriginal(fname,original,origSize,origSha256,(msg,pct)->RuntimeState.update("Tải tệp gốc bổ sung ("+fname+"): "+pct+"%",-1));
+   ChannelClient.downloadVerifiedYostarAndroidOriginal(fname,original,origSize,origSha256,(msg,pct)->RuntimeState.update(dlLabel+pct+"%",-1));
   }catch(Exception cdnErr){
    if(missingOnPhone){
     throw new StellaException("E-GAME-INCOMPLETE",
       "Máy đang dùng gói tài nguyên cơ bản (thiếu tệp mở rộng "+fname+") và chưa tải bổ sung tự động từ máy chủ Yostar được ("+Store.cleanError(cdnErr)+"). Hãy bật Wi-Fi có Internet rồi thử lại, hoặc mở Azur Promilia JP tải đủ gói tài nguyên đầy đủ (Full).",
       cdnErr,"file",rel);
+   }
+   if(healedUnknown){
+    throw new StellaException("E-FILE-CHANGED",
+      "Tệp game trên máy đang lệch bản gốc ("+rel+") và chưa tải lại được bản gốc chuẩn từ máy chủ Yostar để tự sửa ("+Store.cleanError(cdnErr)+"). Chưa ghi tệp nào. Hãy giữ Wi-Fi có Internet ổn định rồi bấm thử lại.",
+      cdnErr,"file",rel,"actualSha256",actualBefore==null?"":actualBefore,"expectedOriginalSha256",origSha256,"autoHealFailed",true);
    }
    throw new StellaException("E-BACKUP",
      "Bản sao lưu gốc cho "+fname+" bị thiếu và không tải lại được tệp gốc từ Yostar ("+Store.cleanError(cdnErr)+"). Hãy kiểm tra Internet rồi thử lại.",
@@ -283,7 +314,7 @@ final class PatchEngine {
   for(int i=0;i<files.length();i++){
    JSONObject f=files.getJSONObject(i),e=tx.getJSONArray("entries").getJSONObject(i);
    String before=e.getString("before"),after=e.getString("after");
-   boolean okBefore=MISSING_MARKER.equals(before)?!e.optBoolean("existedBefore",true):known(f,before);
+   boolean okBefore=MISSING_MARKER.equals(before)?!e.optBoolean("existedBefore",true):(known(f,before)||(e.optBoolean("healed",false)&&before.matches("[a-f0-9]{64}")));
    boolean okAfter=MISSING_MARKER.equals(after)?e.optBoolean("skip",false):known(f,after);
    if(!okBefore||!okAfter)throw new StellaException("E-JOURNAL","Hash trong nhật ký không hợp lệ.",null);
   }

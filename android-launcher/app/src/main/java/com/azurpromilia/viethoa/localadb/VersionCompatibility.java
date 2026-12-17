@@ -45,6 +45,32 @@ final class VersionCompatibility {
   return value != null && value.matches("[0-9][0-9A-Za-z_.-]*");
  }
 
+ static boolean isValidResource(String value) {
+  return value != null && value.trim().matches("[0-9]{1,16}(\\.[0-9]{1,16})?");
+ }
+
+ static String defaultSlot(String resource) {
+  if (resource == null) return "";
+  String s = resource.trim();
+  int dot = s.indexOf('.');
+  return dot >= 0 ? s.substring(0, dot) : s;
+ }
+
+ static String rawSlot(String resource) {
+  if (resource == null) return "";
+  String s = resource.trim();
+  int dot = s.indexOf('.');
+  return dot >= 0 ? s.substring(dot + 1) : s;
+ }
+
+ static String canonicalResource(String defVer, String rawVer) {
+  String d = defVer == null ? "" : defVer.trim();
+  String r = rawVer == null ? "" : rawVer.trim();
+  if (d.isEmpty()) return "";
+  if (r.isEmpty() || r.equals(d)) return d;
+  return d + "." + r;
+ }
+
  static boolean matchesBoth(String declaredGame, String declaredResource, String game, String resource) {
   return matches(declaredGame, game) && matches(declaredResource, resource);
  }

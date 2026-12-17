@@ -16,7 +16,7 @@ import javax.net.ssl.SSLHandshakeException;
 /** HTTPS-only metadata, explicit Android contracts, and size/hash-bound resumable downloads. */
 final class ChannelClient {
  interface Progress { void update(String text, int percent); }
- static final String USER_AGENT = "AzurPromilia-Android-LocalADB/1.1.1.10";
+ static final String USER_AGENT = "AzurPromilia-Android-LocalADB/1.1.1.14";
  private static final String[] YOSTAR_ANDROID_CDNS = {
    "https://pjs-static.azurpromilia.jp/project-3/jp/android/",
    "https://pjs-static-back.azurpromilia.jp/project-3/jp/android/"
@@ -233,10 +233,13 @@ final class ChannelClient {
   if (!raw.optString("platform").equalsIgnoreCase("android") || !raw.optString("game_package").equals(Store.GAME)) {
    throw new IOException("Bảng kê không dành cho Azur Promilia Android.");
   }
-  String game = raw.optString("client_game_version"), resource = raw.optString("resource_version"), version = raw.optString("version");
-  if (game.length()>200 || !resource.matches("[0-9]{1,16}") || version.length()>100 || game.trim().isEmpty() || version.trim().isEmpty()) {
+  String game = raw.optString("client_game_version"), resource = raw.optString("resource_version"), rawResOpt = raw.optString("raw_resource_version", "").trim(), version = raw.optString("version");
+  if (game.length()>200 || !VersionCompatibility.isValidResource(resource) || (!rawResOpt.isEmpty() && !rawResOpt.matches("[0-9]{1,16}")) || version.length()>100 || game.trim().isEmpty() || version.trim().isEmpty()) {
    throw new IOException("Gói Android thiếu phiên bản game, tài nguyên hoặc bản dịch.");
   }
+  String defRes = VersionCompatibility.defaultSlot(resource);
+  String rawRes = rawResOpt.isEmpty() ? VersionCompatibility.rawSlot(resource) : rawResOpt;
+  String canonicalRes = VersionCompatibility.canonicalResource(defRes, rawRes);
   JSONObject pZip = raw.optJSONObject("package_zip");
   if (pZip != null) {
    String zUrl = pZip.optString("url");
@@ -268,7 +271,8 @@ final class ChannelClient {
   for (int i = 0; i < list.length(); i++) {
    JSONObject f = list.getJSONObject(i);
    String path = GamePatcher.relative(f.getString("path"));
-   if(path.contains("/ManifestFiles/")&&!path.matches(".*_"+resource+"\\.(bytes|hash)"))throw new StellaException("E-MANIFEST-INVALID","Manifest tệp không khớp phiên bản tài nguyên gói.",null);
+   if(path.startsWith("default_package/ManifestFiles/")&&!path.matches("default_package/ManifestFiles/0release_default_package_"+defRes+"\\.(bytes|hash)"))throw new StellaException("E-MANIFEST-INVALID","Manifest default_package không khớp phiên bản tài nguyên gói.",null);
+   if(path.startsWith("raw_base_package/ManifestFiles/")&&!path.matches("raw_base_package/ManifestFiles/0release_raw_base_package_"+rawRes+"\\.(bytes|hash)"))throw new StellaException("E-MANIFEST-INVALID","Manifest raw_base_package không khớp phiên bản tài nguyên gói.",null);
    if (!seen.add(path.toLowerCase(Locale.ROOT))) throw new IOException("Gói có đường dẫn tệp trùng nhau.");
    String digest = f.optString("sha256").toLowerCase(Locale.ROOT);
    long size = f.optLong("size", -1);
@@ -315,7 +319,9 @@ final class ChannelClient {
     "platform", "android",
     "game_package", Store.GAME,
     "client_game_version", game,
-    "resource_version", resource,
+    "resource_version", canonicalRes,
+    "default_resource_version", defRes,
+    "raw_resource_version", rawRes,
     "version", version,
     "files", normalized,
     "total_size", total,
@@ -494,7 +500,8 @@ final class ChannelClient {
      File tmpOut = new File(parent, filename + ".cdn.out");
      HttpURLConnection con = null;
      try {
-      con = openRequest(url, -1L, "UnityPlayer/2022.3");
+      con = openRequest(url, 0L, "UnityPlayer/2022.3");
+      long cl = con.getContentLengthLong();
       try (InputStream in = con.getInputStream(); FileOutputStream out = new FileOutputStream(tmpRaw)) {
        byte[] buf = new byte[65536];
        long got = 0;
@@ -503,6 +510,7 @@ final class ChannelClient {
         got += n;
         if (got > expectedSize + 1048576L) throw new StellaException("E-DL-OVERSIZE", "Tệp gốc trên máy chủ Yostar vượt kích thước dự kiến (" + filename + ").", null);
         out.write(buf, 0, n);
+        if (progress != null && cl > 0) progress.update("Đang tải " + got + " / " + cl + " byte", (int) Math.min(99L, 100L * got / cl));
        }
        out.getFD().sync();
       }

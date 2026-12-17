@@ -15,7 +15,9 @@ def main():
         if f.get('allowedCurrentSha256'): entry['allowed_current_sha256']=f['allowedCurrentSha256']
         files.append(entry)
     manifest=dict(format='azurvh-1',platform='android',game_package='com.Yostar.AzurpromiliaJP',
-                  client_game_version='*',resource_version=raw['resourceVersion'],version=raw.get('version','1.1.1.10-android-baseline'),files=files)
+                  client_game_version='*',resource_version=raw['resourceVersion'],version=raw.get('version','1.1.1.14-android-baseline'),files=files)
+    if raw.get('rawResourceVersion') and raw['rawResourceVersion'] != raw['resourceVersion']:
+        manifest['raw_resource_version'] = raw['rawResourceVersion']
     build=json.loads((ROOT/'reports/BUILD_RESULT.json').read_text('utf-8'))
     dest=Path(build['apk']).parent/f"AzurPromilia-Android-RES{raw['resourceVersion']}.azurvh"
     with zipfile.ZipFile(dest,'w',zipfile.ZIP_STORED) as z:

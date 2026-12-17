@@ -118,8 +118,8 @@ public final class LauncherService extends Service {
   } catch (Exception e) {
    support = Store.obj("methods", new JSONArray());
   }
-  String appVer = "1.1.1.10";
-  long appCode = 10;
+  String appVer = "1.1.1.14";
+  long appCode = 12;
   try {
    PackageInfo pi = c.getPackageManager().getPackageInfo(Store.APP, 0);
    appVer = pi.versionName;
@@ -561,7 +561,7 @@ public final class LauncherService extends Service {
       break;
      }
      case "restore": {
-      JSONObject restoreRes = patcher.restore();
+      JSONObject restoreRes = patcher.restore(manifest);
       detectGame();
       set("officialUpdate", OfficialAndroidClient.readCachedGuardState(this));
       JSONObject adbClose = Store.autoDisableWirelessAdb(this) ? disableWirelessAdbCleanly("restore") : null;
@@ -617,7 +617,7 @@ public final class LauncherService extends Service {
       patcher.forceStopGame();
       if (!patcher.hasTarget()) detectGame();
       progress("Đang khôi phục bản gốc Azur và kiểm tra SHA-256…", 25);
-      JSONObject guardRes = patcher.restore();
+      JSONObject guardRes = patcher.restore(manifest);
       detectGame();
       JSONObject offAfter = OfficialAndroidClient.readCachedGuardState(this);
       set("officialUpdate", offAfter);
