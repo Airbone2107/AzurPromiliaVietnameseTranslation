@@ -2,12 +2,12 @@
   "schema": 1,
   "package": "com.Yostar.AzurpromiliaJP",
   "resourceVersion": "3510736",
-  "rawResourceVersion": "35107083",
-  "version": "1.1.1.14",
-  "translationVersion": "17/12/2026 #62",
-  "contentFingerprint": "2fc774e3d5cb3169",
-  "baseline": "Android 3510736/35107083 synced 100% with PC Launcher v1.1.1.14 (17/12/2026 #62): 72,526 VStringPool + dialogue 130%, 4 UVN Van fonts + sdf_a00/sdf_b00 Latin strip, 3,139 static_text, 46 UI layout prefabs",
-  "sourcePlanSha256": "88234ff5016edb88bc3988e5f44af8232749068ed864d79086209ef83eb175d3",
+  "rawResourceVersion": "35107084",
+  "version": "1.1.1.15",
+  "translationVersion": "17/12/2026 #64",
+  "contentFingerprint": "455fcc82546bc6f1",
+  "baseline": "Android 3510736/35107084 synced 100% with PC Launcher v1.1.1.15 (17/12/2026 #64): 72,526 VStringPool + dialogue 130%, 4 UVN Van fonts + sdf_a00/sdf_b00 Latin strip, 3,139 static_text, 46 UI layout prefabs",
+  "sourcePlanSha256": "b80082e7037152e13e4755532bc50040561d158632c8c993a79d2f3e1544a747",
   "files": [
     {
       "relative": "default_package/BundleFiles/0pjqgu6s480rheflcuvba.r",
@@ -302,15 +302,15 @@
       "patchSize": 201011
     },
     {
-      "relative": "raw_base_package/BundleFiles/oqkncjfvnkdt4pbj3sy5g.r",
+      "relative": "raw_base_package/BundleFiles/gughsyehzo7jaeydu3kw.r",
       "tier": "core",
-      "originalSha256": "864ec3557810b93bdfb06baca02e308aca99d5bb271d91b534063bf42255c6e6",
-      "candidateSha256": "7372176e7a9f7846655f2facb1757fe12501c074c99e9bce37de20a6604b560d",
-      "originalSize": 134707994,
-      "candidateSize": 135642182,
+      "originalSha256": "9780b3fa99e73c96a143f072730fd9e7431b10daec64361c26a2b8ebee6e01f2",
+      "candidateSha256": "d041234fd80ca0a1f8dd17adf80ae2b34ccf11dd4cabbb29313ca24c0664386a",
+      "originalSize": 134709676,
+      "candidateSize": 135643832,
       "patch": "patch/26.xorp",
-      "patchSha256": "f7f28fc5c5130d27e7e6276a715d24d26c6429e1b1f5915644d66c0c361b3d75",
-      "patchSize": 27397040
+      "patchSha256": "b6f08ccda26e2e9a7446cdec9a74567513f91bf3896e0caa63c3f135d991366c",
+      "patchSize": 27400583
     },
     {
       "relative": "default_package/ManifestFiles/0release_default_package_3510736.bytes",
@@ -335,25 +335,25 @@
       "patchSize": 52
     },
     {
-      "relative": "raw_base_package/ManifestFiles/0release_raw_base_package_35107083.bytes",
+      "relative": "raw_base_package/ManifestFiles/0release_raw_base_package_35107084.bytes",
       "tier": "core",
-      "originalSha256": "60e1a89cc40b608de650e9954543b116eb3cf51f2a44594042f0d59f54f73120",
-      "candidateSha256": "6a2cdbe8c68802b7cb851797fc0faa6766ce6ae94d212bde1198e6cabf294244",
+      "originalSha256": "8bbb481142f9687f7f06346c35b55ec0d09d64327760e0dcd1f394985ce4defe",
+      "candidateSha256": "73996ef4d61fc9853640e7c00b580ff6925f7c9170bdbe6890df0d912606ede7",
       "originalSize": 3717,
       "candidateSize": 3717,
       "patch": "patch/29.xorp",
-      "patchSha256": "7c0a794f460709aca6e66a835e738ba895efc048658406e1049d007fb8f13f6b",
+      "patchSha256": "372b3283fa0ece75f0cccba5770a39be9ed1edc0e29e10efcbb6fd3d95782082",
       "patchSize": 61
     },
     {
-      "relative": "raw_base_package/ManifestFiles/0release_raw_base_package_35107083.hash",
+      "relative": "raw_base_package/ManifestFiles/0release_raw_base_package_35107084.hash",
       "tier": "core",
-      "originalSha256": "d10e078b527ebade03476ed5a703ea9abfe8673ad97ce09de5b0e28b57a5a8d4",
-      "candidateSha256": "8c12b06964afb120e61f0d7535b5e3fcf68bb9618ce75a20bd64a74f62ef1d1d",
+      "originalSha256": "ed6752e962ba3e31fd4f8387c28c6fc328d5389d4ff23383fec8648854cc2839",
+      "candidateSha256": "4d383a8a8500f97a81a4b16bb02f14e7ad1944cc5a1787fd010320c9b7857c8b",
       "originalSize": 32,
       "candidateSize": 32,
       "patch": "patch/30.xorp",
-      "patchSha256": "f41487f50b95564a18dd61b05c17bd2ee7a20ee29258269201e4ce0b0f451382",
+      "patchSha256": "439cb4d2fb93c401010c43d0491837f01f3cf72d8e86b6d183d82f3eec2731bd",
       "patchSize": 52
     }
   ]

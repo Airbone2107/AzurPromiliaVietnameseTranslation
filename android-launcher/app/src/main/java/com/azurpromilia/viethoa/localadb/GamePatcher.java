@@ -106,7 +106,7 @@ final class GamePatcher {
   String rawVer=raw.optString("rawResourceVersion","").trim();
   if(rawVer.isEmpty())rawVer=VersionCompatibility.rawSlot(raw.getString("resourceVersion"));
   String canonicalRes=VersionCompatibility.canonicalResource(defVer,rawVer);
-  return Store.obj("platform","android","game_package",Store.GAME,"client_game_version","*","resource_version",canonicalRes,"default_resource_version",defVer,"raw_resource_version",rawVer,"version",raw.optString("version","1.1.1.14-android-baseline"),"files",fs,"bundled",true,"manifest_sha256",Store.digest(String.join("",canonical)));
+  return Store.obj("platform","android","game_package",Store.GAME,"client_game_version","*","resource_version",canonicalRes,"default_resource_version",defVer,"raw_resource_version",rawVer,"version",raw.optString("version","1.1.1.15-android-baseline"),"files",fs,"bundled",true,"manifest_sha256",Store.digest(String.join("",canonical)));
  }
  JSONObject install(ChannelClient channel)throws Exception{return install(channel,null);}
  JSONObject install(ChannelClient channel,JSONObject manifest)throws Exception{

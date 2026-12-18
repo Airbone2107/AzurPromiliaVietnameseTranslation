@@ -86,7 +86,7 @@ final class ErrorReport {
    case "E-DL-RANGE": return "Máy chủ trả dải byte nối tiếp không khớp yêu cầu.";
    case "E-HTTP-403": case "E-HTTP-429": return "GitHub giới hạn lượt gọi API theo IP mạng (thường gặp trên 4G CGNAT hoặc Wi-Fi chung).";
    case "E-PKG-MISMATCH": return "Gói trên GitHub không khai báo phiên bản game/tài nguyên đang cài trên máy. So sánh payload.* với game.*.";
-   case "E-FILE-CHANGED": return "Tệp game bị thay đổi ngoài thao tác của launcher (game vừa tự cập nhật?).";
+   case "E-FILE-CHANGED": return "Tệp game lệch SHA-256 bản gốc (thường do game tự cập nhật đè lên bản Việt hoá cũ) và tự động đồng bộ từ Yostar CDN thất bại, hoặc tệp bị sửa đồng thời lúc cài.";
    case "E-ADB-PERM": return "OEM ROM chặn quyền shell/Android/data (ColorOS Disable permission monitoring / MIUI USB debugging Security settings).";
    case "E-ADB-CONN-REFUSED": return "Wireless Debugging đang tắt hoặc cổng kết nối đã thay đổi sau khi tắt/mở lại.";
    case "E-GAME-INCOMPLETE": return "Thiếu tệp .r trong .res/*/BundleFiles (game chưa tải đủ tài nguyên hoặc dùng gói Basic download thiếu pack tier full tags=[1]).";

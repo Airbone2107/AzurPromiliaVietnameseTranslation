@@ -397,9 +397,10 @@ final class ErrorCatalog {
     "Đóng hẳn launcher rồi mở lại và kiểm tra bộ nhớ trong còn dung lượng trống.",
     "Nếu đang dùng thẻ nhớ gắn ngoài làm bộ nhớ chung hoặc không gian ảo, hãy cài launcher ở bộ nhớ chính.", SEND);
 
-  add("E-FILE-CHANGED", "Tệp game bị thay đổi trong lúc launcher đang cài",
-    "Có tiến trình khác (game vừa mở lại, Google Play đang cập nhật game hoặc ứng dụng dọn rác) vừa sửa tệp game nên launcher đã dừng ngay để tránh hỏng game.",
-    "error", false, qa("detect_game", "install_patch"),
+  add("E-FILE-CHANGED", "Tệp game lệch bản gốc hoặc bị thay đổi ngoài thao tác",
+    "Một tệp tài nguyên trên máy khác với bản gốc dự kiến (thường do game vừa tự cập nhật đè lên bản Việt hoá cũ hoặc có tiến trình khác đang sửa tệp) và launcher chưa thể đồng bộ bản gốc chuẩn từ máy chủ Yostar để tự sửa. Chưa có tệp game nào bị ghi đè.",
+    "error", false, qa("probe_network", "detect_game", "install_patch"),
+    "Đảm bảo Wi-Fi đang có Internet ổn định để launcher tự tải lại tệp gốc chuẩn từ máy chủ Yostar.",
     "Đợi Google Play cập nhật xong (nếu có), thoát hẳn Azur Promilia khỏi đa nhiệm.",
     "Bấm \"Tìm và kiểm tra game\" rồi thử cài lại.", SEND);
 
@@ -588,7 +589,7 @@ final class ErrorCatalog {
   {"E-NET", "Không tải được tệp từ máy chủ Yostar", "Không tải được tệp gốc từ máy chủ Yostar"},
   {"E-FILE-MISMATCH", "Tệp bản dịch không khớp"},
   {"E-VERIFY-WRITE", "Đọc lại sau cài không khớp", "Đọc lại phục hồi không khớp", "Đọc lại bản gốc sau khi ghi sai MD5", "Tệp tạm không khớp", "Tệp tạm bản gốc sai MD5", "Không thể ghi tệp an toàn", "Không thể ghi bản gốc", "Không thể phục hồi tệp", "Không thể xoá tệp mới", "Không xoá được tệp Việt hoá riêng", "Không đồng bộ được", "Xác minh MD5 sau khôi phục thất bại", "Chưa cập nhật được biên bản"},
-  {"E-FILE-CHANGED", "Tệp đã thay đổi", "Tệp đã đổi", "Tệp game đổi", "Tệp đổi", "đổi ngoài thao tác", "Tệp tạm đã tồn tại ngoài nhật ký"},
+  {"E-FILE-CHANGED", "Tệp đã thay đổi", "Tệp đã đổi", "Tệp game đổi", "Tệp game đã thay đổi", "Tệp đổi", "lệch bản gốc", "đổi ngoài thao tác", "Tệp tạm đã tồn tại ngoài nhật ký"},
   {"E-VERIFY", "Chưa đối chiếu được kích thước", "SHA256", "kích thước"},
   {"E-BACKUP", "Backup", "Không sao lưu được", "Không đủ dung lượng để sao lưu"},
   {"E-JOURNAL", "nhật ký", "Nhật ký", "vòng lặp biên bản", "Mã nhật ký", "biên bản cũ"},
