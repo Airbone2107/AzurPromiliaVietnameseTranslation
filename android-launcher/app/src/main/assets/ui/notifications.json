@@ -1,6 +1,15 @@
 {
-  "version": "1.1.1.15",
+  "version": "1.1.1.15.1",
   "announcements": [
+    {
+      "id": "AZUR-LOCAL-015",
+      "title": "Mở khoá mục Ủng hộ & Bảng Lời cám ơn tự động (v1.1.1.15.1)",
+      "date": "2026-12-18",
+      "body": "Mở khoá tab Ủng hộ ngay trong Launcher Android kèm mã QR MoMo · VietQR (Napas 247) của NGUYEN DUC DAT — hỗ trợ phóng to mã QR, lưu ảnh QR thẳng vào Thư viện ảnh, mở nhanh app MoMo và sao chép mã VietQR.\n\nRa mắt Bảng Lời cám ơn tự động cập nhật Tên người gửi, Số tiền và Thời gian theo thời gian thực (chế độ xem Mới nhất & Bảng vàng, ẩn lời nhắn chuyển khoản để chống spam và tự lưu bản đệm xem khi ngoại tuyến). Giữ trọn bộ bản dịch v1.1.1.15 (RES 3510736 · 35107084) và chữ ký số cho auto-update trong app.",
+      "platforms": [
+        "android"
+      ]
+    },
     {
       "id": "AZUR-LOCAL-014",
       "title": "Cập nhật Việt hoá v1.1.1.15 (RES 3510736 · 35107084)",

@@ -1,1 +1,15 @@
-{"methods":[]}
+{
+  "methods": [
+    {
+      "id": "momo_vietqr",
+      "provider": "MoMo · VietQR (Napas 247)",
+      "shortLabel": "MoMo / VietQR",
+      "accountName": "NGUYEN DUC DAT",
+      "maskedPhone": "*******015",
+      "qrImage": "support/momo_qr.png",
+      "qrPayload": "00020101021138630010A000000727013300069710250119PSP26051127000000150208QRIBFTTA53037045802VN62200516MOMOW2W1178545486304A26A",
+      "momoPackage": "com.mservice.momotransfer",
+      "note": "Quét trực tiếp bằng app MoMo hoặc mọi ứng dụng ngân hàng hỗ trợ VietQR / Napas 247."
+    }
+  ]
+}

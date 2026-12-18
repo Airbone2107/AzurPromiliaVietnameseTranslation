@@ -17,10 +17,11 @@
     officialUpdate:{checked:false,updateAvailable:false,vhModified:false,needsRestore:false,localGameVersion:'',localResourceVersion:'',latestGameVersion:'',latestResourceVersion:'',checkedAt:0},
     guard:{shortcutPinned:false,shortcutPinnedByOs:false,shortcutCallbackReceived:false,shortcutPinAttempts:0,canPinShortcut:true,notificationsEnabled:true,wirelessDebuggingState:-1,pendingRestore:false,promptSnoozed:false,oemFamily:'generic'},
     support:{methods:[]},
-    app:{versionName:'1.1.1.15',versionCode:13,variant:'localadb',theme:'system',resolvedTheme:'light'}
+    donations:{status:'idle',configured:false,endpointActive:false,checkedAt:0,updatedAt:'',totalCount:0,totalAmount:0,donations:[],topDonors:[],message:'Đang chờ tải danh sách Lời cám ơn…'},
+    app:{versionName:'1.1.1.15.1',versionCode:14,variant:'localadb',theme:'system',resolvedTheme:'light'}
   };
 
-  let state = initial, currentPage = 'overview';
+  let state = initial, currentPage = 'overview', currentThanksTab = 'recent', donationsLoading = false;
   let previousBusyPhase = '', lastOutcome = '';
   let firstConfig = true;
   let copyResetTimer = 0, safetyCopyTimer = 0, toastTimer = 0, currentReportId = '', activeProbeInModal = false;
@@ -357,17 +358,16 @@
   }
 
   function showPage(page) {
-    if (page === 'support') {
-      haptic();
-      message('Đang tạm khoá', 'Tính năng ủng hộ hiện đang tạm khoá. Bản Việt hoá Azur Promilia luôn miễn phí 100%!');
-      return;
-    }
     if (!$('page-' + page)) return;
     if (page !== currentPage) haptic();
     currentPage = page;
     document.querySelectorAll('.page').forEach(e => e.classList.toggle('active', e.id === 'page-' + page));
     document.querySelectorAll('.bottom-nav button').forEach(e => e.classList.toggle('active', e.dataset.page === page));
     window.scrollTo({top: 0, behavior: 'instant'});
+    if (page === 'support') {
+      renderSupport();
+      request('refreshDonations', {force: false});
+    }
     refreshMarquees();
   }
 
@@ -431,7 +431,7 @@
   }
 
   function renderState(data) {
-    const nested = ['progress','adb','game','github','config','payload','update','recovery','receipt','officialUpdate','guard','support','app','device','lastError'];
+    const nested = ['progress','adb','game','github','config','payload','update','recovery','receipt','officialUpdate','guard','support','donations','app','device','lastError'];
     const merged = {...initial, ...data};
     nested.forEach(key => { merged[key] = {...initial[key], ...(data[key] || {})}; });
     merged.adb.notificationPairing = {...initial.adb.notificationPairing, ...((data.adb || {}).notificationPairing || {})};
@@ -654,12 +654,13 @@
     text('github-state', lines.join('\n'));
 
     text('github-summary', p.available ? ('Bản dịch ' + String(p.version || gh.translationVersion || '').replace(/-android-baseline$/i, '') + ' đã sẵn sàng cài.') : (gh.message || 'Chưa tải danh sách bản dịch mới.'));
-    text('app-version', 'v' + (state.app.versionName || '1.1.1.15') + ' (' + (state.app.versionCode || 13) + ')');
+    text('app-version', 'v' + (state.app.versionName || '1.1.1.15.1') + ' (' + (state.app.versionCode || 14) + ')');
     text('update-state', state.update.message || 'Chưa kiểm tra bản cập nhật mới.');
     $('install-update').hidden = !state.update.available && !state.update.downloaded;
     $('install-update').querySelector('span').textContent = state.update.downloaded ? 'Cài APK mới' : 'Tải bản cập nhật';
 
     fillInput('official-metadata', state.config.officialMetadataUrl || '', firstConfig);
+    fillInput('donations-url', state.config.donationsUrl || '', firstConfig);
     text('local-package-state', gh.manifestStatus === 'local' ? 'Đang dùng file nạp từ máy · ' + gh.translationVersion : gh.manifestStatus === 'bundled' ? 'Đang dùng bản dịch có sẵn trong app' : 'Đang dùng bản dịch tải từ GitHub');
     text('official-source-state', off.checked ? ('Đã kiểm tra · Game v' + off.latestGameVersion + ' (RES ' + off.latestResourceVersion + ')') : (off.message || 'Sẵn sàng kiểm tra bản cập nhật game khi có mạng.'));
     fillInput('repo', state.config.repo || gh.repo, firstConfig);
@@ -668,6 +669,7 @@
     fillInput('connect-port', state.config.connectionPort || adb.connectionPort, firstConfig);
     if (adb.pairingPort) fillInput('pair-port', adb.pairingPort);
     firstConfig = false;
+    renderSupport();
     renderNotices();
     refreshMarquees();
   }
@@ -1027,6 +1029,159 @@
     }, swStep === 2 ? 420 : 0);
   }
 
+  function formatVnd(amount) {
+    const n = Number(amount || 0);
+    if (!Number.isFinite(n) || n <= 0) return '0 đ';
+    return Math.round(n).toString().replace(/\B(?=(\d{3})+(?!\d))/g, '.') + ' đ';
+  }
+
+  function formatDonationTime(timeMs, fallbackIso) {
+    const ms = Number(timeMs || 0);
+    const d = ms > 0 ? new Date(ms) : (fallbackIso ? new Date(fallbackIso) : null);
+    if (!d || Number.isNaN(d.getTime())) return String(fallbackIso || '');
+    const pad = v => String(v).padStart(2, '0');
+    const exact = pad(d.getDate()) + '/' + pad(d.getMonth() + 1) + '/' + d.getFullYear() + ' · ' + pad(d.getHours()) + ':' + pad(d.getMinutes());
+    const diff = Date.now() - d.getTime();
+    if (diff >= 0 && diff < 60000) return 'Vừa xong · ' + pad(d.getHours()) + ':' + pad(d.getMinutes());
+    if (diff >= 60000 && diff < 3600000) return Math.floor(diff / 60000) + ' phút trước · ' + pad(d.getHours()) + ':' + pad(d.getMinutes());
+    if (diff >= 3600000 && diff < 86400000) return Math.floor(diff / 3600000) + ' giờ trước · ' + pad(d.getHours()) + ':' + pad(d.getMinutes());
+    return exact;
+  }
+
+  function donorInitials(name) {
+    const parts = String(name || '').trim().split(/\s+/).filter(Boolean);
+    if (!parts.length) return '♥';
+    if (parts.length === 1) return parts[0].slice(0, 2).toUpperCase();
+    return (parts[0][0] + parts[parts.length - 1][0]).toUpperCase();
+  }
+
+  function renderSupport() {
+    const methods = (state.support && Array.isArray(state.support.methods)) ? state.support.methods : [];
+    const primary = methods[0];
+    if (primary) {
+      text('support-provider', primary.provider || 'MoMo · VietQR (Napas 247)');
+      text('support-account-name', primary.accountName || 'NGUYEN DUC DAT');
+      text('support-masked-phone', 'Tài khoản: ' + (primary.maskedPhone || '*******015'));
+      if (primary.note) text('support-qr-note', primary.note + ' Tên người gửi, số tiền và thời gian sẽ tự động xuất hiện trên bảng Lời cám ơn bên dưới.');
+      if (primary.qrImage) {
+        if ($('support-qr-img') && $('support-qr-img').getAttribute('src') !== primary.qrImage) $('support-qr-img').src = primary.qrImage;
+        if ($('qr-zoom-img') && $('qr-zoom-img').getAttribute('src') !== primary.qrImage) $('qr-zoom-img').src = primary.qrImage;
+      }
+    }
+    renderDonations();
+  }
+
+  function renderDonations() {
+    const d = state.donations || {};
+    const rows = Array.isArray(d.donations) ? d.donations : [];
+    const topRows = Array.isArray(d.topDonors) ? d.topDonors : [];
+    const listEl = $('donations-list');
+    const emptyEl = $('donations-empty');
+    const skelEl = $('donations-skeleton');
+    const statsEl = $('donations-stats');
+    const refreshBtn = $('donations-refresh-btn');
+    if (!listEl) return;
+
+    if (refreshBtn) {
+      refreshBtn.classList.toggle('is-spinning', !!donationsLoading);
+      refreshBtn.disabled = !!donationsLoading;
+    }
+
+    const badge = $('donations-status-badge');
+    if (donationsLoading) {
+      setBadge(badge, 'Đang tải…', 'neutral');
+    } else if (d.status === 'online') {
+      setBadge(badge, d.endpointActive ? 'Tự động' : 'Trực tuyến', 'ok');
+    } else if (d.status === 'cached') {
+      setBadge(badge, 'Bản lưu', 'warning');
+    } else if (d.status === 'empty') {
+      setBadge(badge, d.endpointActive ? 'Tự động' : 'Sẵn sàng', 'ok');
+    } else if (d.status === 'offline') {
+      setBadge(badge, 'Ngoại tuyến', 'warning');
+    } else if (d.status === 'error') {
+      setBadge(badge, 'Tạm gián đoạn', 'warning');
+    } else {
+      setBadge(badge, 'Sẵn sàng', 'neutral');
+    }
+
+    document.querySelectorAll('[data-thanks-tab]').forEach(t => {
+      const active = t.dataset.thanksTab === currentThanksTab;
+      t.classList.toggle('active', active);
+      t.setAttribute('aria-selected', String(active));
+    });
+
+    const totalCount = Number(d.totalCount || rows.length || 0);
+    const totalAmount = Number(d.totalAmount || 0);
+    if (statsEl) {
+      statsEl.hidden = totalCount <= 0;
+      text('donations-stat-count', totalCount + ' lượt');
+      text('donations-stat-amount', formatVnd(totalAmount));
+    }
+
+    const activeItems = currentThanksTab === 'top' ? topRows : rows;
+    if (skelEl) skelEl.hidden = !(donationsLoading && activeItems.length === 0);
+
+    listEl.textContent = '';
+    if (!activeItems.length) {
+      if (emptyEl) {
+        emptyEl.hidden = !!donationsLoading;
+        text('donations-empty-desc', d.message || 'Danh sách sẽ tự động cập nhật Tên người gửi, Số tiền và Thời gian ngay khi có giao dịch MoMo mới.');
+      }
+    } else {
+      if (emptyEl) emptyEl.hidden = true;
+      activeItems.forEach((item, idx) => {
+        const row = document.createElement('div');
+        row.className = 'donor-row' + (currentThanksTab === 'top' && idx < 3 ? (' rank-' + (idx + 1)) : '');
+        row.setAttribute('role', 'listitem');
+
+        const badgeBox = document.createElement('div');
+        badgeBox.className = 'donor-avatar';
+        badgeBox.textContent = currentThanksTab === 'top' ? ('#' + (idx + 1)) : donorInitials(item.name);
+
+        const info = document.createElement('div');
+        info.className = 'donor-info';
+
+        const nameEl = document.createElement('strong');
+        nameEl.className = 'donor-name';
+        nameEl.textContent = item.name || 'Nhà hảo tâm ẩn danh';
+
+        const timeEl = document.createElement('span');
+        timeEl.className = 'donor-time';
+        if (currentThanksTab === 'top') {
+          const cnt = Number(item.count || 1);
+          const lastStr = formatDonationTime(item.lastTimeMs, item.lastTime);
+          timeEl.textContent = cnt + ' lượt ủng hộ' + (lastStr ? (' · ' + lastStr) : '');
+        } else {
+          timeEl.textContent = formatDonationTime(item.timeMs, item.time) || 'Vừa ghi nhận';
+        }
+        info.append(nameEl, timeEl);
+
+        const amtEl = document.createElement('span');
+        amtEl.className = 'donor-amount';
+        amtEl.textContent = formatVnd(currentThanksTab === 'top' ? item.totalAmount : item.amount);
+
+        row.append(badgeBox, info, amtEl);
+        listEl.appendChild(row);
+      });
+    }
+
+    const checkedStr = d.checkedAt ? formatDonationTime(d.checkedAt, '') : '';
+    const noteParts = [];
+    if (d.message) noteParts.push(d.message);
+    if (checkedStr) noteParts.push('Cập nhật: ' + checkedStr);
+    text('donations-meta-note', noteParts.join(' · ') || 'Tự động cập nhật khi có kết nối Internet.');
+  }
+
+  function openQrZoom() {
+    const ov = $('qr-zoom-overlay');
+    if (ov) ov.hidden = false;
+  }
+
+  function closeQrZoom() {
+    const ov = $('qr-zoom-overlay');
+    if (ov) ov.hidden = true;
+  }
+
   document.querySelectorAll('[data-page]').forEach(b => b.addEventListener('click', () => showPage(b.dataset.page)));
   document.querySelectorAll('[data-action]').forEach(b => b.addEventListener('click', () => { haptic(); request(b.dataset.action); }));
   document.querySelectorAll('[data-safety-topic]').forEach(b => b.addEventListener('click', () => openSafetyModal(b.dataset.safetyTopic)));
@@ -1116,7 +1271,16 @@
     const spec = SAFETY_TOPICS[currentSafetyTopic] || SAFETY_TOPICS.shortcut;
     request('openSourceCode', {path: spec.sourcePath});
   });
-  ['adb-host','pair-port','connect-port','repo','branch','official-metadata'].forEach(id => $(id).addEventListener('input', () => { $(id).dataset.edited = '1'; }));
+  ['adb-host','pair-port','connect-port','repo','branch','official-metadata','donations-url'].forEach(id => { const el = $(id); if (el) el.addEventListener('input', () => { el.dataset.edited = '1'; }); });
+  ['support-qr-zoom-btn', 'support-qr-zoom-tool'].forEach(id => { const el = $(id); if (el) el.addEventListener('click', () => { haptic(); openQrZoom(); }); });
+  ['qr-zoom-close', 'qr-zoom-done'].forEach(id => { const el = $(id); if (el) el.addEventListener('click', () => { haptic(); closeQrZoom(); }); });
+  if ($('qr-zoom-overlay')) $('qr-zoom-overlay').addEventListener('click', e => { if (e.target === $('qr-zoom-overlay')) closeQrZoom(); });
+  if ($('donations-refresh-btn')) $('donations-refresh-btn').addEventListener('click', () => { haptic(); request('refreshDonations', {force: true}); });
+  document.querySelectorAll('[data-thanks-tab]').forEach(b => b.addEventListener('click', () => {
+    haptic();
+    currentThanksTab = b.dataset.thanksTab || 'recent';
+    renderDonations();
+  }));
 
   $('theme-toggle').addEventListener('click', () => {
     haptic();
@@ -1148,7 +1312,7 @@
     request('pair', {host:$('adb-host').value.trim(), pairingPort, code}); $('pair-code').value = '';
   });
   $('manual-connect').addEventListener('click', () => { haptic(); const connectionPort = port('connect-port'); if (connectionPort != null) request('connect', {host:$('adb-host').value.trim(), connectionPort}); });
-  $('save-settings').addEventListener('click', () => { haptic(); const raw = $('connect-port').value.trim(); const connectionPort = raw ? port('connect-port') : 0; if (connectionPort == null) return; request('saveSettings', {repo:$('repo').value.trim(), branch:$('branch').value.trim(), host:$('adb-host').value.trim(), connectionPort, officialMetadataUrl:$('official-metadata').value.trim()}); });
+  $('save-settings').addEventListener('click', () => { haptic(); const raw = $('connect-port').value.trim(); const connectionPort = raw ? port('connect-port') : 0; if (connectionPort == null) return; request('saveSettings', {repo:$('repo').value.trim(), branch:$('branch').value.trim(), host:$('adb-host').value.trim(), connectionPort, officialMetadataUrl:$('official-metadata').value.trim(), donationsUrl:($('donations-url') ? $('donations-url').value.trim() : '')}); });
 
   $('last-error-open').addEventListener('click', () => { haptic(); request('openLastError', {id: $('last-error-strip').dataset.reportId || ''}); });
   $('last-error-copy').addEventListener('click', () => { haptic(); request('copyError', {id: $('last-error-strip').dataset.reportId || ''}); });
@@ -1266,11 +1430,26 @@
             renderProbePanel('settings-probe-box', 'settings-probe-verdict', 'settings-probe-lines', d);
           }
         }
+        else if (event.type === 'donationsLoading') {
+          donationsLoading = !!(event.data && event.data.loading);
+          renderDonations();
+        }
+        else if (event.type === 'donations') {
+          donationsLoading = false;
+          state.donations = event.data || state.donations;
+          renderDonations();
+        }
+        else if (event.type === 'savedQr') {
+          showToast('Đã lưu ảnh QR vào Thư viện (Pictures/AzurPromiliaVietHoa) ✓');
+        }
         else if (event.type === 'copied') {
           const d = event.data || {};
           const isDiag = d.kind === 'diagnostics';
           const isAi = d.kind === 'ai_prompt';
-          if (isAi) {
+          const isSupportQr = d.kind === 'support_qr';
+          if (isSupportQr) {
+            showToast('Đã sao chép mã VietQR MoMo — NGUYEN DUC DAT ✓');
+          } else if (isAi) {
             const btn = $('safety-copy-ai');
             if (btn) {
               btn.classList.add('copied');
@@ -1301,6 +1480,7 @@
         closeShortcutWizard(false);
         return true;
       }
+      if ($('qr-zoom-overlay') && !$('qr-zoom-overlay').hidden) { closeQrZoom(); return true; }
       if (!$('safety-overlay').hidden) { $('safety-overlay').hidden = true; return true; }
       if (!$('message-overlay').hidden) { $('message-overlay').hidden = true; return true; }
       if (!$('notices-overlay').hidden) { $('notices-overlay').hidden = true; return true; }

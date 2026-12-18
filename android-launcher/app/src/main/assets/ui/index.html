@@ -286,7 +286,7 @@
   <article class="card">
    <div class="card-head">
     <h2><span class="game-glyph-frame"><img src="game_icons/globe.webp" alt="" width="18" height="18" decoding="async"></span>Cập nhật bản dịch &amp; App</h2>
-    <span class="ver-chip" id="app-version">v1.1.1.15</span>
+    <span class="ver-chip" id="app-version">v1.1.1.15.1</span>
    </div>
    <p id="github-summary" class="micro-note">Chưa kiểm tra bản dịch mới.</p>
    <p id="official-source-state" class="micro-note"></p>
@@ -305,6 +305,7 @@
     <div class="disclosure-body">
      <label>Kho GitHub<input id="repo" type="text" autocomplete="off" spellcheck="false" placeholder="Airbone2107/AzurPromiliaVietnameseTranslation"></label>
      <label>Link kiểm tra bản game mới (tuỳ chọn)<input id="official-metadata" type="url" autocomplete="off" spellcheck="false" placeholder="https://…/official_android.json"></label>
+     <label>Link bảng Lời cám ơn (Apps Script / JSON, tuỳ chọn)<input id="donations-url" type="url" autocomplete="off" spellcheck="false" placeholder="https://script.google.com/macros/s/…/exec"></label>
      <label>Nhánh<input id="branch" type="text" autocomplete="off" spellcheck="false" placeholder="main"></label>
      <div class="button-row">
       <button class="button secondary xs-btn needs-idle" id="save-settings" type="button"><img src="game_icons/check.webp" alt="" width="15" height="15" decoding="async">Lưu</button>
@@ -364,13 +365,97 @@
   <p class="page-foot">Azur Promilia Việt hoá <span>Local ADB</span></p>
  </div>
 </section>
+
+<section id="page-support" class="page" aria-label="Ủng hộ">
+ <div class="page-intro">
+  <h1>Ủng hộ dự án</h1>
+  <p>Bản Việt hoá Azur Promilia luôn miễn phí 100%. Mọi đóng góp tự nguyện giúp duy trì và cập nhật bản dịch nhanh hơn.</p>
+ </div>
+ <div class="content-stack">
+  <article class="card support-qr-card">
+   <div class="card-head">
+    <h2><span class="game-glyph-frame"><img src="game_icons/star.webp" alt="" width="18" height="18" decoding="async"></span>MoMo · VietQR</h2>
+    <span class="ver-chip support-napas-chip">Napas 247</span>
+   </div>
+
+   <div class="support-qr-stage">
+    <button type="button" class="support-qr-frame" id="support-qr-zoom-btn" aria-label="Chạm để phóng to mã QR MoMo">
+     <img id="support-qr-img" src="support/momo_qr.png" alt="Mã QR MoMo VietQR NGUYEN DUC DAT" width="240" height="262" decoding="async">
+     <span class="support-qr-zoom-pill"><img src="game_icons/search.webp" alt="" width="13" height="13" decoding="async">Chạm để phóng to</span>
+    </button>
+    <div class="support-recipient-box">
+     <span class="support-provider-tag" id="support-provider">MoMo · VietQR (Napas 247)</span>
+     <strong class="support-account-name" id="support-account-name">NGUYEN DUC DAT</strong>
+     <span class="support-masked-phone" id="support-masked-phone">Tài khoản: *******015</span>
+    </div>
+   </div>
+
+   <div class="button-row support-primary-actions">
+    <button class="button primary xs-btn" id="support-save-qr" data-action="saveQrImage" type="button"><img src="game_icons/download.webp" alt="" width="16" height="16" decoding="async"><span>Lưu mã QR</span></button>
+    <button class="button secondary xs-btn" id="support-open-momo" data-action="openMomoApp" type="button"><img src="game_icons/external_link.webp" alt="" width="16" height="16" decoding="async"><span>Mở MoMo</span></button>
+   </div>
+   <div class="tool-bar support-tool-bar">
+    <button class="tool-btn" id="support-qr-zoom-tool" type="button"><img src="game_icons/search.webp" alt="" width="15" height="15" decoding="async"><span>Phóng to QR</span></button>
+    <button class="tool-btn" id="support-copy-qr" data-action="copyAccount" type="button"><img src="game_icons/copy.webp" alt="" width="15" height="15" decoding="async"><span>Chép mã VietQR</span></button>
+   </div>
+   <p class="micro-note support-qr-hint" id="support-qr-note">Quét trực tiếp bằng app MoMo hoặc mọi app Ngân hàng. Tên người gửi, số tiền và thời gian sẽ tự động xuất hiện trên bảng Lời cám ơn bên dưới.</p>
+  </article>
+
+  <article class="card thanks-card">
+   <div class="card-head thanks-head">
+    <h2><span class="game-glyph-frame"><img src="game_icons/sparkle.webp" alt="" width="18" height="18" decoding="async"></span>Lời cám ơn</h2>
+    <div class="thanks-head-right">
+     <span class="chip-badge neutral" id="donations-status-badge"><i></i>Đang tải</span>
+     <button class="icon-button thanks-refresh-btn" id="donations-refresh-btn" type="button" aria-label="Làm mới bảng Lời cám ơn"><img src="game_icons/refresh.webp" alt="" width="17" height="17" decoding="async"></button>
+    </div>
+   </div>
+
+   <div class="thanks-letter">
+    <p>Xin gửi <strong>lời cám ơn chân thành</strong> tới tất cả các Nhà Lữ Hành đã tin tưởng, ủng hộ và tiếp lửa để nhóm tiếp tục hoàn thiện bản Việt hoá Azur Promilia!</p>
+   </div>
+
+   <div class="thanks-stats" id="donations-stats" hidden>
+    <div class="thanks-stat-box">
+     <span class="thanks-stat-lbl">Lượt ủng hộ</span>
+     <strong class="thanks-stat-val" id="donations-stat-count">0</strong>
+    </div>
+    <div class="thanks-stat-box accent">
+     <span class="thanks-stat-lbl">Tổng đóng góp</span>
+     <strong class="thanks-stat-val" id="donations-stat-amount">0 đ</strong>
+    </div>
+   </div>
+
+   <div class="safety-tabs thanks-tabs" role="tablist" aria-label="Chế độ xem bảng Lời cám ơn">
+    <button type="button" class="safety-tab active" data-thanks-tab="recent" role="tab" aria-selected="true">Mới nhất</button>
+    <button type="button" class="safety-tab" data-thanks-tab="top" role="tab" aria-selected="false">Bảng vàng</button>
+   </div>
+
+   <div class="thanks-skeleton" id="donations-skeleton" hidden>
+    <div class="thanks-skel-row"></div>
+    <div class="thanks-skel-row"></div>
+    <div class="thanks-skel-row"></div>
+   </div>
+
+   <div class="thanks-list" id="donations-list" role="list"></div>
+
+   <div class="thanks-empty" id="donations-empty" hidden>
+    <img src="game_icons/star.webp" alt="" width="28" height="28" decoding="async">
+    <strong>Chưa có lượt ủng hộ nào được ghi nhận</strong>
+    <p id="donations-empty-desc">Danh sách sẽ tự động cập nhật Tên người gửi, Số tiền và Thời gian ngay khi có giao dịch MoMo mới.</p>
+   </div>
+
+   <p class="micro-note thanks-meta-note" id="donations-meta-note">Tự động cập nhật khi có kết nối Internet.</p>
+  </article>
+  <p class="page-foot">Cảm ơn bạn đã đồng hành <span>Azur Promilia VN</span></p>
+ </div>
+</section>
 </main>
 
 <nav class="bottom-nav" aria-label="Điều hướng">
  <button class="active" data-page="overview" type="button"><span class="nav-ico"><img src="game_icons/nav_home.webp" alt="" width="20" height="20" decoding="async"></span><span>Tổng quan</span></button>
  <button data-page="adb" type="button"><span class="nav-ico"><img src="game_icons/nav_adb.webp" alt="" width="20" height="20" decoding="async"></span><span>Local ADB</span></button>
  <button data-page="guide" type="button"><span class="nav-ico"><img src="game_icons/nav_guide.webp" alt="" width="20" height="20" decoding="async"></span><span>Hướng dẫn</span></button>
- <button class="nav-locked" data-page="support" type="button" aria-label="Ủng hộ (Đang tạm khoá)"><span class="nav-ico"><img src="game_icons/nav_support.webp" alt="" width="20" height="20" decoding="async"></span><span>Ủng hộ</span></button>
+ <button data-page="support" type="button" aria-label="Ủng hộ"><span class="nav-ico"><img src="game_icons/nav_support.webp" alt="" width="20" height="20" decoding="async"></span><span>Ủng hộ</span></button>
 </nav>
 
 <div class="overlay" id="message-overlay" role="dialog" aria-modal="true" aria-labelledby="message-title" hidden>
@@ -654,6 +739,25 @@
    </button>
    <button class="text-button full compact-link sw-tertiary-btn" id="sw-btn-tertiary" type="button" hidden>Vào Launcher Việt Hoá</button>
    <p class="sw-lock-note" id="sw-lock-note" hidden>Tạo lối tắt để nhận cảnh báo trạng thái trước khi mở game.</p>
+  </div>
+ </div>
+</div>
+
+<div class="overlay" id="qr-zoom-overlay" role="dialog" aria-modal="true" aria-label="Phóng to mã QR MoMo" hidden>
+ <div class="card dialog-card qr-zoom-card">
+  <div class="qr-zoom-head">
+   <div>
+    <strong>NGUYEN DUC DAT</strong>
+    <span>MoMo · VietQR (Napas 247) · *******015</span>
+   </div>
+   <button class="icon-button dialog-close" id="qr-zoom-close" type="button" aria-label="Đóng"><img src="game_icons/close.webp" alt="" width="18" height="18" decoding="async"></button>
+  </div>
+  <div class="qr-zoom-canvas">
+   <img id="qr-zoom-img" src="support/momo_qr.png" alt="Mã QR MoMo VietQR phóng to" decoding="async">
+  </div>
+  <div class="button-row qr-zoom-actions">
+   <button class="button primary xs-btn" data-action="saveQrImage" type="button"><img src="game_icons/download.webp" alt="" width="16" height="16" decoding="async">Lưu vào Thư viện</button>
+   <button class="button secondary xs-btn" id="qr-zoom-done" type="button">Đóng</button>
   </div>
  </div>
 </div>

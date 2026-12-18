@@ -7,6 +7,7 @@ import android.content.res.Configuration;
 import android.graphics.Color;
 import android.net.*;
 import android.os.*;
+import android.provider.MediaStore;
 import android.provider.Settings;
 import android.service.quicksettings.TileService;
 import android.view.*;
@@ -50,7 +51,8 @@ public final class MainActivity extends Activity implements LauncherService.List
    "openWirelessSettings", "openWifiSettings",
    "openAppNotifications", "openBatterySettings", "openUnknownSources", "launchGame", "openPlayStore",
    "copyDiagnostics", "copyError", "copyAiPrompt", "openSourceCode", "explain", "openLastError", "copyAccount", "openIssues",
-   "openDeviceInfo", "openDevSettings", "importPackage", "clearLocalPackage"
+   "openDeviceInfo", "openDevSettings", "importPackage", "clearLocalPackage",
+   "refreshDonations", "saveQrImage", "openMomoApp"
  ));
 
  private boolean isDarkTheme() {
@@ -358,9 +360,22 @@ public final class MainActivity extends Activity implements LauncherService.List
      event(Store.obj("type", "copied", "data", Store.obj("ok", true, "kind", "ai_prompt")));
      break;
     }
-    case "copyAccount":
-     showMessage("Tính năng đang bảo trì", "Bản Việt hoá luôn luôn miễn phí.", false);
+    case "refreshDonations": {
+     LauncherService.refreshDonations(this, args.optBoolean("force", true));
      break;
+    }
+    case "saveQrImage": {
+     saveSupportQrToGallery();
+     break;
+    }
+    case "openMomoApp": {
+     openMomoApp();
+     break;
+    }
+    case "copyAccount": {
+     copySupportInfo(args);
+     break;
+    }
     case "copyDiagnostics": {
      JSONObject s = LauncherService.snapshot(this);
      String text = ErrorReport.buildDiagnosticsText(this, s);
@@ -997,5 +1012,71 @@ public final class MainActivity extends Activity implements LauncherService.List
     .setNeutralButton("Mở Cài đặt", (d, w) -> tryOpenSettings(new Intent(Settings.ACTION_SETTINGS)))
     .setNegativeButton("Đóng", null)
     .show();
+ }
+
+ private void saveSupportQrToGallery() {
+  new Thread(() -> {
+   Uri inserted = null;
+   try {
+    String fileName = "AzurPromilia_MoMo_VietQR.png";
+    ContentValues values = new ContentValues();
+    values.put(MediaStore.Images.Media.DISPLAY_NAME, fileName);
+    values.put(MediaStore.Images.Media.MIME_TYPE, "image/png");
+    values.put(MediaStore.Images.Media.RELATIVE_PATH, Environment.DIRECTORY_PICTURES + "/AzurPromiliaVietHoa");
+    values.put(MediaStore.Images.Media.IS_PENDING, 1);
+
+    ContentResolver resolver = getContentResolver();
+    inserted = resolver.insert(MediaStore.Images.Media.EXTERNAL_CONTENT_URI, values);
+    if (inserted == null) throw new IOException("Không tạo được ảnh trong Thư viện.");
+    try (InputStream in = getAssets().open("ui/support/momo_qr.png");
+         OutputStream out = resolver.openOutputStream(inserted)) {
+     if (out == null) throw new IOException("Không mở được luồng ghi Thư viện.");
+     Store.copy(in, out);
+    }
+    ContentValues ready = new ContentValues();
+    ready.put(MediaStore.Images.Media.IS_PENDING, 0);
+    resolver.update(inserted, ready, null, null);
+    runOnUiThread(() -> event(Store.obj("type", "savedQr", "data", Store.obj("ok", true, "fileName", fileName))));
+   } catch (Exception e) {
+    if (inserted != null) {
+     try { getContentResolver().delete(inserted, null, null); } catch (Exception ignored) {}
+    }
+    String msg = Store.cleanError(e);
+    runOnUiThread(() -> showMessage("Chưa lưu được ảnh QR", "Không lưu được mã QR vào Thư viện (" + msg + "). Bạn có thể chụp màn hình mã QR để quét trong app MoMo hoặc Ngân hàng.", true));
+   }
+  }, "SaveQrThread").start();
+ }
+
+ private void openMomoApp() {
+  try {
+   Intent momo = getPackageManager().getLaunchIntentForPackage("com.mservice.momotransfer");
+   if (momo != null) {
+    leavingForExternalHelper = true;
+    momo.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK);
+    startActivity(momo);
+    return;
+   }
+  } catch (Exception ignored) {}
+  showMessage("Chưa thấy ứng dụng MoMo", "Máy chưa cài MoMo. Bạn hãy bấm \"Lưu mã QR\" rồi mở bất kỳ ứng dụng Ngân hàng nào → Quét mã VietQR → Chọn ảnh từ Thư viện nhé!", false);
+ }
+
+ private void copySupportInfo(JSONObject args) {
+  try {
+   JSONObject support = Store.asset(this, "support/payment_methods.json");
+   JSONArray methods = support.optJSONArray("methods");
+   if (methods == null || methods.length() == 0) {
+    showMessage("Chưa có thông tin ủng hộ", "Bản Việt hoá luôn miễn phí 100%.", false);
+    return;
+   }
+   JSONObject m = methods.getJSONObject(0);
+   String kind = args != null ? args.optString("kind", "qr") : "qr";
+   String textToCopy = "name".equals(kind)
+     ? m.optString("accountName", "NGUYEN DUC DAT")
+     : m.optString("qrPayload", m.optString("accountName", "NGUYEN DUC DAT"));
+   clipboard("Mã VietQR MoMo — NGUYEN DUC DAT", textToCopy);
+   event(Store.obj("type", "copied", "data", Store.obj("ok", true, "kind", "support_qr")));
+  } catch (Exception e) {
+   showMessage("Chưa sao chép được", Store.cleanError(e), true);
+  }
  }
 }

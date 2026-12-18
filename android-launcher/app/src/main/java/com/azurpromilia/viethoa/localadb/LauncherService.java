@@ -19,6 +19,8 @@ public final class LauncherService extends Service {
  private static volatile LauncherService live;
  private static WeakReference<Listener> listener = new WeakReference<>(null);
  private static final ExecutorService probeExecutor = Executors.newSingleThreadExecutor();
+ private static final ExecutorService donationsExecutor = Executors.newSingleThreadExecutor();
+ private static final AtomicBoolean donationsRefreshing = new AtomicBoolean(false);
 
  static void listen(Listener l) { listener = new WeakReference<>(l); }
  static void unlisten(Listener l) {
@@ -118,8 +120,8 @@ public final class LauncherService extends Service {
   } catch (Exception e) {
    support = Store.obj("methods", new JSONArray());
   }
-  String appVer = "1.1.1.15";
-  long appCode = 13;
+  String appVer = "1.1.1.15.1";
+  long appCode = 14;
   try {
    PackageInfo pi = c.getPackageManager().getPackageInfo(Store.APP, 0);
    appVer = pi.versionName;
@@ -153,13 +155,14 @@ public final class LauncherService extends Service {
     "github", Store.obj("repo", cfg.optString("repo"), "branch", cfg.optString("branch"), "announcementStatus", "unavailable", "manifestStatus", "unavailable", "message", "Chưa đồng bộ GitHub."),
     "notifications", new JSONArray(),
     "payload", Store.obj("available", false, "compatible", false, "updateAvailable", false, "reason", "Chưa có thông tin gói Android tương thích."),
-    "config", Store.obj("repo", cfg.optString("repo"), "branch", cfg.optString("branch"), "host", cfg.optString("host", "127.0.0.1"), "connectionPort", cfg.optInt("connection_port", 0), "theme", themePref, "autoDisableWirelessAdb", autoDisableAdb,"officialMetadataUrl",cfg.optString("official_metadata_url")),
+    "config", Store.obj("repo", cfg.optString("repo"), "branch", cfg.optString("branch"), "host", cfg.optString("host", "127.0.0.1"), "connectionPort", cfg.optInt("connection_port", 0), "theme", themePref, "autoDisableWirelessAdb", autoDisableAdb,"officialMetadataUrl",cfg.optString("official_metadata_url"),"donationsUrl",cfg.optString("donations_url")),
     "update", Store.obj("available", false, "downloaded", false, "message", "Chưa kiểm tra bản APK Local ADB mới."),
     "recovery", Store.obj("pending", GamePatcher.hasPending(c), "message", ""),
     "receipt", Store.obj("present", false),
     "officialUpdate", OfficialAndroidClient.readCachedGuardState(c),
     "guard", guardSnapshot(c, false),
     "support", support,
+    "donations", DonationsClient.readCached(c),
     "app", Store.obj("applicationId", Store.APP, "versionName", appVer, "versionCode", appCode, "variant", "localadb", "theme", themePref, "resolvedTheme", resolvedTheme)
   );
  }
@@ -195,6 +198,7 @@ public final class LauncherService extends Service {
     }
     j.put("officialUpdate", offGuard);
     j.put("guard", guardSnapshot(c, s.pendingGuardRestore));
+    if (!j.has("donations")) j.put("donations", DonationsClient.readCached(c));
     return j;
    } catch (Exception e) {
     return base(c);
@@ -248,6 +252,35 @@ public final class LauncherService extends Service {
    DiagnosticLog.log(appCtx, "probe", "Kết quả đo mạng: " + probe.optString("verdict") + " (" + probe.optLong("durationMs") + "ms)");
    Listener l = listener.get();
    if (l != null) l.event(Store.obj("type", "probeResult", "data", payload));
+  });
+ }
+
+ /** Non-blocking refresh of the "Lời cám ơn" board; never interferes with ADB or game patching. */
+ static void refreshDonations(Context c, boolean force) {
+  final Context appCtx = c.getApplicationContext();
+  if (!force && !DonationsClient.isStale(appCtx)) {
+   JSONObject cached = DonationsClient.readCached(appCtx);
+   Listener l = listener.get();
+   if (l != null) l.event(Store.obj("type", "donations", "data", cached));
+   return;
+  }
+  if (!donationsRefreshing.compareAndSet(false, true)) return;
+  Listener lStart = listener.get();
+  if (lStart != null) {
+   lStart.event(Store.obj("type", "donationsLoading", "data", Store.obj("loading", true)));
+  }
+  donationsExecutor.execute(() -> {
+   try {
+    JSONObject data = DonationsClient.fetchAndCache(appCtx);
+    LauncherService s = live;
+    if (s != null) {
+     s.set("donations", data);
+    }
+    Listener l = listener.get();
+    if (l != null) l.event(Store.obj("type", "donations", "data", data));
+   } finally {
+    donationsRefreshing.set(false);
+   }
   });
  }
 
@@ -373,6 +406,7 @@ public final class LauncherService extends Service {
        set("officialUpdate", off);
        OfficialUpdateNotice.notifyIfNeeded(this, off);
       } catch (Exception ignored) {}
+      refreshDonations(this, false);
       String msg = result.optString("message", "Đã đọc trạng thái GitHub.");
       DiagnosticLog.log(this, "sync", msg);
       setMessage(msg);
@@ -946,6 +980,7 @@ public final class LauncherService extends Service {
   if (p != 0) AdbClient.port(p);
   cfg.put("connection_port", p);
   if (input.has("officialMetadataUrl"))cfg.put("official_metadata_url",input.optString("officialMetadataUrl").trim());
+  if (input.has("donationsUrl")) cfg.put("donations_url", input.optString("donationsUrl").trim());
   if (input.has("theme")) cfg.put("theme", Store.normalizeTheme(input.optString("theme", "system")));
   Store.validateConfig(cfg);
   synchronized (UpdateNotice.class) {
@@ -962,7 +997,7 @@ public final class LauncherService extends Service {
  }
 
  private static JSONObject configState(JSONObject cfg) {
-  return Store.obj("repo", cfg.optString("repo"), "branch", cfg.optString("branch"), "host", cfg.optString("host"), "connectionPort", cfg.optInt("connection_port", 0), "theme", Store.normalizeTheme(cfg.optString("theme", "system")), "autoDisableWirelessAdb", cfg.optBoolean("auto_disable_wireless_adb", true),"officialMetadataUrl",cfg.optString("official_metadata_url"));
+  return Store.obj("repo", cfg.optString("repo"), "branch", cfg.optString("branch"), "host", cfg.optString("host"), "connectionPort", cfg.optInt("connection_port", 0), "theme", Store.normalizeTheme(cfg.optString("theme", "system")), "autoDisableWirelessAdb", cfg.optBoolean("auto_disable_wireless_adb", true),"officialMetadataUrl",cfg.optString("official_metadata_url"),"donationsUrl",cfg.optString("donations_url"));
  }
 
  private void startQuickPair() {

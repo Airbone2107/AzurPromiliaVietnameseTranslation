@@ -146,6 +146,8 @@ final class Store {
   }
   String address=j.optString("official_metadata_url");
   if(!address.isEmpty()){java.net.URL u=new java.net.URL(address);if(address.length()>2048||!u.getProtocol().equals("https")||u.getUserInfo()!=null||u.getRef()!=null)throw new StellaException("E-CONFIG-CHANNEL","URL metadata cần dùng HTTPS và không có tài khoản hoặc fragment.",null);}
+  String donationsAddr=j.optString("donations_url");
+  if(!donationsAddr.isEmpty()){java.net.URL u=new java.net.URL(donationsAddr);if(donationsAddr.length()>2048||!u.getProtocol().equals("https")||u.getUserInfo()!=null||u.getRef()!=null)throw new StellaException("E-CONFIG-CHANNEL","URL bảng Lời cám ơn cần dùng HTTPS và không có tài khoản hoặc fragment.",null);}
   String theme = j.optString("theme", "system");
   if (!"system".equals(theme) && !"light".equals(theme) && !"dark".equals(theme)) {
    throw new IOException("Giao diện không hợp lệ.");
