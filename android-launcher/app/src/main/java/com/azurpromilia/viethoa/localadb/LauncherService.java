@@ -120,8 +120,8 @@ public final class LauncherService extends Service {
   } catch (Exception e) {
    support = Store.obj("methods", new JSONArray());
   }
-  String appVer = "1.2.1";
-  long appCode = 16;
+  String appVer = "1.2.1.1";
+  long appCode = 17;
   try {
    PackageInfo pi = c.getPackageManager().getPackageInfo(Store.APP, 0);
    appVer = pi.versionName;

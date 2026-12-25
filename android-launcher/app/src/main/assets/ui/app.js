@@ -18,7 +18,7 @@
     guard:{shortcutPinned:false,shortcutPinnedByOs:false,shortcutCallbackReceived:false,shortcutPinAttempts:0,canPinShortcut:true,notificationsEnabled:true,wirelessDebuggingState:-1,pendingRestore:false,promptSnoozed:false,oemFamily:'generic'},
     support:{methods:[]},
     donations:{status:'idle',configured:false,endpointActive:false,checkedAt:0,updatedAt:'',totalCount:0,totalAmount:0,donations:[],topDonors:[],message:'Đang chờ tải danh sách Lời cám ơn…'},
-    app:{versionName:'1.2.1',versionCode:16,variant:'localadb',theme:'system',resolvedTheme:'light'}
+    app:{versionName:'1.2.1.1',versionCode:17,variant:'localadb',theme:'system',resolvedTheme:'light'}
   };
 
   let state = initial, currentPage = 'overview', currentThanksTab = 'recent', donationsLoading = false;
@@ -654,7 +654,7 @@
     text('github-state', lines.join('\n'));
 
     text('github-summary', p.available ? ('Bản dịch ' + String(p.version || gh.translationVersion || '').replace(/-android-baseline$/i, '') + ' đã sẵn sàng cài.') : (gh.message || 'Chưa tải danh sách bản dịch mới.'));
-    text('app-version', 'v' + (state.app.versionName || '1.2.1') + ' (' + (state.app.versionCode || 16) + ')');
+    text('app-version', 'v' + (state.app.versionName || '1.2.1.1') + ' (' + (state.app.versionCode || 17) + ')');
     text('update-state', state.update.message || 'Chưa kiểm tra bản cập nhật mới.');
     $('install-update').hidden = !state.update.available && !state.update.downloaded;
     $('install-update').querySelector('span').textContent = state.update.downloaded ? 'Cài APK mới' : 'Tải bản cập nhật';
