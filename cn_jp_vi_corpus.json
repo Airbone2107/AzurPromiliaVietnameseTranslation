@@ -41215,13 +41215,8 @@
     "vi": "Thêm lần nữa à? Ừm."
   },
   {
-    "cn": "",
-    "jp": "うん。",
-    "vi": "Ừ."
-  },
-  {
     "cn": "嗯。",
-    "jp": "",
+    "jp": "うん。",
     "vi": "Ừm."
   },
   {
@@ -204152,7 +204147,7 @@
   {
     "cn": "嗯，我会转交的，路上小心。",
     "jp": "",
-    "vi": "Ừ, tôi sẽ chuyển, đi đường cẩn thận."
+    "vi": "Được, tôi sẽ chuyển. Đi đường cẩn thận."
   },
   {
     "cn": "你回来了！那个人没事吧？",
@@ -206147,7 +206142,7 @@
   {
     "cn": "",
     "jp": "わかった！|うん！",
-    "vi": "Hiểu rồi!|Ừ, biết rồi!"
+    "vi": "Hiểu rồi!|Được!"
   },
   {
     "cn": "好！",
@@ -206192,7 +206187,7 @@
   {
     "cn": "",
     "jp": "うん、約束する。",
-    "vi": "Ừ, hứa đấy."
+    "vi": "Được, cứ yên tâm nhé."
   },
   {
     "cn": "没问题。",
@@ -210270,6 +210265,11 @@
     "vi": "Các vị đang tìm \"cổ thành dưới ruộng lúa mì\" sao?"
   },
   {
+    "cn": "",
+    "jp": "うん。",
+    "vi": "Ừm."
+  },
+  {
     "cn": "没错。",
     "jp": "",
     "vi": "Đúng vậy."
@@ -211972,7 +211972,7 @@
   {
     "cn": "嗯，没问题。",
     "jp": "",
-    "vi": "Ừ, không vấn đề gì."
+    "vi": "Không vấn đề gì."
   },
   {
     "cn": "原来还可以这样啊！比推开石头要快多了！",
@@ -220607,7 +220607,7 @@
   {
     "cn": "再往南就是镜花洲啦，以后需要的时候再来吧。",
     "jp": "ずっと南へ進むと鏡花州がある。用ができたらまた来よう。",
-    "vi": "Đi thẳng về phía nam sẽ tới Jinghua Cape. Khi nào có việc thì tụi mị quay lại sau nhé."
+    "vi": "Đi thẳng về phía nam sẽ tới Jinghua Cape. Khi nào có việc thì tụi mình quay lại sau nhé."
   },
   {
     "cn": "再往前就是罗吉亚帝国的地界了。",
@@ -221782,7 +221782,7 @@
   {
     "cn": "小雪狼？它这是要我们跟它过去？",
     "jp": "モフンガだぞ？ついてきてって言ってるのか？",
-    "vi": "Là Mofunga kìa! Nó bảo tụi mị đi theo nó sao?"
+    "vi": "Là Mofunga kìa! Nó bảo tụi mình đi theo nó sao?"
   },
   {
     "cn": "哼哼~这样就大功告成了。",
@@ -221812,7 +221812,7 @@
   {
     "cn": "那边的村民看起来很苦恼的样子，小雪狼是希望我们帮帮她？",
     "jp": "あそこの子、困ってるみたいだぞ。\nモフンガはあの子を助けてほしいのかもな。",
-    "vi": "Cô bạn đằng kia trông có vẻ đang gặp rắc rối đấy.\nChắc Mofunga muốn nhờ tụi mị giúp cô ấy rồi."
+    "vi": "Cô bạn đằng kia trông có vẻ đang gặp rắc rối đấy.\nChắc Mofunga muốn nhờ tụi mình giúp cô ấy rồi."
   },
   {
     "cn": "{playerName}可真是个热心肠啊，什么苦差事都接。",
@@ -222110,6 +222110,11 @@
     "vi": "Để tôi đi hỏi thử."
   },
   {
+    "cn": "嗯。",
+    "jp": "",
+    "vi": "Ừm."
+  },
+  {
     "cn": "村子里…也遭到了攻击么。",
     "jp": "村のなかも、被害に遭ったんだね。",
     "vi": "Bên trong làng cũng bị thiệt hại nữa sao."
@@ -222247,12 +222252,12 @@
   {
     "cn": "",
     "jp": "うん。その黒衣の女のせいで、ルルカは目を覚まさないんだ……|うん。その黒衣の女のせいで、ルルカは目を覚まさないの……",
-    "vi": "Ừ. Chính vì người phụ nữ áo đen đó mà Luruka mãi không tỉnh lại...|Ừ. Chính vì người phụ nữ áo đen đó mà Luruka mãi không tỉnh lại đấy..."
+    "vi": "Đúng vậy. Chính vì người phụ nữ áo đen đó mà Luruka mãi không tỉnh lại...|Đúng vậy. Chính vì người phụ nữ áo đen đó mà Luruka mãi không tỉnh lại đấy..."
   },
   {
     "cn": "嗯，她是导致璐璐卡昏迷的罪魁祸首…",
     "jp": "",
-    "vi": "Ừ, cô ta chính là thủ phạm khiến Luruka hôn mê..."
+    "vi": "Đúng vậy. Cô ta chính là thủ phạm khiến Luruka hôn mê..."
   },
   {
     "cn": "",
@@ -223160,8 +223165,13 @@
     "vi": "Cảm ơn Đội trưởng Ral vì đã luôn chỉ bảo bọn tôi!"
   },
   {
-    "cn": "…你们啊。",
+    "cn": "",
     "jp": "ああ……",
+    "vi": "Ừm..."
+  },
+  {
+    "cn": "…你们啊。",
+    "jp": "",
     "vi": "Ừ..."
   },
   {
@@ -223272,7 +223282,7 @@
   {
     "cn": "嗯，我也会全力协助米砂的。",
     "jp": "うん、メーツァにも力の限り協力するよ。",
-    "vi": "Ừ, tôi cũng sẽ dốc hết sức phối hợp cùng cô, Metsa."
+    "vi": "Tôi cũng sẽ dốc hết sức phối hợp cùng cô, Metsa."
   },
   {
     "cn": "",
@@ -224247,7 +224257,7 @@
   {
     "cn": "那就太好了。",
     "jp": "うん、よかった……",
-    "vi": "Ừ, thật tốt quá..."
+    "vi": "Thật tốt quá..."
   },
   {
     "cn": "不过，这也是这次战斗之后的事了。",
@@ -225912,7 +225922,7 @@
   {
     "cn": "嗯，我小时候跟着师父来过一次，不过那也是很久之前的事情了。",
     "jp": "ああ。子どものころ、師の付き添いで一度来たことがあるが。\nそれもずいぶん昔の話だ。",
-    "vi": "Ừ. Hồi nhỏ ta từng theo sư phụ đến đây một lần rồi.\nCũng là chuyện từ rất lâu về trước."
+    "vi": "Hồi nhỏ ta từng theo sư phụ đến đây một lần rồi.\nCũng là chuyện từ rất lâu về trước."
   },
   {
     "cn": "但是这里好像没有太大的变化，还是和以前一样。",
@@ -226577,7 +226587,7 @@
   {
     "cn": "她往屋顶跑了！我们也上去！",
     "jp": "屋根の上に逃げたのだ！\nあたしたちも行くぞ！",
-    "vi": "Nó chạy lên mái nhà rồi!\nTụi mị cũng đuổi lên luôn!"
+    "vi": "Nó chạy lên mái nhà rồi!\nTụi mình cũng đuổi lên luôn!"
   },
   {
     "cn": "哇呼！",
@@ -226602,7 +226612,7 @@
   {
     "cn": "我们也用飞的！{playerName}，借助奇波的力量吧！",
     "jp": "あたしたちも飛ぶぞ！\n{playerName}、キボの力を借りるのだ！",
-    "vi": "Tụi mị cũng bay lên nào!\n{playerName}, mượn sức mạnh của Kibo đi!"
+    "vi": "Tụi mình cũng bay lên nào!\n{playerName}, mượn sức mạnh của Kibo đi!"
   },
   {
     "cn": "啊！你们作弊！",
@@ -227052,7 +227062,7 @@
   {
     "cn": "等小麦穗忙完前我们四处转转吧~",
     "jp": "コムギの用事が終わるまで、このあたりを散策しよう！",
-    "vi": "Trong lúc chờ Komugi xong việc, tụi mị đi dạo quanh đây chơi đi!"
+    "vi": "Trong lúc chờ Komugi xong việc, tụi mình đi dạo quanh đây chơi đi!"
   },
   {
     "cn": "参观得差不多了，我们去找小麦穗吧。",
@@ -227127,7 +227137,7 @@
   {
     "cn": "不过治理城邦这种事情也帮不上忙，还是回去休息吧~",
     "jp": "でも、街の統治はさすがに手助けできないな。\n帰って休むか。",
-    "vi": "Nhưng chuyện cai quản thành phố thì tụi mị chịu, chẳng giúp được đâu.\nVề nghỉ thôi nào."
+    "vi": "Nhưng chuyện cai quản thành phố thì tụi mình chịu, chẳng giúp được đâu.\nVề nghỉ thôi nào."
   },
   {
     "cn": "咴——！",
@@ -227642,7 +227652,7 @@
   {
     "cn": "嗯…奶奶应该还在丰获之厅处理事务，我们去那里找她。",
     "jp": "うん……おばあさまはハーベストホールで政務にあたってると思う。\nあそこに会いに行こう。",
-    "vi": "Ừ... chắc bà nội đang xử lý chính sự ở Đại Sảnh Thu Hoạch.\nMình qua đó tìm bà nhé."
+    "vi": "Chắc bà nội đang xử lý chính sự ở Đại Sảnh Thu Hoạch...\nMình qua đó tìm bà nhé."
   },
   {
     "cn": "已经可以闻到山谷里没有的味道了！",
@@ -227847,7 +227857,7 @@
   {
     "cn": "没错！不能让那些不识好歹的进化教派打破这里的宁静！",
     "jp": "そーなのだ！あの邪な進化教団なんかに\nここの平和を壊させるわけにはいかないぞ！",
-    "vi": "Đúng thế đấy! Đời nào tụi mị để cho cái đám Giáo Đoàn Tiến Hóa tà ác kia\nphá hoại sự bình yên ở đây được!"
+    "vi": "Đúng thế đấy! Đời nào tụi mình để cho cái đám Giáo Đoàn Tiến Hóa tà ác kia\nphá hoại sự bình yên ở đây được!"
   },
   {
     "cn": "如果面见领主的话，将进化教派的阴谋告知她，也能让弗利斯提前做好准备。",
@@ -229022,7 +229032,7 @@
   {
     "cn": "但也没时间磨蹭。",
     "jp": "でも、のんびり考えてる時間もないぞ。",
-    "vi": "Nhưng tụi mị cũng chẳng có thời gian mà ngồi thong thả suy nghĩ đâu."
+    "vi": "Nhưng tụi mình cũng chẳng có thời gian mà ngồi thong thả suy nghĩ đâu."
   },
   {
     "cn": "怎么办好呢…",
@@ -229112,7 +229122,7 @@
   {
     "cn": "那我们不会是要呆到晚上吧！",
     "jp": "もしかして、夜まで待たなきゃいけないのか？",
-    "vi": "Chẳng lẽ tụi mị phải đợi đến tối sao?"
+    "vi": "Chẳng lẽ phải đợi đến tối sao?"
   },
   {
     "cn": "如果只是想看看开放的夜明花，那不用担心。",
@@ -229412,7 +229422,7 @@
   {
     "cn": "希望领主有空吧，不然就白跑一趟了。",
     "jp": "領主が時間を取ってくれるといいなぁ。\nここまで来て、無駄足になるのはイヤなのだ。",
-    "vi": "Mong là Lãnh Chúa sẽ dành thời gian tiếp tụi mị.\nCất công lặn lội tới tận đây rồi mà phải về tay không thì mị chẳng chịu đâu."
+    "vi": "Mong là Lãnh Chúa sẽ dành thời gian tiếp tụi mình.\nCất công lặn lội tới tận đây rồi mà phải về tay không thì mị chẳng chịu đâu."
   },
   {
     "cn": "首先…对啦，先看看疗养院吧。",
@@ -229452,7 +229462,7 @@
   {
     "cn": "哎救人重要，那狼尾巴小鬼不会怪我们的~",
     "jp": "まあまあ、いまは救助が最優先なのだ！\n狼しっぽ娘だって、あたしたちを責めたりしないはずだぞ。",
-    "vi": "Thôi nào thôi nào, lúc này cứu người mới là ưu tiên hàng đầu!\nNhỏ đuôi sói đó cũng chẳng trách tụi mị đâu mà."
+    "vi": "Thôi nào thôi nào, lúc này cứu người mới là ưu tiên hàng đầu!\nNhỏ đuôi sói đó cũng chẳng trách tụi mình đâu mà."
   },
   {
     "cn": "等回去了再好好和她道歉吧。",
@@ -230517,7 +230527,7 @@
   {
     "cn": "…是这个方向吗？我们总不至于转个圈就迷路了吧？",
     "jp": "……この方向で合ってるのか？もしかして、迷ってる？",
-    "vi": "...Đi hướng này đúng không đấy? Hay là tụi mị bị lạc rồi?"
+    "vi": "...Đi hướng này đúng không đấy? Hay là tụi mình bị lạc rồi?"
   },
   {
     "cn": "龙人干嘛要在建筑里放这么一个房间啊…看起来像是把山谷搬进来了一样。",
@@ -230757,7 +230767,7 @@
   {
     "cn": "把悬臂转到大门那边，咱们就能出去啦！",
     "jp": "アームを扉のほうに向ければ\nここから出られるのだ！",
-    "vi": "Chỉ cần xoay cánh tay cơ quan về phía cánh cửa\nlà tụi mị ra khỏi đây được rồi!"
+    "vi": "Chỉ cần xoay cánh tay cơ quan về phía cánh cửa\nlà tụi mình ra khỏi đây được rồi!"
   },
   {
     "cn": "等等！是不是有点不对劲？！",
@@ -233012,7 +233022,7 @@
   {
     "cn": "真的算是锻炼了社交能力了嘛…哎，算了吧，到最后还得靠我们——",
     "jp": "まあ、社交性が上がったのかは疑問が残るが……\nとにかく、こうなったらあたしたちがやるしか――",
-    "vi": "Chà, chuyện có dạn dĩ hơn hay không thì vẫn còn phải xem lại...\nDù sao thì đến nước này, tụi mị chỉ còn cách tự ra tay thôi--"
+    "vi": "Chà, chuyện có dạn dĩ hơn hay không thì vẫn còn phải xem lại...\nDù sao thì đến nước này, tụi mình chỉ còn cách tự ra tay thôi--"
   },
   {
     "cn": "诸位贵客。",
@@ -233162,7 +233172,7 @@
   {
     "cn": "欸？那，那我们岂不是要一直跟下去？！",
     "jp": "……回り続ける……って、それじゃ、あたしたちはずっと追いかけ続けないといけないのか！？",
-    "vi": "...Tiếp tục đi vòng quanh... thế chẳng lẽ tụi mị cứ phải chạy theo cô ấy mãi sao!?"
+    "vi": "...Tiếp tục đi vòng quanh... thế chẳng lẽ tụi mình cứ phải chạy theo cô ấy mãi sao!?"
   },
   {
     "cn": "唔…嗯！",
@@ -233292,7 +233302,7 @@
   {
     "cn": "说到底还是太闲了嘛，走吧，我们去宅邸里面看看吧～",
     "jp": "よーするに暇なのだ。さあ、屋敷のなかを見に行くぞ～",
-    "vi": "Nói tóm lại là rảnh rỗi sinh nông nổi cả. Nào, tụi mị vào xem bên trong dinh thự đi~"
+    "vi": "Nói tóm lại là rảnh rỗi sinh nông nổi cả. Nào, tụi mình vào xem bên trong dinh thự đi~"
   },
   {
     "cn": "我们这是要去哪？",
@@ -233467,7 +233477,7 @@
   {
     "cn": "担心的话就去看看吧，先打听打听灵异事件的情报！",
     "jp": "心配なら見に行ってみよう。でも、そのまえに心霊現象の情報を集めないと！",
-    "vi": "Lo thì tụi mị ghé xem thử đi. Nhưng trước đó phải thu thập thông tin về vụ hiện tượng tâm linh kia đã!"
+    "vi": "Lo thì tụi mình ghé xem thử đi. Nhưng trước đó phải thu thập thông tin về vụ hiện tượng tâm linh kia đã!"
   },
   {
     "cn": "嗯，能先平息事件的话，就不会有那么多人去宅邸探险了。",
@@ -250107,7 +250117,7 @@
   {
     "cn": "嗯，我去找找看。",
     "jp": "",
-    "vi": "Ừ, để đi tìm thử xem."
+    "vi": "Để tôi đi tìm thử xem."
   },
   {
     "cn": "原来是你们在跟着水滴的声音奏乐啊。",
@@ -251067,7 +251077,7 @@
   {
     "cn": "嗯，包在我身上。",
     "jp": "",
-    "vi": "Ừ, cứ giao cho tôi."
+    "vi": "Cứ giao cho tôi."
   },
   {
     "cn": "好漂亮，比今早送来的那一批状态还要好！",
@@ -251457,7 +251467,7 @@
   {
     "cn": "嗯，交给我试试吧。",
     "jp": "",
-    "vi": "Ừ, để tôi thử."
+    "vi": "Để tôi thử."
   },
   {
     "cn": "这张怎么样？还可以吧？",
@@ -252082,7 +252092,7 @@
   {
     "cn": "得在小暮鸮们遭遇不测前，给它们都救出来才行！",
     "jp": "ニャアホたちにもしものことが起きるまえに、\nみんな助け出さないと！",
-    "vi": "Trước khi đám Nyaho gặp chuyện gì bất trắc,\ntụi mị phải mau giải cứu hết chúng mới được!"
+    "vi": "Trước khi đám Nyaho gặp chuyện gì bất trắc,\nphải mau giải cứu hết chúng mới được!"
   },
   {
     "cn": "谢谢你们救了我的孩子们！",
@@ -252177,7 +252187,7 @@
   {
     "cn": "揍得太用力把平台抖震落了呢！嘿嘿沿着这个上去吧！",
     "jp": "やっつけすぎて、足場まで落としちゃったのだ！\nフフーン、これを伝って上に行こう！",
-    "vi": "Đánh hăng quá nên làm rơi cả bệ đứng xuống luôn rồi kìa!\nHừ hừ, tụi mị men theo lối này leo lên trên thôi!"
+    "vi": "Đánh hăng quá nên làm rơi cả bệ đứng xuống luôn rồi kìa!\nHừ hừ, tụi mình men theo lối này leo lên trên thôi!"
   },
   {
     "cn": "你就是幕后主使么？",
@@ -253227,7 +253237,7 @@
   {
     "cn": "我突然产生了一个很不妙的联想，说真的，我们该不会是被困在这里了吧！",
     "jp": "いま、とても嫌な想像をしてしまったんだが……\nやっぱり、あたしたちってここに閉じ込められてしまったんじゃないか！？",
-    "vi": "Mị vừa chợt nảy ra một suy nghĩ cực kỳ đáng sợ...\nChẳng lẽ tụi mị bị nhốt kẹt luôn ở đây rồi sao!?"
+    "vi": "Mị vừa chợt nảy ra một suy nghĩ cực kỳ đáng sợ...\nChẳng lẽ tụi mình bị nhốt kẹt luôn ở đây rồi sao!?"
   },
   {
     "cn": "啊！在那里！",
@@ -256432,7 +256442,7 @@
   {
     "cn": "",
     "jp": "うん。その黒衣の女のせいで、ルルカは目を覚まさないんだ……",
-    "vi": "Ừ. Chính vì người phụ nữ mặc áo choàng đen đó mà Luruka vẫn chưa tỉnh lại..."
+    "vi": "Đúng vậy. Chính vì người phụ nữ mặc áo choàng đen đó mà Luruka vẫn chưa tỉnh lại..."
   },
   {
     "cn": "",
@@ -265922,7 +265932,7 @@
   {
     "cn": "",
     "jp": "……んん？もうカルマーナの花まで来れたのか？\nなんだか、なんどもこれを見たような気がする……まるでこの谷をぐるぐる回っているような……",
-    "vi": "...Hửm? Đã tới chỗ hoa Kalmana rồi sao?\nCứ có cảm giác tụi mị thấy chỗ này mấy lần rồi... như đang đi lòng vòng mãi trong thung lũng vậy..."
+    "vi": "...Hửm? Đã tới chỗ hoa Kalmana rồi sao?\nCứ có cảm giác tụi mình thấy chỗ này mấy lần rồi... như đang đi lòng vòng mãi trong thung lũng vậy..."
   },
   {
     "cn": "啊！那个是！",
@@ -267372,7 +267382,7 @@
   {
     "cn": "嗯…这样应该很方便就能找到那家店了。婆婆您也可以安心了。",
     "jp": "うん……それならすぐお店が見つかりそうだ。ソフィアさん、安心してね。|うん……それならすぐお店が見つかりそうだね。ソフィアさん、安心してね。",
-    "vi": "Ừ... vậy thì chắc sẽ sớm tìm ra cửa tiệm đó thôi. Bà Sophia cứ yên tâm nhé.|Ừ... vậy thì chắc sẽ sớm tìm ra cửa tiệm đó thôi nhỉ. Bà Sophia cứ yên tâm nhé."
+    "vi": "Vậy thì chắc sẽ sớm tìm ra cửa tiệm đó thôi. Bà Sophia cứ yên tâm nhé.|Vậy thì chắc sẽ sớm tìm ra cửa tiệm đó thôi nhỉ. Bà Sophia cứ yên tâm nhé."
   },
   {
     "cn": "哈哈…好，那就辛苦你跑一趟了。",
@@ -267387,7 +267397,7 @@
   {
     "cn": "嗯，店铺是找到了，不过…",
     "jp": "うん、お店は見つかったんだけど……",
-    "vi": "Ừ, tìm ra cửa tiệm rồi, cơ mà..."
+    "vi": "Tìm ra cửa tiệm rồi, cơ mà..."
   },
   {
     "cn": "将刚刚发生的事情转述给索菲亚和狄莱塔…",
@@ -276322,7 +276332,7 @@
   {
     "cn": "…嗯。",
     "jp": "",
-    "vi": "...Ừ."
+    "vi": "...Ừm."
   },
   {
     "cn": "当——",
@@ -284822,7 +284832,7 @@
   {
     "cn": "嗯，是我。",
     "jp": "うん、そうだよ。",
-    "vi": "Ừ, đúng vậy."
+    "vi": "Đúng vậy."
   },
   {
     "cn": "她似乎是这么看我的。",
@@ -289415,8 +289425,13 @@
     "vi": "Lirika đấy à?\nLà {playerName} gọi em đến sao?"
   },
   {
-    "cn": "嗯，是的。",
+    "cn": "",
     "jp": "うん、そうだよ。",
+    "vi": "Đúng vậy."
+  },
+  {
+    "cn": "嗯，是的。",
+    "jp": "",
     "vi": "Ừ, đúng vậy."
   },
   {
@@ -289637,7 +289652,7 @@
   {
     "cn": "就是就是，咱看着的，可不会错！",
     "jp": "うんうん！オイラもちゃんと見てたよ。\nいい感じだった！",
-    "vi": "Ừ ừ! Em cũng đứng xem kỹ lắm.\nLàm ổn lắm đấy!"
+    "vi": "Đúng đấy! Em cũng đứng xem kỹ lắm.\nLàm ổn lắm đấy!"
   },
   {
     "cn": "那么接下来，就该认真学习弗利斯的烹饪之道啦。",
@@ -293452,7 +293467,7 @@
   {
     "cn": "嗯。阿比，想让你开心。",
     "jp": "うん。アビィ、せーりんしゃのこと、よろこばせたい。",
-    "vi": "Ừ. Abby muốn làm Tinh Lâm Giả vui."
+    "vi": "Abby muốn làm Tinh Lâm Giả vui."
   },
   {
     "cn": "这块石头，加了阿比的魔力，不会坏掉。",
@@ -293758,11 +293773,6 @@
     "cn": "",
     "jp": "うん、そうしようかな。",
     "vi": "Ừ, chắc vậy đấy."
-  },
-  {
-    "cn": "嗯，是的。",
-    "jp": "",
-    "vi": "Ừ, đúng vậy."
   },
   {
     "cn": "那我就接下这个委托好了。",
@@ -312255,7 +312265,7 @@
     "vi": "Vậy, tôi xin phép bắt đầu."
   },
   {
-    "cn": "…嗯。",
+    "cn": "",
     "jp": "……うん。",
     "vi": "...Ừ."
   },
@@ -312342,7 +312352,7 @@
   {
     "cn": "",
     "jp": "な、なにが起こったのだ？外がすごく騒がしいぞ……\nまさか、あたしたちのイカサマがバレたのか？",
-    "vi": "Ch-Chuyện gì xảy ra thế? Bên ngoài ồn ào quá...\nChẳng lẽ trò bịp của tụi mị bị lộ rồi sao?"
+    "vi": "Ch-Chuyện gì xảy ra thế? Bên ngoài ồn ào quá...\nChẳng lẽ trò bịp của tụi mình bị lộ rồi sao?"
   },
   {
     "cn": "星临者，什么情况，外面怎么这么吵？难道是我们作弊露馅了？",
@@ -312817,7 +312827,7 @@
   {
     "cn": "",
     "jp": "痕跡をはっきり残していったのだ。\n挑発してるのか！？",
-    "vi": "Nó cố tình để lại dấu vết rõ mồn một thế kia.\nĐang khiêu khích tụi mị à!?"
+    "vi": "Nó cố tình để lại dấu vết rõ mồn một thế kia.\nĐang khiêu khích tụi mình à!?"
   },
   {
     "cn": "还留下了很明显的怨念痕迹，这是在挑衅我们吗！",
@@ -319552,7 +319562,7 @@
   {
     "cn": "我一早出去转了转，该说不说，这个村子的兽人对你是真不错~这么好的地方都能直接给你。",
     "jp": "ちょっとあたりを飛んできたけど……この村の獣人はなかなかいいヤツなのだ。\nこんな家までくれちゃうし。",
-    "vi": "Mị vừa bay lượn một vòng quanh đây rồi... Thú Nhân ở ngôi làng này tốt bụng ghê đấy.\nCòn tặng cho tụi mị hẳn một căn nhà thế này nữa chứ."
+    "vi": "Mị vừa bay lượn một vòng quanh đây rồi... Thú Nhân ở ngôi làng này tốt bụng ghê đấy.\nCòn tặng cho cậu hẳn một căn nhà thế này nữa chứ."
   },
   {
     "cn": "这次外出估计又要花上一段时间了，不要忘记多带一些好吃的！",
@@ -323157,7 +323167,7 @@
   {
     "cn": "唔…知道了！",
     "jp": "あ、ああ……わかったよ、行ってくる。",
-    "vi": "À, ừ... tôi biết rồi, tôi đi ngay đây."
+    "vi": "À... tôi biết rồi, tôi đi ngay đây."
   },
   {
     "cn": "各位，感谢你们帮忙护送伤员！欢迎来到断风磐，这里是鹰神庇护下，我等翼人的荣耀之地。",
@@ -328081,7 +328091,7 @@
   },
   {
     "cn": "喔。",
-    "jp": "うん。",
+    "jp": "",
     "vi": "Ừ."
   },
   {
@@ -329427,7 +329437,7 @@
   {
     "cn": "没错是肉丸子，用凶兽肉做的。",
     "jp": "そう、凶獣の肉で作った団子だ。|そう、凶獣の肉で作った団子よ。",
-    "vi": "Ừ, viên thịt Hung Thú đấy.|Đúng, viên thịt Hung Thú đấy."
+    "vi": "Đúng, viên thịt Hung Thú đấy.|Đúng, viên thịt Hung Thú đấy."
   },
   {
     "cn": "凶！凶兽！这玩意能吃吗？",
@@ -330326,7 +330336,7 @@
   },
   {
     "cn": "接。",
-    "jp": "うん。",
+    "jp": "",
     "vi": "Ừ."
   },
   {
@@ -332272,7 +332282,7 @@
   {
     "cn": "嗯，我们先把米蒂找回来吧。",
     "jp": "うん、まずはミィティを探そう。",
-    "vi": "Ừ, trước tiên phải tìm Mitty đã."
+    "vi": "Trước tiên phải tìm Mitty đã."
   },
   {
     "cn": "耶空！小心！",
@@ -332557,7 +332567,7 @@
   {
     "cn": "我看看…到处都是啊。",
     "jp": "うん……あちこちベタベタしてるね。",
-    "vi": "Ừ... Chỗ nào cũng dính bết hết cả rồi."
+    "vi": "Để xem nào... Chỗ nào cũng dính bết hết cả rồi."
   },
   {
     "cn": "总之先处理翅膀上的…",
@@ -332617,7 +332627,7 @@
   {
     "cn": "这样啊，既然如此！",
     "jp": "ああ、それなら……",
-    "vi": "Ừ, nếu vậy thì..."
+    "vi": "Ra vậy, nếu thế thì..."
   },
   {
     "cn": "让我帮你吧？",
@@ -333052,7 +333062,7 @@
   {
     "cn": "嗯，我想她们一定会没事的。",
     "jp": "うん、きっと大丈夫だよ。",
-    "vi": "Ừ, chắc chắn sẽ ổn thôi mà."
+    "vi": "Chắc chắn sẽ ổn thôi mà."
   },
   {
     "cn": "呜…老爹…这只火花雀，它…它被它的家人们抛弃了吗？呜呜！",
@@ -336347,7 +336357,7 @@
   {
     "cn": "哼！很值得怀疑哦，该不会是好了伤疤忘了疼，下次再见面又要打我们的注意吧？",
     "jp": "ふーん！信じられないのだ。\nどーせ、喉元過ぎれば熱さを忘れるってやつだろう？\nつぎ会ったらまた狙ってくる！",
-    "vi": "Hứ! Không thể tin được đâu.\nThế nào cũng lại chứng nào tật nấy cho xem.\nLần sau gặp lại kiểu gì chúng cũng nhắm vào tụi mị nữa!"
+    "vi": "Hứ! Không thể tin được đâu.\nThế nào cũng lại chứng nào tật nấy cho xem.\nLần sau gặp lại kiểu gì chúng cũng nhắm vào tụi mình nữa!"
   },
   {
     "cn": "别等到下一次了，我现在就给它们两个脑瓜崩。",
@@ -338175,9 +338185,9 @@
     "vi": "Ngài Tinh Lâm Giả, chúng ta nên làm gì đây? Có tiến lên nữa không?"
   },
   {
-    "cn": "",
+    "cn": "嗯…",
     "jp": "うん……",
-    "vi": "Ừ..."
+    "vi": "Ừm..."
   },
   {
     "cn": "这是…平原上的苏亚化区域又开始恢复了！",
@@ -338672,7 +338682,7 @@
   {
     "cn": "嗯，但奇怪的是…我从璐璐卡的梦中，见到的却是百约之前的萨满夏露露。",
     "jp": "うん、だけど……ルルカの夢のはずなのに、\n百朔前のシャーマン、シャルルが出てきた。",
-    "vi": "Ừ, nhưng mà... rõ ràng là giấc mơ của Luruka,\nthế mà Tế Tư của trăm Kỳ trước, Charlulu, lại xuất hiện."
+    "vi": "Nhưng mà... rõ ràng là giấc mơ của Luruka,\nthế mà Tế Tư của trăm Kỳ trước, Charlulu, lại xuất hiện."
   },
   {
     "cn": "而且…<color=#fed196>那位夏露露居然与璐璐卡长得一模一样</color>，这究竟是怎么回事？",
@@ -342385,6 +342395,11 @@
     "vi": "Long Nhân...?"
   },
   {
+    "cn": "",
+    "jp": "うん……",
+    "vi": "Ừm..."
+  },
+  {
     "cn": "将夏露露村与灾陨者的过往告诉了西格莉德。",
     "jp": "シャルル村とルダリスとの過去をシークリッドに話した。",
     "vi": "Tinh Lâm Giả kể lại cho Sigrid nghe về quá khứ giữa làng Charlulu và Rudaris."
@@ -345587,7 +345602,7 @@
   {
     "cn": "刚刚我检查过它体内的卡拉玛，没有大碍，休息一下就好了。",
     "jp": "ええ。体内のカルマに異常はないわ。\nすこし休めば回復するはずよ。",
-    "vi": "Ừ. Nghiệp Lực trong cơ thể bé không có gì bất thường cả.\nNghỉ ngơi một chút là sẽ hồi phục thôi."
+    "vi": "Không sao đâu. Nghiệp Lực trong cơ thể bé không có gì bất thường cả.\nNghỉ ngơi một chút là sẽ hồi phục thôi."
   },
   {
     "cn": "可是…我能感觉到乌尔身上的<color=#fed196>狼神之力</color>消失了…",
@@ -360247,7 +360262,7 @@
   {
     "cn": "嗯，奥吉旅团是弗利斯本土的商贸组织，常年负责整个弗利斯的飞空艇运营工作，是历史悠久的家族商会。",
     "jp": "うん、オジー旅団はフリスの商業団体のひとつでね。\nフリス中の飛空船の運営を担ってるんだ。由緒正しい家族経営の商会だよ。",
-    "vi": "Ừ, Lữ Đoàn Ozzy là một trong những thương đoàn của Fleece,\nđảm nhận việc vận hành toàn bộ phi thuyền ở đây. Đó là một thương hội gia tộc lâu đời đấy."
+    "vi": "Lữ Đoàn Ozzy là một trong những thương đoàn của Fleece,\nđảm nhận việc vận hành toàn bộ phi thuyền ở đây. Đó là một thương hội gia tộc lâu đời đấy."
   },
   {
     "cn": "我们的业务除了飞空艇航运外还包含着飞空艇的研发与建造，虽然大部分是和罗吉亚帝国一同合作的业务。",
@@ -360902,7 +360917,7 @@
   {
     "cn": "等下！你是不是鬼迷心窍了！钱都给掉了我们怎么办！",
     "jp": "ちょっと待て！頭がおかしくなったのか！？\n有り金をぜんぶ渡しちゃったら、あたしたちはどうするのだ！",
-    "vi": "Dừng lại mau! Cậu mất trí rồi sao!?\nĐưa hết sạch tiền nong cho người ta rồi thì tụi mị sống bằng gì hả!"
+    "vi": "Dừng lại mau! Cậu mất trí rồi sao!?\nĐưa hết sạch tiền nong cho người ta rồi thì tụi mình sống bằng gì hả!"
   },
   {
     "cn": "你好，市政厅附近禁止佩戴武器，也不准私设摊位，请问你有弗利斯经商许可证吗？",
@@ -361117,7 +361132,7 @@
   {
     "cn": "那几个家伙！不是进城时遇到的赤蝎团吗！",
     "jp": "あいつら～！まえにも会った、赤蠍団の連中じゃないか！",
-    "vi": "Lũ kia~! Chẳng phải là đám Băng Bọ Cạp Đỏ tụi mị từng chạm mặt trước đây sao!"
+    "vi": "Lũ kia~! Chẳng phải là đám Băng Bọ Cạp Đỏ từng gặp lúc vào thành sao!"
   },
   {
     "cn": "有帕米被欺负了！",
@@ -362802,7 +362817,7 @@
   {
     "cn": "嗯，我称它为<color=#fed196>「夜明花香波」</color>，是刚才采集的夜明花蜜为原料，既能清洗身体，还能持久留香。",
     "jp": "うん。これは<color=#fed196>『ローブルアロマシャンプー』</color>。\nさっき採ったローブルの蜜を原料にしてるんだ。\nこれで体を洗えば、香りも長持ちするよ。|うん。これは<color=#fed196>『ローブルアロマシャンプー』</color>。\nさっき採ったローブルの蜜を原料にしてるの。\nこれで体を洗えば、香りも長持ちするよ。",
-    "vi": "Ừ. Đây là <color=#fed196>\"Dầu Gội Hương Roble\"</color>.\nTôi làm từ mật hoa Roble vừa mới thu thập lúc nãy đấy.\nTắm bằng thứ này thì hương thơm sẽ lưu lại rất lâu.|Ừm. Đây là <color=#fed196>\"Dầu Gội Hương Roble\"</color>.\nMình làm từ mật hoa Roble vừa mới thu thập lúc nãy đấy.\nTắm bằng thứ này thì hương thơm sẽ lưu lại rất lâu."
+    "vi": "Ừm. Đây là <color=#fed196>\"Dầu Gội Hương Roble\"</color>.\nTôi làm từ mật hoa Roble vừa mới thu thập lúc nãy đấy.\nTắm bằng thứ này thì hương thơm sẽ lưu lại rất lâu.|Ừm. Đây là <color=#fed196>\"Dầu Gội Hương Roble\"</color>.\nMình làm từ mật hoa Roble vừa mới thu thập lúc nãy đấy.\nTắm bằng thứ này thì hương thơm sẽ lưu lại rất lâu."
   },
   {
     "cn": "这样，洛伊莱就能随时随地闻到夜明花的香味了。",
@@ -362852,7 +362867,7 @@
   {
     "cn": "是的，可以吗？",
     "jp": "うん、どうかな？",
-    "vi": "Ừ, cô thấy sao?"
+    "vi": "Đúng vậy. Cô thấy sao?"
   },
   {
     "cn": "呵呵~末音，这次可是吃了一个大亏呢~",
@@ -364837,7 +364852,7 @@
   {
     "cn": "真奇怪…如果是这么浓烈的葡萄酒，之前参观飞空艇的时候不可能一点味道都没有…",
     "jp": "でも、おかしいぞ……\n樽のなかにこんなに度数の高いワインが入ってたなんて。\nまえに見学をしたときにまったく匂いがしなかったのだ……",
-    "vi": "Nhưng lạ thật đấy...\nTrong thùng lại chứa rượu vang nặng độ đến thế này sao.\nLúc trước tụi mị vào tham quan có ngửi thấy chút mùi nào đâu..."
+    "vi": "Nhưng lạ thật đấy...\nTrong thùng lại chứa rượu vang nặng độ đến thế này sao.\nLúc trước vào tham quan có ngửi thấy chút mùi nào đâu..."
   },
   {
     "cn": "我已经看穿真相了——！",
@@ -365292,7 +365307,7 @@
   {
     "cn": "是的，自从那起恶性事件之后，伊欧利安在弗利斯居民心中的形象就一落千丈。",
     "jp": "うん。あのひどい事件があってから、\nアイオリアンはフリスの住民たちにも、すっかり悪者みたいに\n扱われるようになっちゃった。",
-    "vi": "Ừ. Sau biến cố kinh hoàng đó,\nAeolian trong mắt cư dân Fleece đã hoàn toàn trở thành kẻ xấu."
+    "vi": "Đúng vậy. Sau biến cố kinh hoàng đó,\nAeolian trong mắt cư dân Fleece đã hoàn toàn trở thành kẻ xấu."
   },
   {
     "cn": "因为伊欧利安的一次失控，整个弗利斯至今都在偿还当年的代价，所以这里的居民对它并没有太多好感…",
@@ -365782,7 +365797,7 @@
   {
     "cn": "真是的！那个固执的老太太！居然就这样把我们赶了出来！",
     "jp": "もう！頑固ばばめ！\nこんなふうに追い出すなんて！",
-    "vi": "Thật tình! Cái bà già cứng đầu đó!\nLại nỡ đuổi tụi mị ra ngoài kiểu này cơ chứ!"
+    "vi": "Thật tình! Cái bà già cứng đầu đó!\nLại nỡ đuổi tụi mình ra ngoài kiểu này cơ chứ!"
   },
   {
     "cn": "城里的居民也是！伊欧利安不应该是倍受众人爱戴的弗利斯守护者么？怎么能这样对它？",
@@ -375057,7 +375072,7 @@
   {
     "cn": "卡塔露做的是好事，一两句说不清啦，还是把来龙去脉跟栗栗花讲清楚吧。",
     "jp": "いまの説明じゃ、カタルがしたことがぜんぜん伝わらないのだ。\n最初から順を追ってちゃんとリリカに話すのだ。",
-    "vi": "Nói thế thì Lirika làm sao hiểu nổi Katalua đã làm gì.\nĐể tụi mị kể lại rõ ràng từ đầu đến cuối cho cậu ấy nghe đã."
+    "vi": "Nói thế thì Lirika làm sao hiểu nổi Katalua đã làm gì.\nPhải kể lại rõ ràng từ đầu đến cuối cho cậu ấy nghe đã."
   },
   {
     "cn": "把事情的前因后果都讲述给了栗——",
@@ -378687,7 +378702,7 @@
   {
     "cn": "呜…我们明明是来帮忙的，为什么要遭这种罪啊！",
     "jp": "うぅ……どうしてこんな目に遭うのだ！\nあたしたちは手助けに来たはずなのにぃ！",
-    "vi": "Huhu... Sao tụi mị lại phải chịu cảnh này cơ chứ!\nRõ ràng tụi mị đến để giúp đỡ mà!"
+    "vi": "Huhu... Sao tụi mình lại phải chịu cảnh này cơ chứ!\nRõ ràng tụi mình đến để giúp đỡ mà!"
   },
   {
     "cn": "兰香子呢？",
@@ -378792,7 +378807,7 @@
   {
     "cn": "现在这里除了我们哪还有别的「其他人」了啊！",
     "jp": "なにを言ってるのだ！\nいまここに、あたしたち以外に『ほかのひと』なんていないのだ！",
-    "vi": "Cậu nói cái gì thế!\nGiờ ở đây ngoài tụi mị ra thì còn \"người khác\" nào nữa đâu!"
+    "vi": "Cậu nói cái gì thế!\nGiờ ở đây ngoài tụi mình ra thì còn \"người khác\" nào nữa đâu!"
   },
   {
     "cn": "没办法了，现在先跟着姬瑟贝露，调查的事情先放一放！",
@@ -378923,11 +378938,6 @@
     "cn": "…派派糖？",
     "jp": "……ペペアメ、だけですか？",
     "vi": "...Chỉ có kẹo Pepe thôi sao?"
-  },
-  {
-    "cn": "",
-    "jp": "ああ……",
-    "vi": "Ừ..."
   },
   {
     "cn": "露米，你怎么了？",
@@ -380607,7 +380617,7 @@
   {
     "cn": "像这样飞一飞就要停下来看一会弗利斯，根本快不起来嘛，难怪被我们追上了。",
     "jp": "すこし飛んでは立ち止まって、またフリスを振り返って……\nあんな調子じゃ全然進まないのも当然だな。\nどうりであたしたちがアマルテイアに追いつけたわけだ。",
-    "vi": "Cứ bay được một đoạn lại dừng lại, rồi lại ngoảnh đầu nhìn Fleece...\nCứ kiểu đó thì chẳng đi được bao xa cũng phải thôi.\nThảo nào tụi mị mới đuổi kịp được Amalthea."
+    "vi": "Cứ bay được một đoạn lại dừng lại, rồi lại ngoảnh đầu nhìn Fleece...\nCứ kiểu đó thì chẳng đi được bao xa cũng phải thôi.\nThảo nào tụi mình mới đuổi kịp được Amalthea."
   },
   {
     "cn": "它是想离开弗利斯吗？",
@@ -381207,7 +381217,7 @@
   {
     "cn": "让我试试。",
     "jp": "そうだね……やってみるよ。",
-    "vi": "Ừ... để em thử xem."
+    "vi": "Vâng... để em thử xem."
   },
   {
     "cn": "太好了！这里的生命气息在恢复，周围的植物也开始重新焕发生机了！",
@@ -426646,8 +426656,8 @@
   },
   {
     "cn": "我知错了…",
-    "jp": "ああ……",
-    "vi": "Ừ..."
+    "jp": "",
+    "vi": "Biết lỗi rồi..."
   },
   {
     "cn": "哼！下次还敢不敢了！",
@@ -426657,7 +426667,7 @@
   {
     "cn": "不敢了。",
     "jp": "ああ、もちろんだ！",
-    "vi": "Ừ, tất nhiên rồi!"
+    "vi": "Không dám nữa đâu!"
   },
   {
     "cn": "嗯？什么声音？",
