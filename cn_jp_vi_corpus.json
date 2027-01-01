@@ -87,7 +87,7 @@
   {
     "cn": "【碧空之下】普通攻击第三击造成范围火焰伤害点燃击中目普通攻击第三击造成范围火焰伤害点燃击中目标每秒造成攻击力30%伤害。普通攻击第三造成范围火焰伤害点燃击中目普通攻击第三击造成范围火焰伤害点燃击中目标每秒造成攻击力30%伤害。",
     "jp": "【碧き空の下で】通常攻撃の3段目で範囲火炎ダメージを与え、命中したターゲットに燃焼効果を付与し、1秒ごとに攻撃力の30%のダメージを与える。",
-    "vi": "[Dưới Bầu Trời Xanh Thẳm] Đòn thứ 3 của Đánh Thường gây sát thương Hỏa diện rộng, gắn hiệu ứng Thiêu Đốt lên mục tiêu trúng đòn, mỗi giây gây sát thương bằng 30% Tấn Công."
+    "vi": "[Dưới Bầu Trời Xanh Biếc] Đòn thứ 3 của Đánh Thường gây sát thương Hỏa diện rộng, gắn hiệu ứng Thiêu Đốt lên mục tiêu trúng đòn, mỗi giây gây sát thương bằng 30% Tấn Công."
   },
   {
     "cn": "",
@@ -4617,7 +4617,7 @@
   {
     "cn": "",
     "jp": "jp注意！其中包括<color=#FF7E6D>高等级星结灵</color>,是否确认放生如下宠物？",
-    "vi": "Chú ý! Trong số này có <color=#FF7E6D>Tinh Kết Linh cấp cao</color>, bạn có chắc muốn thả các thú cưng sau không?"
+    "vi": "Chú ý! Trong số này có <color=#FF7E6D>Tinh Thệ Linh cấp cao</color>, bạn có chắc muốn thả các thú cưng sau không?"
   },
   {
     "cn": "累计两次不出UP第三次必定出UP，更换或取消凝近后，将会清除已出非UP次数。切记切记",
@@ -6292,7 +6292,7 @@
   {
     "cn": "您已完成当前全部主线任务",
     "jp": "現在のメインストーリークエストをすべて完了しました。",
-    "vi": "Đã hoàn thành tất cả nhiệm vụ cốt truyện chính hiện tại."
+    "vi": "Đã hoàn thành tất cả nhiệm vụ chính tuyến hiện tại."
   },
   {
     "cn": "角色重置",
@@ -21237,7 +21237,7 @@
   {
     "cn": "河狸仔/焰哞哞/小芽狐进化至成长期",
     "jp": "ビリバー/モーモ/リーフォが成長期に進化する",
-    "vi": "Tiến hóa Beaver/Flamoo/Leafo lên giai đoạn Trưởng Thành"
+    "vi": "Tiến hóa Beaver/Flamoo/Leafox lên giai đoạn Trưởng Thành"
   },
   {
     "cn": "一起继续成长吧",
@@ -23542,7 +23542,7 @@
   {
     "cn": "累计10关主线委托达到3星",
     "jp": "メインストーリー依頼の10ステージで★3を獲得する",
-    "vi": "Đạt 3★ ở 10 ải Ủy Thác Cốt Truyện Chính"
+    "vi": "Đạt 3★ ở 10 ải Ủy Thác Chính Tuyến"
   },
   {
     "cn": "星辉满途·二",
@@ -23552,7 +23552,7 @@
   {
     "cn": "累计30关主线委托达到3星",
     "jp": "メインストーリー依頼の30ステージで★3を獲得する",
-    "vi": "Đạt 3★ ở 30 ải Ủy Thác Cốt Truyện Chính"
+    "vi": "Đạt 3★ ở 30 ải Ủy Thác Chính Tuyến"
   },
   {
     "cn": "在哪都如此闪耀",
@@ -25062,7 +25062,7 @@
   {
     "cn": "闪耀群星",
     "jp": "満天の星絆",
-    "vi": "Bầu Trời Tinh Kết"
+    "vi": "Bầu Trời Tinh Thệ"
   },
   {
     "cn": "星海无垢",
@@ -25072,7 +25072,7 @@
   {
     "cn": "星结之缘",
     "jp": "星絆の縁",
-    "vi": "Nhân Duyên Tinh Kết"
+    "vi": "Nhân Duyên Tinh Thệ"
   },
   {
     "cn": "星缘奇遇",
@@ -25942,7 +25942,7 @@
   {
     "cn": "日常活跃度达到100",
     "jp": "デイリー活躍度が100に到達する",
-    "vi": "Đạt 100 điểm năng động hàng ngày"
+    "vi": "Đạt 100 điểm năng động hằng ngày"
   },
   {
     "cn": "周常活跃度达到100",
@@ -25957,17 +25957,17 @@
   {
     "cn": "完成5次日常委托-武备获取",
     "jp": "デイリー依頼-装備品の獲得を5回完了する",
-    "vi": "Hoàn thành Ủy Thác Hàng Ngày - Nhận Trang Bị 5 lần"
+    "vi": "Hoàn thành Ủy Thác Hằng Ngày - Nhận Trang Bị 5 lần"
   },
   {
     "cn": "完成5次日常委托-基础材料",
     "jp": "デイリー依頼-基本素材を5回完了する",
-    "vi": "Hoàn thành Ủy Thác Hàng Ngày - Nguyên Liệu Cơ Bản 5 lần"
+    "vi": "Hoàn thành Ủy Thác Hằng Ngày - Nguyên Liệu Cơ Bản 5 lần"
   },
   {
     "cn": "完成5次主线委托",
     "jp": "メインストーリー依頼を5回完了する",
-    "vi": "Hoàn thành Ủy Thác Cốt Truyện Chính 5 lần"
+    "vi": "Hoàn thành Ủy Thác Chính Tuyến 5 lần"
   },
   {
     "cn": "在家园中打造5件装备",
@@ -25992,7 +25992,7 @@
   {
     "cn": "",
     "jp": "メインストーリークエスト「森と霧のガーデン」をクリアする",
-    "vi": "Hoàn thành Nhiệm Vụ Cốt Truyện Chính \"Khu Vườn Giữa Rừng Sương\""
+    "vi": "Hoàn thành Nhiệm Vụ Chính Tuyến \"Khu Vườn Giữa Rừng Sương\""
   },
   {
     "cn": "完成主线任务「森与雾之庭」",
@@ -26002,7 +26002,7 @@
   {
     "cn": "",
     "jp": "メインストーリークエスト「あなたに星の輝きを」をクリアする",
-    "vi": "Hoàn thành Nhiệm Vụ Cốt Truyện Chính \"Trao Người Ánh Sao Lấp Lánh\""
+    "vi": "Hoàn thành Nhiệm Vụ Chính Tuyến \"Trao Người Ánh Sao Lấp Lánh\""
   },
   {
     "cn": "完成主线任务「予你星光」",
@@ -26012,7 +26012,7 @@
   {
     "cn": "",
     "jp": "メインストーリークエスト「亡霊はここに沈む」をクリアする",
-    "vi": "Hoàn thành Nhiệm Vụ Cốt Truyện Chính \"Vong Linh Chìm Nơi Đây\""
+    "vi": "Hoàn thành Nhiệm Vụ Chính Tuyến \"Vong Linh Chìm Nơi Đây\""
   },
   {
     "cn": "完成主线任务「鬼魂沉没于此」",
@@ -33797,7 +33797,7 @@
   {
     "cn": "主线任务获得",
     "jp": "メインクエストで獲得",
-    "vi": "Nhận qua Nhiệm Vụ Chính"
+    "vi": "Nhận qua Nhiệm Vụ Chính Tuyến"
   },
   {
     "cn": "末音·聆剑之心·哈库茵",
@@ -33902,7 +33902,7 @@
   {
     "cn": "来自幽岐岛的妖怪商团抵达弗利斯，千代期待已久的挑战终于近在眼前。",
     "jp": "幽岐島から来た妖ノ商がフリスに到着した。千代が待ち望んでいた挑戦がようやく目前に。",
-    "vi": "Thương Nhân Yêu Quái đến từ Đảo Yuuki đã tới Fleece. Thử thách mà Chiyo hằng mong đợi cuối cùng cũng đã ở ngay trước mắt."
+    "vi": "Thương Nhân Yêu Quái đến từ Đảo U Kỳ đã tới Fleece. Thử thách mà Chiyo hằng mong đợi cuối cùng cũng đã ở ngay trước mắt."
   },
   {
     "cn": "源千代牵绊10级解锁",
@@ -35657,7 +35657,7 @@
   {
     "cn": "我是来自幽岐岛的源千代——现在，不过是一介浪人而已。嗯？兴趣爱好？自我介绍也包括这一项吗…那样的话，泡茶或者插花吧，会让人感觉心情很放松呢。",
     "jp": "幽岐島から参りました、源千代と申します。\nいまは一介の浪人に過ぎません。\n\nはい？趣味も教えてほしい……ですか？\nわかりました。\nそうですね……茶道や華道が好きです。\n心が落ち着くので。",
-    "vi": "Tôi đến từ đảo Yuuki, tên là Minamoto Chiyo.\nHiện tại tôi chỉ là một lãng nhân bình thường.\n\nVâng? Cậu muốn biết cả sở thích của tôi sao?\nTôi hiểu rồi.\nĐể xem... tôi thích trà đạo và hoa đạo. Chúng giúp tâm trí tôi tĩnh lặng."
+    "vi": "Tôi đến từ đảo U Kỳ, tên là Minamoto Chiyo.\nHiện tại tôi chỉ là một lãng nhân bình thường.\n\nVâng? Cậu muốn biết cả sở thích của tôi sao?\nTôi hiểu rồi.\nĐể xem... tôi thích trà đạo và hoa đạo. Chúng giúp tâm trí tôi tĩnh lặng."
   },
   {
     "cn": "冷静的思考，便是我的制胜王道。",
@@ -35682,7 +35682,7 @@
   {
     "cn": "身为幽岐岛名门源家之女，除了战斗的技巧外，还要从小接受关于礼仪和数字计算的教育。前者有助于塑造自己的内心，后者则能让我更加理性地认知这个世界。小时候沉浸于学习之中的状态，至今依然让我感到无比怀念。",
     "jp": "私は幽岐島の名家、源の娘として幼いころから戦闘の技術だけでなく、礼儀や算術といった教育も受けてきました。\n\n礼儀は心を磨く助けとなり、算術は世界を理性的に認識させてくれます。\nあの勉強漬けだった日々も、いまでは懐かしく感じますね。",
-    "vi": "Là con gái của nhà Minamoto danh giá trên đảo Yuuki, từ nhỏ tôi không chỉ được rèn luyện võ nghệ mà còn học cả lễ nghi lẫn toán học.\n\nLễ nghi giúp tôi mài giũa tâm hồn, còn toán học giúp tôi nhìn nhận thế giới một cách lý trí.\nNhững ngày tháng vùi đầu vào học hành ấy, giờ nghĩ lại thấy thật hoài niệm."
+    "vi": "Là con gái của nhà Minamoto danh giá trên đảo U Kỳ, từ nhỏ tôi không chỉ được rèn luyện võ nghệ mà còn học cả lễ nghi lẫn toán học.\n\nLễ nghi giúp tôi mài giũa tâm hồn, còn toán học giúp tôi nhìn nhận thế giới một cách lý trí.\nNhững ngày tháng vùi đầu vào học hành ấy, giờ nghĩ lại thấy thật hoài niệm."
   },
   {
     "cn": "「带着某种不确定的目的，踏上未知的旅行」，在这一点上我们是相似的。我相信即便同伴不在身边，那个人也能靠自己解决遇到的困难…所以我不免会对那个人产生处境相同的亲近之感。希望我们的旅途都能一切顺利。",
@@ -50280,8 +50280,13 @@
     "vi": "Mỗi khi suy nghĩ về bước đi tiếp theo, gương mặt của người đó lại hiện lên trong tâm trí tôi.\nPhải chăng là vì tôi đã cùng họ trải qua biết bao chuyện? Nhờ có Tinh Lâm Giả, những điều tôi muốn thử sức đã tăng lên rất nhiều.\n\nKhẽ cười... thật là một người kỳ lạ và tuyệt vời.\nNgay cả một Quỷ Nhân như tôi cũng có chút ghen tị đấy."
   },
   {
-    "cn": "因为这把刀的关系，大多数生物都会对我产生警惕。那是出于本能，我可以理解，但还是有些惋惜。",
+    "cn": "",
     "jp": "この妖刀の影響で、ほとんどの生きものが私を警戒するようになってしまいました。\n本能的なもの……なので仕方のないことですが、すこし残念に思います。",
+    "vi": "Vì ảnh hưởng của thanh Yêu Đao này mà hầu hết sinh vật đều trở nên cảnh giác với tôi.\nĐó là bản năng... nên đành chịu thôi, nhưng tôi vẫn thấy hơi tiếc."
+  },
+  {
+    "cn": "因为这把刀的关系，大多数生物都会对我产生警惕。那是出于本能，我可以理解，但还是有些惋惜。",
+    "jp": "",
     "vi": "Vì ảnh hưởng của thanh yêu đao này mà hầu hết sinh vật đều trở nên cảnh giác với tôi.\nĐó là bản năng... nên đành chịu thôi, nhưng tôi vẫn thấy hơi tiếc."
   },
   {
@@ -53982,7 +53987,7 @@
   {
     "cn": "桃兔绮乐",
     "jp": "桃色うさぎの宴",
-    "vi": "Yến Yến Yến Yến Yến Tiệc Thỏ Hồng"
+    "vi": "Yến Tiệc Thỏ Hồng"
   },
   {
     "cn": "春归觅处",
@@ -54152,17 +54157,17 @@
   {
     "cn": "完成主线委托「{0} {1}」后解锁",
     "jp": "メインストーリー依頼「{0} {1}」を完了すると解放",
-    "vi": "Mở khóa sau khi hoàn thành ủy thác cốt truyện chính \"{0} {1}\""
+    "vi": "Mở khóa sau khi hoàn thành ủy thác chính tuyến \"{0} {1}\""
   },
   {
     "cn": "完成全部主线委托任务后解锁",
     "jp": "すべてのメインストーリークエストをクリアすると解放されます",
-    "vi": "Mở khóa sau khi hoàn thành tất cả nhiệm vụ cốt truyện chính"
+    "vi": "Mở khóa sau khi hoàn thành tất cả nhiệm vụ chính tuyến"
   },
   {
     "cn": "收集主线委托{index}星级后解锁",
     "jp": "メインストーリー依頼で★{index}を獲得すると解放されます",
-    "vi": "Mở khóa sau khi đạt ★{index} trong ủy thác cốt truyện chính"
+    "vi": "Mở khóa sau khi đạt ★{index} trong ủy thác chính tuyến"
   },
   {
     "cn": "在60秒内获得奇波对决的胜利",
@@ -56632,27 +56637,27 @@
   {
     "cn": "日常委托-结晶萃取Ⅰ",
     "jp": "デイリー依頼-結晶抽出Ⅰ",
-    "vi": "Ủy Thác Hàng Ngày - Chiết Xuất Tinh Thể I"
+    "vi": "Ủy Thác Hằng Ngày - Chiết Xuất Tinh Thể I"
   },
   {
     "cn": "日常委托-结晶萃取Ⅱ",
     "jp": "デイリー依頼-結晶抽出Ⅱ",
-    "vi": "Ủy Thác Hàng Ngày - Chiết Xuất Tinh Thể II"
+    "vi": "Ủy Thác Hằng Ngày - Chiết Xuất Tinh Thể II"
   },
   {
     "cn": "日常委托-结晶萃取Ⅲ",
     "jp": "デイリー依頼-結晶抽出Ⅲ",
-    "vi": "Ủy Thác Hàng Ngày - Chiết Xuất Tinh Thể III"
+    "vi": "Ủy Thác Hằng Ngày - Chiết Xuất Tinh Thể III"
   },
   {
     "cn": "日常委托-结晶萃取Ⅳ",
     "jp": "デイリー依頼-結晶抽出Ⅳ",
-    "vi": "Ủy Thác Hàng Ngày - Chiết Xuất Tinh Thể IV"
+    "vi": "Ủy Thác Hằng Ngày - Chiết Xuất Tinh Thể IV"
   },
   {
     "cn": "日常委托-结晶萃取Ⅴ",
     "jp": "デイリー依頼-結晶抽出Ⅴ",
-    "vi": "Ủy Thác Hàng Ngày - Chiết Xuất Tinh Thể V"
+    "vi": "Ủy Thác Hằng Ngày - Chiết Xuất Tinh Thể V"
   },
   {
     "cn": "胧夜弥纱",
@@ -56692,7 +56697,7 @@
   {
     "cn": "将月色织作轻衣，将思绪裁作罗裙。\n夜露如星，小玉将珍藏的缘收入这一袭温柔，只邀心上人共度月下长梦。",
     "jp": "月の光を織り上げて薄衣とし、想いを紡いで薄絹のスカートとする。\n夜露は星のごとく。大切にしている縁を、小玉はこの優しき衣に込め、ただ想うひとをいざなう。そして、月下の長い夢をともに過ごす。",
-    "vi": "Dệt ánh trăng thành áo mỏng, xe nỗi nhớ thành váy lụa mềm.\nSương đêm lấp lánh tựa muôn sao. Tiểu Ngọc gửi gắm mối duyên trân quý vào tấm áo dịu dàng này, chỉ để dẫn lối người trong lòng, cùng nhau đắm chìm trong giấc mộng dài dưới ánh trăng."
+    "vi": "Dệt ánh trăng thành áo mỏng, xe nỗi nhớ thành váy lụa mềm.\nSương đêm lấp lánh tựa muôn sao. Xiaoyu gửi gắm mối duyên trân quý vào tấm áo dịu dàng này, chỉ để dẫn lối người trong lòng, cùng nhau đắm chìm trong giấc mộng dài dưới ánh trăng."
   },
   {
     "cn": "呼呼竹梦",
@@ -56747,7 +56752,7 @@
   {
     "cn": "日常委托-结晶萃取Ⅵ",
     "jp": "デイリー依頼-結晶抽出Ⅵ",
-    "vi": "Ủy Thác Hàng Ngày - Chiết Xuất Tinh Thể VI"
+    "vi": "Ủy Thác Hằng Ngày - Chiết Xuất Tinh Thể VI"
   },
   {
     "cn": "纯澈的星脉结晶",
@@ -57282,7 +57287,7 @@
   {
     "cn": "可以根据星临者选择的焰哞哞、河狸仔、小芽狐，获得对应奇波的回响道具。",
     "jp": "星臨者が選んだモーモ、ビリバー、リーフォに応じて、対応するキボの共鳴アイテムを獲得できる。",
-    "vi": "Tùy theo Flamoo, Beaver hay Leafo mà Tinh Lâm Giả đã chọn, có thể nhận được vật phẩm Cộng Hưởng Kibo tương ứng."
+    "vi": "Tùy theo Flamoo, Beaver hay Leafox mà Tinh Lâm Giả đã chọn, có thể nhận được vật phẩm Cộng Hưởng Kibo tương ứng."
   },
   {
     "cn": "惊雷锐冠",
@@ -58267,12 +58272,12 @@
   {
     "cn": "日常的馈赠（家园）",
     "jp": "デイリーギフト（農園）",
-    "vi": "Quà Hàng Ngày (Nông Trại)"
+    "vi": "Quà Hằng Ngày (Nông Trại)"
   },
   {
     "cn": "完成每日随机任务可以获得，可随机获得若干家园用材料。",
     "jp": "デイリーランダムクエストを完了すると獲得できる。ランダムで農園用の素材をいくつか入手できる。",
-    "vi": "Nhận được khi hoàn thành Nhiệm Vụ Ngẫu Nhiên Hàng Ngày. Nhận ngẫu nhiên một số nguyên liệu dùng cho Nông Trại."
+    "vi": "Nhận được khi hoàn thành Nhiệm Vụ Ngẫu Nhiên Hằng Ngày. Nhận ngẫu nhiên một số nguyên liệu dùng cho Nông Trại."
   },
   {
     "cn": "装着各种有用材料的袋子，是对勤劳勇敢者的最佳馈赠。",
@@ -58282,7 +58287,7 @@
   {
     "cn": "每日惊喜盒子",
     "jp": "デイリーサプライズボックス",
-    "vi": "Hộp Bất Ngờ Hàng Ngày"
+    "vi": "Hộp Bất Ngờ Hằng Ngày"
   },
   {
     "cn": "可随机获得以下道具其中之一：「尤尼」*1000、「初级星赐启辉礼盒」*1、「清莹的星脉结晶」*1",
@@ -63102,12 +63107,12 @@
   {
     "cn": "主线委托第一章 1-5",
     "jp": "メインストーリー依頼第一章 1-5",
-    "vi": "Ủy Thác Cốt Truyện Chính Chương 1 (1-5)"
+    "vi": "Ủy Thác Chính Tuyến Chương 1 (1-5)"
   },
   {
     "cn": "主线委托第一章 1-8",
     "jp": "メインストーリー依頼第一章 1-8",
-    "vi": "Ủy Thác Cốt Truyện Chính Chương 1 (1-8)"
+    "vi": "Ủy Thác Chính Tuyến Chương 1 (1-8)"
   },
   {
     "cn": "新芽山谷地区探索获得",
@@ -63142,7 +63147,7 @@
   {
     "cn": "主线委托第一章 1-1",
     "jp": "メインストーリー依頼第一章 1-1",
-    "vi": "Ủy Thác Cốt Truyện Chính Chương 1 (1-1)"
+    "vi": "Ủy Thác Chính Tuyến Chương 1 (1-1)"
   },
   {
     "cn": "剪空之羽·荧",
@@ -63162,7 +63167,7 @@
   {
     "cn": "主线委托第一章 1-6",
     "jp": "メインストーリー依頼第一章 1-6",
-    "vi": "Ủy Thác Cốt Truyện Chính Chương 1 (1-6)"
+    "vi": "Ủy Thác Chính Tuyến Chương 1 (1-6)"
   },
   {
     "cn": "天光的凝华·荧",
@@ -63182,12 +63187,12 @@
   {
     "cn": "主线委托第一章 1-2",
     "jp": "メインストーリー依頼第一章 1-2",
-    "vi": "Ủy Thác Cốt Truyện Chính Chương 1 (1-2)"
+    "vi": "Ủy Thác Chính Tuyến Chương 1 (1-2)"
   },
   {
     "cn": "主线委托第一章 1-4",
     "jp": "メインストーリー依頼第一章 1-4",
-    "vi": "Ủy Thác Cốt Truyện Chính Chương 1 (1-4)"
+    "vi": "Ủy Thác Chính Tuyến Chương 1 (1-4)"
   },
   {
     "cn": "狼神之影·荧",
@@ -63207,7 +63212,7 @@
   {
     "cn": "主线委托第一章 1-7",
     "jp": "メインストーリー依頼第一章 1-7",
-    "vi": "Ủy Thác Cốt Truyện Chính Chương 1 (1-7)"
+    "vi": "Ủy Thác Chính Tuyến Chương 1 (1-7)"
   },
   {
     "cn": "潮水的回声·荧",
@@ -63227,7 +63232,7 @@
   {
     "cn": "主线委托第一章 1-3",
     "jp": "メインストーリー依頼第一章 1-3",
-    "vi": "Ủy Thác Cốt Truyện Chính Chương 1 (1-3)"
+    "vi": "Ủy Thác Chính Tuyến Chương 1 (1-3)"
   },
   {
     "cn": "披荆斩棘·荧",
@@ -63257,12 +63262,12 @@
   {
     "cn": "主线委托第二章 2-1",
     "jp": "メインストーリー依頼第二章 2-1",
-    "vi": "Ủy Thác Cốt Truyện Chính Chương 2 (2-1)"
+    "vi": "Ủy Thác Chính Tuyến Chương 2 (2-1)"
   },
   {
     "cn": "主线委托第二章 2-5",
     "jp": "メインストーリー依頼第二章 2-5",
-    "vi": "Ủy Thác Cốt Truyện Chính Chương 2 (2-5)"
+    "vi": "Ủy Thác Chính Tuyến Chương 2 (2-5)"
   },
   {
     "cn": "星赐合成",
@@ -63282,7 +63287,7 @@
   {
     "cn": "主线委托第二章 2-6",
     "jp": "メインストーリー依頼第二章 2-6",
-    "vi": "Ủy Thác Cốt Truyện Chính Chương 2 (2-6)"
+    "vi": "Ủy Thác Chính Tuyến Chương 2 (2-6)"
   },
   {
     "cn": "天光的凝华·烁",
@@ -63297,7 +63302,7 @@
   {
     "cn": "主线委托第二章 2-2",
     "jp": "メインストーリー依頼第二章 2-2",
-    "vi": "Ủy Thác Cốt Truyện Chính Chương 2 (2-2)"
+    "vi": "Ủy Thác Chính Tuyến Chương 2 (2-2)"
   },
   {
     "cn": "狼神之影·烁",
@@ -63322,7 +63327,7 @@
   {
     "cn": "主线委托第二章 2-3",
     "jp": "メインストーリー依頼第二章 2-3",
-    "vi": "Ủy Thác Cốt Truyện Chính Chương 2 (2-3)"
+    "vi": "Ủy Thác Chính Tuyến Chương 2 (2-3)"
   },
   {
     "cn": "披荆斩棘·烁",
@@ -63337,7 +63342,7 @@
   {
     "cn": "主线委托第二章 2-7",
     "jp": "メインストーリー依頼第二章 2-7",
-    "vi": "Ủy Thác Cốt Truyện Chính Chương 2 (2-7)"
+    "vi": "Ủy Thác Chính Tuyến Chương 2 (2-7)"
   },
   {
     "cn": "金穂满盈·烁",
@@ -63357,7 +63362,7 @@
   {
     "cn": "主线委托第二章 2-4",
     "jp": "メインストーリー依頼第二章 2-4",
-    "vi": "Ủy Thác Cốt Truyện Chính Chương 2 (2-4)"
+    "vi": "Ủy Thác Chính Tuyến Chương 2 (2-4)"
   },
   {
     "cn": "风语岚歌·烁",
@@ -63882,7 +63887,7 @@
   {
     "cn": "主线委托第三章 3-1",
     "jp": "メインストーリー依頼第三章 3-1",
-    "vi": "Ủy Thác Cốt Truyện Chính Chương 3 (3-1)"
+    "vi": "Ủy Thác Chính Tuyến Chương 3 (3-1)"
   },
   {
     "cn": "风语岚歌·耀",
@@ -63897,7 +63902,7 @@
   {
     "cn": "主线委托第三章 3-2",
     "jp": "メインストーリー依頼第三章 3-2",
-    "vi": "Ủy Thác Cốt Truyện Chính Chương 3 (3-2)"
+    "vi": "Ủy Thác Chính Tuyến Chương 3 (3-2)"
   },
   {
     "cn": "花之冠冕·耀",
@@ -63912,7 +63917,7 @@
   {
     "cn": "主线委托第三章 3-3",
     "jp": "メインストーリー依頼第三章 3-3",
-    "vi": "Ủy Thác Cốt Truyện Chính Chương 3 (3-3)"
+    "vi": "Ủy Thác Chính Tuyến Chương 3 (3-3)"
   },
   {
     "cn": "长河悬空·耀",
@@ -63927,7 +63932,7 @@
   {
     "cn": "主线委托第三章 3-4",
     "jp": "メインストーリー依頼第三章 3-4",
-    "vi": "Ủy Thác Cốt Truyện Chính Chương 3 (3-4)"
+    "vi": "Ủy Thác Chính Tuyến Chương 3 (3-4)"
   },
   {
     "cn": "雾月之心·耀",
@@ -63942,7 +63947,7 @@
   {
     "cn": "主线委托第三章 3-5",
     "jp": "メインストーリー依頼第三章 3-5",
-    "vi": "Ủy Thác Cốt Truyện Chính Chương 3 (3-5)"
+    "vi": "Ủy Thác Chính Tuyến Chương 3 (3-5)"
   },
   {
     "cn": "垂光镇厄·耀",
@@ -63957,7 +63962,7 @@
   {
     "cn": "主线委托第三章 3-6",
     "jp": "メインストーリー依頼第三章 3-6",
-    "vi": "Ủy Thác Cốt Truyện Chính Chương 3 (3-6)"
+    "vi": "Ủy Thác Chính Tuyến Chương 3 (3-6)"
   },
   {
     "cn": "妙笔丹青·耀",
@@ -63972,7 +63977,7 @@
   {
     "cn": "主线委托第三章 3-7",
     "jp": "メインストーリー依頼第三章 3-7",
-    "vi": "Ủy Thác Cốt Truyện Chính Chương 3 (3-7)"
+    "vi": "Ủy Thác Chính Tuyến Chương 3 (3-7)"
   },
   {
     "cn": "桃华迷梦·耀",
@@ -63987,7 +63992,7 @@
   {
     "cn": "主线委托第四章 4-1",
     "jp": "メインストーリー依頼第四章 4-1",
-    "vi": "Ủy Thác Cốt Truyện Chính Chương 4 (4-1)"
+    "vi": "Ủy Thác Chính Tuyến Chương 4 (4-1)"
   },
   {
     "cn": "龙行九天·耀",
@@ -64007,7 +64012,7 @@
   {
     "cn": "主线委托第四章 4-2",
     "jp": "メインストーリー依頼第四章 4-2",
-    "vi": "Ủy Thác Cốt Truyện Chính Chương 4 (4-2)"
+    "vi": "Ủy Thác Chính Tuyến Chương 4 (4-2)"
   },
   {
     "cn": "角斗尖刺·耀",
@@ -64187,7 +64192,7 @@
   {
     "cn": "主线委托第四章 4-3",
     "jp": "メインストーリー依頼第四章 4-3",
-    "vi": "Ủy Thác Cốt Truyện Chính Chương 4 (4-3)"
+    "vi": "Ủy Thác Chính Tuyến Chương 4 (4-3)"
   },
   {
     "cn": "风语岚歌·煌",
@@ -64202,7 +64207,7 @@
   {
     "cn": "主线委托第四章 4-4",
     "jp": "メインストーリー依頼第四章 4-4",
-    "vi": "Ủy Thác Cốt Truyện Chính Chương 4 (4-4)"
+    "vi": "Ủy Thác Chính Tuyến Chương 4 (4-4)"
   },
   {
     "cn": "长河悬空·煌",
@@ -64217,7 +64222,7 @@
   {
     "cn": "主线委托第四章 4-5",
     "jp": "メインストーリー依頼第四章 4-5",
-    "vi": "Ủy Thác Cốt Truyện Chính Chương 4 (4-5)"
+    "vi": "Ủy Thác Chính Tuyến Chương 4 (4-5)"
   },
   {
     "cn": "雾月之心·煌",
@@ -64232,7 +64237,7 @@
   {
     "cn": "主线委托第四章 4-6",
     "jp": "メインストーリー依頼第四章 4-6",
-    "vi": "Ủy Thác Cốt Truyện Chính Chương 4 (4-6)"
+    "vi": "Ủy Thác Chính Tuyến Chương 4 (4-6)"
   },
   {
     "cn": "垂光镇厄·煌",
@@ -64247,7 +64252,7 @@
   {
     "cn": "主线委托第四章 4-7",
     "jp": "メインストーリー依頼第四章 4-7",
-    "vi": "Ủy Thác Cốt Truyện Chính Chương 4 (4-7)"
+    "vi": "Ủy Thác Chính Tuyến Chương 4 (4-7)"
   },
   {
     "cn": "妙笔丹青·煌",
@@ -64262,7 +64267,7 @@
   {
     "cn": "主线委托第四章 4-8",
     "jp": "メインストーリー依頼第四章 4-8",
-    "vi": "Ủy Thác Cốt Truyện Chính Chương 4 (4-8)"
+    "vi": "Ủy Thác Chính Tuyến Chương 4 (4-8)"
   },
   {
     "cn": "桃华迷梦·煌",
@@ -64277,7 +64282,7 @@
   {
     "cn": "主线委托第四章 4-9",
     "jp": "メインストーリー依頼第四章 4-9",
-    "vi": "Ủy Thác Cốt Truyện Chính Chương 4 (4-9)"
+    "vi": "Ủy Thác Chính Tuyến Chương 4 (4-9)"
   },
   {
     "cn": "龙行九天·煌",
@@ -64292,7 +64297,7 @@
   {
     "cn": "主线委托第四章 4-10",
     "jp": "メインストーリー依頼第四章 4-10",
-    "vi": "Ủy Thác Cốt Truyện Chính Chương 4 (4-10)"
+    "vi": "Ủy Thác Chính Tuyến Chương 4 (4-10)"
   },
   {
     "cn": "角斗尖刺·煌",
@@ -64382,12 +64387,12 @@
   {
     "cn": "日常委托-千锤百炼Ⅰ",
     "jp": "デイリー依頼-千錘百錬Ⅰ",
-    "vi": "Ủy Thác Hàng Ngày - Thiên Chùy Bách Luyện I"
+    "vi": "Ủy Thác Hằng Ngày - Thiên Chùy Bách Luyện I"
   },
   {
     "cn": "日常委托-千锤百炼Ⅱ",
     "jp": "デイリー依頼-千錘百錬Ⅱ",
-    "vi": "Ủy Thác Hàng Ngày - Thiên Chùy Bách Luyện II"
+    "vi": "Ủy Thác Hằng Ngày - Thiên Chùy Bách Luyện II"
   },
   {
     "cn": "凝聚的灵粹",
@@ -64412,12 +64417,12 @@
   {
     "cn": "日常委托-千锤百炼Ⅲ",
     "jp": "デイリー依頼-千錘百錬Ⅲ",
-    "vi": "Ủy Thác Hàng Ngày - Thiên Chùy Bách Luyện III"
+    "vi": "Ủy Thác Hằng Ngày - Thiên Chùy Bách Luyện III"
   },
   {
     "cn": "日常委托-千锤百炼Ⅳ",
     "jp": "デイリー依頼-千錘百錬Ⅳ",
-    "vi": "Ủy Thác Hàng Ngày - Thiên Chùy Bách Luyện IV"
+    "vi": "Ủy Thác Hằng Ngày - Thiên Chùy Bách Luyện IV"
   },
   {
     "cn": "涌动的灵粹",
@@ -64437,7 +64442,7 @@
   {
     "cn": "日常委托-千锤百炼Ⅴ",
     "jp": "デイリー依頼-千錘百錬Ⅴ",
-    "vi": "Ủy Thác Hàng Ngày - Thiên Chùy Bách Luyện V"
+    "vi": "Ủy Thác Hằng Ngày - Thiên Chùy Bách Luyện V"
   },
   {
     "cn": "萦光的灵粹",
@@ -64462,7 +64467,7 @@
   {
     "cn": "日常委托-千锤百炼Ⅵ",
     "jp": "デイリー依頼-千錘百錬Ⅵ",
-    "vi": "Ủy Thác Hàng Ngày - Thiên Chùy Bách Luyện VI"
+    "vi": "Ủy Thác Hằng Ngày - Thiên Chùy Bách Luyện VI"
   },
   {
     "cn": "幻彩的灵粹",
@@ -66372,12 +66377,12 @@
   {
     "cn": "小芽狐的回响",
     "jp": "リーフォの共鳴",
-    "vi": "Cộng Hưởng Leafo"
+    "vi": "Cộng Hưởng Leafox"
   },
   {
     "cn": "可用于培育小芽狐、蓬尾狐、萝冠灵狐的源脉。",
     "jp": "リーフォ、フラテール、クローネックの源脈の育成に使用できる。",
-    "vi": "Có thể dùng để bồi dưỡng Nguyên Mạch của Leafo, Floratail và Corovulpe."
+    "vi": "Có thể dùng để bồi dưỡng Nguyên Mạch của Leafox, Floratail và Corovulpe."
   },
   {
     "cn": "河狸仔的回响",
@@ -67292,12 +67297,12 @@
   {
     "cn": "完成主线委托「1-3 涉万里」后开启",
     "jp": "メインストーリー依頼「1-3 万里を越えて」をクリアすると解放",
-    "vi": "Mở khóa sau khi hoàn thành Ủy Thác Cốt Truyện Chính \"1-3 Vượt Muôn Dặm\""
+    "vi": "Mở khóa sau khi hoàn thành Ủy Thác Chính Tuyến \"1-3 Vượt Muôn Dặm\""
   },
   {
     "cn": "完成主线委托「1-5 衍子民」后开启",
     "jp": "メインストーリー依頼「1-5 民の繁栄」をクリアすると解放",
-    "vi": "Mở khóa sau khi hoàn thành Ủy Thác Cốt Truyện Chính \"1-5 Dân An Thịnh Vượng\""
+    "vi": "Mở khóa sau khi hoàn thành Ủy Thác Chính Tuyến \"1-5 Dân An Thịnh Vượng\""
   },
   {
     "cn": "星识等级需达到15级",
@@ -68122,52 +68127,52 @@
   {
     "cn": "主线委托1-3",
     "jp": "メイン依頼1-3",
-    "vi": "Ủy Thác Chính 1-3"
+    "vi": "Ủy Thác Chính Tuyến 1-3"
   },
   {
     "cn": "主线委托2-4",
     "jp": "メイン依頼2-4",
-    "vi": "Ủy Thác Chính 2-4"
+    "vi": "Ủy Thác Chính Tuyến 2-4"
   },
   {
     "cn": "主线委托3-2",
     "jp": "メイン依頼3-2",
-    "vi": "Ủy Thác Chính 3-2"
+    "vi": "Ủy Thác Chính Tuyến 3-2"
   },
   {
     "cn": "主线委托3-3",
     "jp": "メイン依頼3-3",
-    "vi": "Ủy Thác Chính 3-3"
+    "vi": "Ủy Thác Chính Tuyến 3-3"
   },
   {
     "cn": "主线委托3-6",
     "jp": "メイン依頼3-6",
-    "vi": "Ủy Thác Chính 3-6"
+    "vi": "Ủy Thác Chính Tuyến 3-6"
   },
   {
     "cn": "主线委托3-7",
     "jp": "メイン依頼3-7",
-    "vi": "Ủy Thác Chính 3-7"
+    "vi": "Ủy Thác Chính Tuyến 3-7"
   },
   {
     "cn": "主线委托4-5",
     "jp": "メイン依頼4-5",
-    "vi": "Ủy Thác Chính 4-5"
+    "vi": "Ủy Thác Chính Tuyến 4-5"
   },
   {
     "cn": "主线委托4-6",
     "jp": "メイン依頼4-6",
-    "vi": "Ủy Thác Chính 4-6"
+    "vi": "Ủy Thác Chính Tuyến 4-6"
   },
   {
     "cn": "主线委托4-9",
     "jp": "メイン依頼4-9",
-    "vi": "Ủy Thác Chính 4-9"
+    "vi": "Ủy Thác Chính Tuyến 4-9"
   },
   {
     "cn": "主线委托4-10",
     "jp": "メイン依頼4-10",
-    "vi": "Ủy Thác Chính 4-10"
+    "vi": "Ủy Thác Chính Tuyến 4-10"
   },
   {
     "cn": "水元素微粒",
@@ -68187,37 +68192,37 @@
   {
     "cn": "主线委托1-2",
     "jp": "メイン依頼1-2",
-    "vi": "Ủy Thác Chính 1-2"
+    "vi": "Ủy Thác Chính Tuyến 1-2"
   },
   {
     "cn": "主线委托1-5",
     "jp": "メイン依頼1-5",
-    "vi": "Ủy Thác Chính 1-5"
+    "vi": "Ủy Thác Chính Tuyến 1-5"
   },
   {
     "cn": "主线委托2-3",
     "jp": "メイン依頼2-3",
-    "vi": "Ủy Thác Chính 2-3"
+    "vi": "Ủy Thác Chính Tuyến 2-3"
   },
   {
     "cn": "主线委托2-7",
     "jp": "メイン依頼2-7",
-    "vi": "Ủy Thác Chính 2-7"
+    "vi": "Ủy Thác Chính Tuyến 2-7"
   },
   {
     "cn": "主线委托3-4",
     "jp": "メイン依頼3-4",
-    "vi": "Ủy Thác Chính 3-4"
+    "vi": "Ủy Thác Chính Tuyến 3-4"
   },
   {
     "cn": "主线委托4-1",
     "jp": "メイン依頼4-1",
-    "vi": "Ủy Thác Chính 4-1"
+    "vi": "Ủy Thác Chính Tuyến 4-1"
   },
   {
     "cn": "主线委托4-7",
     "jp": "メイン依頼4-7",
-    "vi": "Ủy Thác Chính 4-7"
+    "vi": "Ủy Thác Chính Tuyến 4-7"
   },
   {
     "cn": "火元素微粒",
@@ -68237,32 +68242,32 @@
   {
     "cn": "主线委托1-7",
     "jp": "メイン依頼1-7",
-    "vi": "Ủy Thác Chính 1-7"
+    "vi": "Ủy Thác Chính Tuyến 1-7"
   },
   {
     "cn": "主线委托2-2",
     "jp": "メイン依頼2-2",
-    "vi": "Ủy Thác Chính 2-2"
+    "vi": "Ủy Thác Chính Tuyến 2-2"
   },
   {
     "cn": "主线委托2-6",
     "jp": "メイン依頼2-6",
-    "vi": "Ủy Thác Chính 2-6"
+    "vi": "Ủy Thác Chính Tuyến 2-6"
   },
   {
     "cn": "主线委托3-5",
     "jp": "メイン依頼3-5",
-    "vi": "Ủy Thác Chính 3-5"
+    "vi": "Ủy Thác Chính Tuyến 3-5"
   },
   {
     "cn": "主线委托4-3",
     "jp": "メイン依頼4-3",
-    "vi": "Ủy Thác Chính 4-3"
+    "vi": "Ủy Thác Chính Tuyến 4-3"
   },
   {
     "cn": "主线委托4-8",
     "jp": "メイン依頼4-8",
-    "vi": "Ủy Thác Chính 4-8"
+    "vi": "Ủy Thác Chính Tuyến 4-8"
   },
   {
     "cn": "风元素微粒",
@@ -68282,17 +68287,17 @@
   {
     "cn": "主线委托1-4",
     "jp": "メイン依頼1-4",
-    "vi": "Ủy Thác Chính 1-4"
+    "vi": "Ủy Thác Chính Tuyến 1-4"
   },
   {
     "cn": "主线委托1-8",
     "jp": "メイン依頼1-8",
-    "vi": "Ủy Thác Chính 1-8"
+    "vi": "Ủy Thác Chính Tuyến 1-8"
   },
   {
     "cn": "主线委托2-5",
     "jp": "メイン依頼2-5",
-    "vi": "Ủy Thác Chính 2-5"
+    "vi": "Ủy Thác Chính Tuyến 2-5"
   },
   {
     "cn": "冰元素微粒",
@@ -68312,17 +68317,17 @@
   {
     "cn": "主线委托1-1",
     "jp": "メイン依頼1-1",
-    "vi": "Ủy Thác Chính 1-1"
+    "vi": "Ủy Thác Chính Tuyến 1-1"
   },
   {
     "cn": "主线委托3-1",
     "jp": "メイン依頼3-1",
-    "vi": "Ủy Thác Chính 3-1"
+    "vi": "Ủy Thác Chính Tuyến 3-1"
   },
   {
     "cn": "主线委托4-4",
     "jp": "メイン依頼4-4",
-    "vi": "Ủy Thác Chính 4-4"
+    "vi": "Ủy Thác Chính Tuyến 4-4"
   },
   {
     "cn": "雷元素微粒",
@@ -68357,17 +68362,17 @@
   {
     "cn": "主线委托1-6",
     "jp": "メイン依頼1-6",
-    "vi": "Ủy Thác Chính 1-6"
+    "vi": "Ủy Thác Chính Tuyến 1-6"
   },
   {
     "cn": "主线委托2-1",
     "jp": "メイン依頼2-1",
-    "vi": "Ủy Thác Chính 2-1"
+    "vi": "Ủy Thác Chính Tuyến 2-1"
   },
   {
     "cn": "主线委托4-2",
     "jp": "メイン依頼4-2",
-    "vi": "Ủy Thác Chính 4-2"
+    "vi": "Ủy Thác Chính Tuyến 4-2"
   },
   {
     "cn": "光元素微粒",
@@ -68622,32 +68627,32 @@
   {
     "cn": "日常委托-银光闪闪Ⅰ",
     "jp": "デイリー依頼-銀の輝きⅠ",
-    "vi": "Ủy Thác Hàng Ngày - Ánh Bạc I"
+    "vi": "Ủy Thác Hằng Ngày - Ánh Bạc I"
   },
   {
     "cn": "日常委托-银光闪闪Ⅱ",
     "jp": "デイリー依頼-銀の輝きⅡ",
-    "vi": "Ủy Thác Hàng Ngày - Ánh Bạc II"
+    "vi": "Ủy Thác Hằng Ngày - Ánh Bạc II"
   },
   {
     "cn": "日常委托-银光闪闪Ⅲ",
     "jp": "デイリー依頼-銀の輝きⅢ",
-    "vi": "Ủy Thác Hàng Ngày - Ánh Bạc III"
+    "vi": "Ủy Thác Hằng Ngày - Ánh Bạc III"
   },
   {
     "cn": "日常委托-银光闪闪Ⅳ",
     "jp": "デイリー依頼-銀の輝きⅣ",
-    "vi": "Ủy Thác Hàng Ngày - Ánh Bạc IV"
+    "vi": "Ủy Thác Hằng Ngày - Ánh Bạc IV"
   },
   {
     "cn": "日常委托-银光闪闪Ⅴ",
     "jp": "デイリー依頼-銀の輝きⅤ",
-    "vi": "Ủy Thác Hàng Ngày - Ánh Bạc V"
+    "vi": "Ủy Thác Hằng Ngày - Ánh Bạc V"
   },
   {
     "cn": "日常委托-银光闪闪Ⅵ",
     "jp": "デイリー依頼-銀の輝きⅥ",
-    "vi": "Ủy Thác Hàng Ngày - Ánh Bạc VI"
+    "vi": "Ủy Thác Hằng Ngày - Ánh Bạc VI"
   },
   {
     "cn": "共鸣晶珀",
@@ -70942,7 +70947,7 @@
   {
     "cn": "小芽狐活泼好动，跳跃力强，能轻松跳到比它高两三倍的地方，平时走路也总是蹦蹦跳跳的，十分灵动。\n由于过于好动，小芽狐也常常出现翻车的情况——跳进一个坑里卡住出不来了。",
     "jp": "リーフォは活発で、跳躍力に優れている。自分の身長の2、3倍の高さまで軽々とジャンプでき、普段歩くときもいつもぴょんぴょんと跳ねていて、非常にすばしっこい。\n活発すぎるあまり、リーフォはよく失敗もする――穴に飛び込んで出られなくなってしまうのだ。",
-    "vi": "Leafo rất năng động và có sức bật tuyệt vời. Nó có thể nhẹ nhàng nhảy cao gấp 2, 3 lần chiều cao cơ thể, ngay cả lúc đi bình thường cũng cứ nhảy tưng tưng vô cùng lanh lợi.\nCũng vì quá hiếu động mà Leafo hay gặp sự cố - nhảy tọt xuống hố rồi không tài nào leo lên được."
+    "vi": "Leafox rất năng động và có sức bật tuyệt vời. Nó có thể nhẹ nhàng nhảy cao gấp 2, 3 lần chiều cao cơ thể, ngay cả lúc đi bình thường cũng cứ nhảy tưng tưng vô cùng lanh lợi.\nCũng vì quá hiếu động mà Leafox hay gặp sự cố - nhảy tọt xuống hố rồi không tài nào leo lên được."
   },
   {
     "cn": "蓬尾狐的弹跳力强，毛发也更加蓬松柔软。它背上有着一双像树叶一样的小型翅膀，虽然不能彻底张开，但在跳跃的时候可以借助翅膀滑行，因此每次落地的姿态都十分优雅平稳。",
@@ -71992,12 +71997,12 @@
   {
     "cn": "",
     "jp": "妖刀である『禍津丸』は、宿主の精神と魂を喰らってその力を得ているが、宿主を失ったあとも戦闘を継続できる。刀身のあらゆる妖力を解放し、百鬼を集めて躯を形成すると、みずから構築した結界に相手を引きずり込んで、終わりなき死闘を繰り広げるのだ。",
-    "vi": "Yêu đao \"Magatsumaru\" nuốt chửng tinh thần và linh hồn của vật chủ để thu lấy sức mạnh, nhưng ngay cả khi mất đi vật chủ nó vẫn có thể tiếp tục chiến đấu. Nó giải phóng toàn bộ yêu lực trong thân đao, tập hợp bách quỷ để tạo thành thân xác, rồi kéo đối thủ vào kết giới do chính nó dựng nên để mở ra trận tử chiến không hồi kết."
+    "vi": "Yêu Đao \"Magatsumaru\" nuốt chửng tinh thần và linh hồn của vật chủ để thu lấy sức mạnh, nhưng ngay cả khi mất đi vật chủ nó vẫn có thể tiếp tục chiến đấu. Nó giải phóng toàn bộ yêu lực trong thân đao, tập hợp bách quỷ để tạo thành thân xác, rồi kéo đối thủ vào kết giới do chính nó dựng nên để mở ra trận tử chiến không hồi kết."
   },
   {
     "cn": "作为妖刀，「祸津丸」不仅能够吞噬宿主的精神与灵魂，获得宿主的力量，还能在失去宿主后继续战斗。它会解放刀身中所有妖力，由百鬼汇聚形成躯壳，并将对手拉入自己构筑的结界之中，进行无休止的搏杀。",
     "jp": "",
-    "vi": "Yêu đao \"Magatsumaru\" nuốt chửng tinh thần và linh hồn của vật chủ để thu lấy sức mạnh, nhưng ngay cả khi mất đi vật chủ nó vẫn có thể tiếp tục chiến đấu. Nó giải phóng toàn bộ yêu lực trong thân đao, triệu tập bách quỷ kết thành thân xác, rồi kéo đối thủ vào kết giới do chính mình dựng nên để mở ra trận tử chiến bất tận."
+    "vi": "Yêu Đao \"Magatsumaru\" nuốt chửng tinh thần và linh hồn của vật chủ để thu lấy sức mạnh, nhưng ngay cả khi mất đi vật chủ nó vẫn có thể tiếp tục chiến đấu. Nó giải phóng toàn bộ yêu lực trong thân đao, triệu tập bách quỷ kết thành thân xác, rồi kéo đối thủ vào kết giới do chính mình dựng nên để mở ra trận tử chiến bất tận."
   },
   {
     "cn": "找不到开启的游记活动",
@@ -78442,17 +78447,17 @@
   {
     "cn": "厨房的秘密",
     "jp": "キッチンの秘密",
-    "vi": "Bí Mật Nhà Bếp"
+    "vi": "Bí Mật Căn Bếp"
   },
   {
     "cn": "羽夜的思念",
     "jp": "夜に羽ばたく想い",
-    "vi": "Tâm Tư Vỗ Cánh Trong Đêm"
+    "vi": "Tâm Tư Tung Cánh Trong Đêm"
   },
   {
     "cn": "碧空之下",
     "jp": "碧き空の下で",
-    "vi": "Dưới Bầu Trời Xanh Thẳm"
+    "vi": "Dưới Bầu Trời Xanh Biếc"
   },
   {
     "cn": "一梦千约",
@@ -78472,7 +78477,7 @@
   {
     "cn": "充能时间",
     "jp": "エネルギー補給",
-    "vi": "Tiếp Tế Năng Lượng"
+    "vi": "Tiếp Năng Lượng"
   },
   {
     "cn": "月下秘仪",
@@ -78512,7 +78517,7 @@
   {
     "cn": "狩猎姿态",
     "jp": "狩りの心得",
-    "vi": "Bí Quyết Săn Bắn"
+    "vi": "Tâm Đắc Săn Bắn"
   },
   {
     "cn": "星晚的追忆",
@@ -78762,7 +78767,7 @@
   {
     "cn": "<color=#3f892e>星辉矿场</color>的<color=#3f892e>细碎的星结之辉</color>每日产出增加",
     "jp": "<color=#3f892e>星輝採鉱場</color>で<color=#3f892e>砕けた星輝鉱</color>の1日あたりの産出量が増加",
-    "vi": "Tăng sản lượng hằng ngày của <color=#3f892e>Quặng Tinh Huy Vỡ</color> tại <color=#3f892e>Mỏ Tinh Huy</color>"
+    "vi": "Tăng sản lượng hằng ngày của <color=#3f892e>Quặng Tinh Huy Vụn</color> tại <color=#3f892e>Mỏ Tinh Huy</color>"
   },
   {
     "cn": "盘踞于山岳之巅，身披坚甲；角斗是它们的荣誉之战，每一次的碰撞都象征着实力的较量与地位的争夺。",
@@ -80852,7 +80857,7 @@
   {
     "cn": "",
     "jp": "メインストーリークエスト「宝を守る少女と泥棒ネズミ」をクリア",
-    "vi": "Hoàn thành Nhiệm Vụ Cốt Truyện Chính \"Thiếu Nữ Giữ Báu Vật Và Chuột Trộm\""
+    "vi": "Hoàn thành Nhiệm Vụ Chính Tuyến \"Thiếu Nữ Giữ Báu Vật Và Chuột Trộm\""
   },
   {
     "cn": "完成主线任务「护宝少女与小毛贼」",
@@ -80872,7 +80877,7 @@
   {
     "cn": "",
     "jp": "メインストーリークエスト「暗雲の嵐の下で」をクリア",
-    "vi": "Hoàn thành Nhiệm Vụ Cốt Truyện Chính \"Dưới Cơn Bão Mây Đen\""
+    "vi": "Hoàn thành Nhiệm Vụ Chính Tuyến \"Dưới Cơn Bão Mây Đen\""
   },
   {
     "cn": "完成主线「风暴阴霾之下」",
@@ -80892,7 +80897,7 @@
   {
     "cn": "",
     "jp": "メインストーリークエスト「幼き翼」をクリア",
-    "vi": "Hoàn thành Nhiệm Vụ Cốt Truyện Chính \"Đôi Cánh Non Nớt\""
+    "vi": "Hoàn thành Nhiệm Vụ Chính Tuyến \"Đôi Cánh Non Nớt\""
   },
   {
     "cn": "完成主线任务「稚嫩的羽翼」",
@@ -80927,7 +80932,7 @@
   {
     "cn": "",
     "jp": "メインストーリークエスト「あなたに星の輝きを」をクリア",
-    "vi": "Hoàn thành Nhiệm Vụ Cốt Truyện Chính \"Trao Người Ánh Sao Lấp Lánh\""
+    "vi": "Hoàn thành Nhiệm Vụ Chính Tuyến \"Trao Người Ánh Sao Lấp Lánh\""
   },
   {
     "cn": "11.26-12.17",
@@ -84267,7 +84272,7 @@
   {
     "cn": "",
     "jp": "バザールの片隅で、千代が見たことのない人物が声を張り上げている。「雑貨に日用品、半額で売るよ。一度買ったら返品・交換不可だ」。\n<color=#bd5576>（【心眼】判定を含みます。うまく対処すれば、キボの協力を得られるかもしれません）</color>",
-    "vi": "Tại một góc chợ, một gương mặt xa lạ mà Chiyo chưa từng thấy đang rao lớn: \"Tạp hóa đồ dùng hàng ngày giảm nửa giá! Đã mua miễn đổi trả!\".\n<color=#bd5576>(Bao gồm kiểm định [Tâm Nhãn]. Nếu xử lý khéo, có thể nhận được sự trợ giúp của Kibo)</color>"
+    "vi": "Tại một góc chợ, một gương mặt xa lạ mà Chiyo chưa từng thấy đang rao lớn: \"Tạp hóa đồ dùng hằng ngày giảm nửa giá! Đã mua miễn đổi trả!\".\n<color=#bd5576>(Bao gồm kiểm định [Tâm Nhãn]. Nếu xử lý khéo, có thể nhận được sự trợ giúp của Kibo)</color>"
   },
   {
     "cn": "集市的角落里，一张千代没见过的陌生面孔正在吆喝：「杂物百货，半价出售；一经售出，概不退换」。\n<color=#bd5576>（包含【心眼】检定；处理得当，或许还能获得奇波的助力）</color>",
@@ -108627,7 +108632,7 @@
   {
     "cn": "小芽狐蛋",
     "jp": "リーフォのタマゴ",
-    "vi": "Trứng Leafo"
+    "vi": "Trứng Leafox"
   },
   {
     "cn": "一件看起来不像是善于征战者之衣的衣服。\n 对已经踏上征途之人来说，重要的从来都不会是身后的出处，而是眼前未竟的一切。",
@@ -110137,7 +110142,7 @@
   {
     "cn": "在冒险过程中，会接受到各种各样的任务，包括<color={highlight}>主线任务</color>、<color={highlight}>支线任务</color>",
     "jp": "冒険の途中では、さまざまなクエストを受けることができます。その中には<color={highlight}>メインストーリークエスト</color>や<color={highlight}>サブストーリークエスト</color>などがあります。",
-    "vi": "Trong hành trình phiêu lưu, bạn có thể nhận nhiều loại nhiệm vụ khác nhau, bao gồm <color={highlight}>Nhiệm Vụ Chính Tuyến</color> và <color={highlight}>Nhiệm Vụ Phụ Tuyến</color>."
+    "vi": "Trong hành trình phiêu lưu, bạn có thể nhận nhiều loại nhiệm vụ khác nhau, bao gồm <color={highlight}>Nhiệm Vụ Chính Tuyến</color> và <color={highlight}>Nhiệm Vụ Phụ</color>."
   },
   {
     "cn": "任务追踪",
@@ -112417,22 +112422,22 @@
   {
     "cn": "将架势槽削减至合击点时，在倒计时结束前可与奇波一起触发<color={highlight}>星结合击</color>",
     "jp": "体勢ゲージを協力攻撃ポイントまで削ると、カウントダウン終了前にキボと一緒に<color={highlight}>スターリンク攻撃</color>を発動できます。",
-    "vi": "Khi bào mòn Thanh Sức Bền đến điểm Đòn Hợp Lực, bạn có thể cùng Kibo thi triển <color={highlight}>Đòn Tấn Công Tinh Thệ</color> trước khi đếm ngược kết thúc."
+    "vi": "Khi bào mòn Thanh Sức Bền đến điểm Đòn Hợp Lực, bạn có thể cùng Kibo thi triển <color={highlight}>Đòn Tinh Thệ</color> trước khi đếm ngược kết thúc."
   },
   {
     "cn": "星结合击·其一",
     "jp": "スターリンク攻撃：その1",
-    "vi": "Đòn Tấn Công Tinh Thệ: Phần 1"
+    "vi": "Đòn Tinh Thệ: Phần 1"
   },
   {
     "cn": "在最后1个合击点触发星结合击，将直接<color={highlight}>清空架势槽</color>",
     "jp": "最後の協力攻撃ポイントでスターリンク攻撃を発動すると、<color={highlight}>体勢ゲージをゼロにする</color>ことができます。",
-    "vi": "Thi triển Đòn Tấn Công Tinh Thệ tại điểm Đòn Hợp Lực cuối cùng có thể <color={highlight}>đưa Thanh Sức Bền về 0</color>."
+    "vi": "Thi triển Đòn Tinh Thệ tại điểm Đòn Hợp Lực cuối cùng có thể <color={highlight}>đưa Thanh Sức Bền về 0</color>."
   },
   {
     "cn": "星结合击·其二",
     "jp": "スターリンク攻撃：その2",
-    "vi": "Đòn Tấn Công Tinh Thệ: Phần 2"
+    "vi": "Đòn Tinh Thệ: Phần 2"
   },
   {
     "cn": "此时敌人进入架势破坏状态，不会发起攻击，且受到150%伤害",
@@ -112702,7 +112707,7 @@
   {
     "cn": "敌人架势槽到达对应触发点时，可以释放星结合击，对目标造成大量伤害",
     "jp": "敵の体勢ゲージが対応する協力攻撃ポイントに達すると、スターリンク攻撃を発動でき、敵に大量のダメージを与えることができます。",
-    "vi": "Khi Thanh Sức Bền của kẻ địch chạm đến điểm Đòn Hợp Lực tương ứng, bạn có thể thi triển Đòn Tấn Công Tinh Thệ để gây lượng lớn sát thương."
+    "vi": "Khi Thanh Sức Bền của kẻ địch chạm đến điểm Đòn Hợp Lực tương ứng, bạn có thể thi triển Đòn Tinh Thệ để gây lượng lớn sát thương."
   },
   {
     "cn": "珍迹奇波",
@@ -113652,12 +113657,12 @@
   {
     "cn": "点击<color={highlight}>日常委托</color>",
     "jp": "<color={highlight}>デイリー依頼</color>を押してください",
-    "vi": "Hãy nhấn <color={highlight}>Ủy Thác Hàng Ngày</color>"
+    "vi": "Hãy nhấn <color={highlight}>Ủy Thác Hằng Ngày</color>"
   },
   {
     "cn": "使用<actionkey>UI/Submit</actionkey>打开<color={highlight}>日常委托</color>",
     "jp": "<actionkey>UI/Submit</actionkey> で<color={highlight}>デイリー依頼</color>を開く",
-    "vi": "Mở <color={highlight}>Ủy Thác Hàng Ngày</color> bằng <actionkey>UI/Submit</actionkey>"
+    "vi": "Mở <color={highlight}>Ủy Thác Hằng Ngày</color> bằng <actionkey>UI/Submit</actionkey>"
   },
   {
     "cn": "点击<color={highlight}>武备获取</color>页签",
@@ -114002,7 +114007,7 @@
   {
     "cn": "地区委托中有大量日常供您挑战的委托内容",
     "jp": "エリアクエストには、日常的に挑戦できる依頼がいっぱい用意されてるぞ！",
-    "vi": "Trong Nhiệm Vụ Khu Vực có rất nhiều ủy thác để bạn thử sức hàng ngày đấy!"
+    "vi": "Trong Nhiệm Vụ Khu Vực có rất nhiều ủy thác để bạn thử sức hằng ngày đấy!"
   },
   {
     "cn": "这里有入门训练，供您学习了解<color={highlight}>战斗基本操作</color>",
@@ -114012,17 +114017,17 @@
   {
     "cn": "下面我们打开<color={highlight}>主线委托</color>，进行挑战",
     "jp": "つぎは<color={highlight}>メインストーリー依頼</color>を開いて、挑戦してみよう。",
-    "vi": "Tiếp theo, hãy mở <color={highlight}>Ủy Thác Cốt Truyện Chính</color> và thử sức xem sao."
+    "vi": "Tiếp theo, hãy mở <color={highlight}>Ủy Thác Chính Tuyến</color> và thử sức xem sao."
   },
   {
     "cn": "点击<color={highlight}>主线委托</color>",
     "jp": "<color={highlight}>メインストーリー依頼</color>を押してみろ！",
-    "vi": "Nhấn vào <color={highlight}>Ủy Thác Cốt Truyện Chính</color> đi nào!"
+    "vi": "Nhấn vào <color={highlight}>Ủy Thác Chính Tuyến</color> đi nào!"
   },
   {
     "cn": "使用<actionkey>UI/Submit</actionkey>选择<color={highlight}>主线委托</color>",
     "jp": "<actionkey>UI/Submit</actionkey> で<color={highlight}>メインストーリー依頼</color>を選択するんだ！",
-    "vi": "Nhấn <actionkey>UI/Submit</actionkey> để chọn <color={highlight}>Ủy Thác Cốt Truyện Chính</color>!"
+    "vi": "Nhấn <actionkey>UI/Submit</actionkey> để chọn <color={highlight}>Ủy Thác Chính Tuyến</color>!"
   },
   {
     "cn": "点击<color={highlight}>开始委托</color>",
@@ -114222,7 +114227,7 @@
   {
     "cn": "完成日常活跃任务，可以获得奖励",
     "jp": "デイリークエスト……\nクリアすると、報酬もらえる。",
-    "vi": "Nhiệm Vụ Hàng Ngày...\nHoàn thành sẽ nhận được thưởng."
+    "vi": "Nhiệm Vụ Hằng Ngày...\nHoàn thành sẽ nhận được thưởng."
   },
   {
     "cn": "点击<color={highlight}>周常活跃</color>",
@@ -120147,17 +120152,17 @@
   {
     "cn": "<color=#ef903d>细碎的星结之辉</color>每日产量<color=#ef903d>+200</color>",
     "jp": "<color=#ef903d>砕けた星輝鉱</color>の1日あたりの産出量<color=#ef903d>+200</color>",
-    "vi": "Sản lượng <color=#ef903d>Quặng Tinh Huy Vỡ</color> hằng ngày <color=#ef903d>+200</color>"
+    "vi": "Sản lượng <color=#ef903d>Quặng Tinh Huy Vụn</color> hằng ngày <color=#ef903d>+200</color>"
   },
   {
     "cn": "<color=#ef903d>细碎的星结之辉</color>每日产量<color=#ef903d>+400</color>",
     "jp": "<color=#ef903d>砕けた星輝鉱</color>の1日あたりの産出量<color=#ef903d>+400</color>",
-    "vi": "Sản lượng <color=#ef903d>Quặng Tinh Huy Vỡ</color> hằng ngày <color=#ef903d>+400</color>"
+    "vi": "Sản lượng <color=#ef903d>Quặng Tinh Huy Vụn</color> hằng ngày <color=#ef903d>+400</color>"
   },
   {
     "cn": "<color=#ef903d>细碎的星结之辉</color>每日产量<color=#ef903d>+500</color>",
     "jp": "<color=#ef903d>砕けた星輝鉱</color>の1日あたりの産出量<color=#ef903d>+500</color>",
-    "vi": "Sản lượng <color=#ef903d>Quặng Tinh Huy Vỡ</color> hằng ngày <color=#ef903d>+500</color>"
+    "vi": "Sản lượng <color=#ef903d>Quặng Tinh Huy Vụn</color> hằng ngày <color=#ef903d>+500</color>"
   },
   {
     "cn": "投食点产出奇波蛋携带<color=#ef903d>高个体</color>词条概率提高",
@@ -121407,7 +121412,7 @@
   {
     "cn": "日常练习也不能松懈…那么，我开始了。",
     "jp": "",
-    "vi": "Tập luyện hàng ngày cũng không thể lơ là... Vậy thì, tôi bắt đầu đây."
+    "vi": "Tập luyện hằng ngày cũng không thể lơ là... Vậy thì, tôi bắt đầu đây."
   },
   {
     "cn": "",
@@ -140327,42 +140332,42 @@
   {
     "cn": "累计释放小芽狐主动战斗技能3次",
     "jp": "リーフォのアクティブスキルを3回発動する",
-    "vi": "Kích hoạt Kỹ Năng Chủ Động của Leafo 3 lần"
+    "vi": "Kích hoạt Kỹ Năng Chủ Động của Leafox 3 lần"
   },
   {
     "cn": "累计释放小芽狐主动战斗技能10次",
     "jp": "リーフォのアクティブスキルを10回発動する",
-    "vi": "Kích hoạt Kỹ Năng Chủ Động của Leafo 10 lần"
+    "vi": "Kích hoạt Kỹ Năng Chủ Động của Leafox 10 lần"
   },
   {
     "cn": "累计释放小芽狐主动战斗技能15次",
     "jp": "リーフォのアクティブスキルを15回発動する",
-    "vi": "Kích hoạt Kỹ Năng Chủ Động của Leafo 15 lần"
+    "vi": "Kích hoạt Kỹ Năng Chủ Động của Leafox 15 lần"
   },
   {
     "cn": "累计释放小芽狐主动战斗技能25次",
     "jp": "リーフォのアクティブスキルを25回発動する",
-    "vi": "Kích hoạt Kỹ Năng Chủ Động của Leafo 25 lần"
+    "vi": "Kích hoạt Kỹ Năng Chủ Động của Leafox 25 lần"
   },
   {
     "cn": "累计释放小芽狐主动战斗技能50次",
     "jp": "リーフォのアクティブスキルを50回発動する",
-    "vi": "Kích hoạt Kỹ Năng Chủ Động của Leafo 50 lần"
+    "vi": "Kích hoạt Kỹ Năng Chủ Động của Leafox 50 lần"
   },
   {
     "cn": "将小芽狐的等级提升至30级",
     "jp": "リーフォのレベルを30にする",
-    "vi": "Nâng cấp Leafo lên cấp 30"
+    "vi": "Nâng cấp Leafox lên cấp 30"
   },
   {
     "cn": "将小芽狐的等级提升至50级",
     "jp": "リーフォのレベルを50にする",
-    "vi": "Nâng cấp Leafo lên cấp 50"
+    "vi": "Nâng cấp Leafox lên cấp 50"
   },
   {
     "cn": "将小芽狐的等级提升至60级",
     "jp": "リーフォのレベルを60にする",
-    "vi": "Nâng cấp Leafo lên cấp 60"
+    "vi": "Nâng cấp Leafox lên cấp 60"
   },
   {
     "cn": "将小雪狼的六维潜能全部提升至A级",
@@ -140372,52 +140377,52 @@
   {
     "cn": "将小芽狐的等级提升至70级",
     "jp": "リーフォのレベルを70にする",
-    "vi": "Nâng cấp Leafo lên cấp 70"
+    "vi": "Nâng cấp Leafox lên cấp 70"
   },
   {
     "cn": "将小芽狐的等级提升至80级",
     "jp": "リーフォのレベルを80にする",
-    "vi": "Nâng cấp Leafo lên cấp 80"
+    "vi": "Nâng cấp Leafox lên cấp 80"
   },
   {
     "cn": "将小芽狐的等级提升至90级",
     "jp": "リーフォのレベルを90にする",
-    "vi": "Nâng cấp Leafo lên cấp 90"
+    "vi": "Nâng cấp Leafox lên cấp 90"
   },
   {
     "cn": "将小芽狐的等级提升至100级",
     "jp": "リーフォのレベルを100にする",
-    "vi": "Nâng cấp Leafo lên cấp 100"
+    "vi": "Nâng cấp Leafox lên cấp 100"
   },
   {
     "cn": "将小芽狐的六维潜能全部提升至E级",
     "jp": "リーフォの6種の潜在能力をすべてランクEにする",
-    "vi": "Đưa toàn bộ 6 loại Tiềm Năng của Leafo lên hạng E"
+    "vi": "Đưa toàn bộ 6 loại Tiềm Năng của Leafox lên hạng E"
   },
   {
     "cn": "将小芽狐的六维潜能全部提升至D级",
     "jp": "リーフォの6種の潜在能力をすべてランクDにする",
-    "vi": "Đưa toàn bộ 6 loại Tiềm Năng của Leafo lên hạng D"
+    "vi": "Đưa toàn bộ 6 loại Tiềm Năng của Leafox lên hạng D"
   },
   {
     "cn": "将小芽狐的六维潜能全部提升至C级",
     "jp": "リーフォの6種の潜在能力をすべてランクCにする",
-    "vi": "Đưa toàn bộ 6 loại Tiềm Năng của Leafo lên hạng C"
+    "vi": "Đưa toàn bộ 6 loại Tiềm Năng của Leafox lên hạng C"
   },
   {
     "cn": "将小芽狐的六维潜能全部提升至B级",
     "jp": "リーフォの6種の潜在能力をすべてランクBにする",
-    "vi": "Đưa toàn bộ 6 loại Tiềm Năng của Leafo lên hạng B"
+    "vi": "Đưa toàn bộ 6 loại Tiềm Năng của Leafox lên hạng B"
   },
   {
     "cn": "将小芽狐的六维潜能全部提升至A级",
     "jp": "リーフォの6種の潜在能力をすべてランクAにする",
-    "vi": "Đưa toàn bộ 6 loại Tiềm Năng của Leafo lên hạng A"
+    "vi": "Đưa toàn bộ 6 loại Tiềm Năng của Leafox lên hạng A"
   },
   {
     "cn": "将小芽狐的六维潜能全部提升至S级",
     "jp": "リーフォの6種の潜在能力をすべてランクSにする",
-    "vi": "Đưa toàn bộ 6 loại Tiềm Năng của Leafo lên hạng S"
+    "vi": "Đưa toàn bộ 6 loại Tiềm Năng của Leafox lên hạng S"
   },
   {
     "cn": "将小雪狼的六维潜能全部提升至S级",
@@ -144962,7 +144967,7 @@
   {
     "cn": "【参与条件】\n完成主线委托「1-5 衍子民」后解锁\n\n【玩法介绍】\n在危机讨伐中，可以接取到各类不同难度的委托任务。\n进行世界探索、消耗原初之流、进行奇波对决、完成家园生产等行为时，均有概率触发奖励更丰富的紧急委托任务。\n紧急委托任务每人每天最多可触发两次，且任务存在时间限制，记得及时分享给好友，携手完成挑战。\n\n【奖励获取】\n领取委托任务与紧急委托的任务奖励，分别需要消耗晶钥石与异辉晶钥石。\n晶钥石每周一自动恢复5枚，达到持有上限后将不再自动恢复。\n完成危机讨伐关卡目标或开启危机讨伐宝箱后，会获得钥晶片奖励，钥晶片可在危机讨伐商店兑换稀有奖励。\n\n【星决联击】\n在组队模式下，当一位队员完成对首领的架势破坏后，其余队员在限定时间内发动合击，即可触发星决联击，对首领造成高额伤害。\n星决联击期间内，首领的架势不会自动恢复；当全体成员完成星决联击或时间用尽后，还会根据联击人数触发额外的联击效果。\n",
     "jp": "【参加条件】\nメインストーリー依頼「1-5 民の繁栄」をクリアすると解放\n\n【遊び方紹介】\n危機討伐では、様々な難易度の依頼クエストを受けることができます。\nフィールド探索、原初の潮の消費、キボファイトの実施、農園での生産完了などの行動を行った際、より報酬が豪華な緊急依頼が確率で発生します。\n緊急依頼は1人につき1日あたり最大2回まで発生し、依頼には時間制限があります。忘れずにフレンドと共有して、協力して挑戦をクリアしましょう。\n\n【報酬獲得】\n依頼クエストと緊急依頼の報酬を受け取るには、それぞれ晶鍵石と異彩の晶鍵石を消費します。\n晶鍵石は毎週月曜日に自動で5個回復しますが、所持上限に達すると自動回復しなくなります。\n危機討伐のステージ目標をクリア、または危機討伐の宝箱を開けると、報酬として晶鍵石の欠片を獲得できます。晶鍵石の欠片は危機討伐ショップでレア報酬と交換できます。\n\n【星極連撃】\nマルチモードでは、チームメンバーの1人がボスをブレイクさせた後、他のメンバーが制限時間内に協力攻撃を発動すると、星極連撃が発動し、ボスに大ダメージを与えることができます。\n星極連撃の期間中、ボスの体勢ゲージは自動回復しません。全メンバーが星極連撃を完了するか時間切れになると、さらに連撃人数に応じた追加の連撃効果が発動します。\n",
-    "vi": "[Điều kiện tham gia]\nMở khóa sau khi hoàn thành Ủy Thác Cốt Truyện Chính \"1-5 Dân An Thịnh Vượng\"\n\n[Giới thiệu cách chơi]\nTrong Thảo Phạt Hiểm Họa, bạn có thể nhận các nhiệm vụ ủy thác ở nhiều độ khó khác nhau.\nKhi thực hiện các hoạt động như thám hiểm thực địa, tiêu hao Nguyên Sơ Chi Lưu, tham gia Đấu Kibo, hoàn thành sản xuất tại Nông Trại..., sẽ có tỷ lệ xuất hiện ủy thác khẩn cấp với phần thưởng hậu hĩnh hơn.\nMỗi người có thể gặp tối đa 2 ủy thác khẩn cấp mỗi ngày và mỗi ủy thác đều có giới hạn thời gian. Đừng quên chia sẻ với bạn bè để cùng hợp sức hoàn thành thử thách nhé.\n\n[Nhận thưởng]\nĐể nhận thưởng từ nhiệm vụ ủy thác và ủy thác khẩn cấp, cần tiêu hao lần lượt Tinh Thạch Khóa và Tinh Thạch Khóa Dị Sắc.\nTinh Thạch Khóa tự động hồi 5 viên vào mỗi thứ Hai hàng tuần, nhưng sẽ ngừng tự động hồi khi đạt giới hạn sở hữu.\nHoàn thành mục tiêu ải Thảo Phạt Hiểm Họa hoặc mở rương Thảo Phạt Hiểm Họa sẽ nhận được Mảnh Tinh Thạch Khóa làm phần thưởng. Mảnh Tinh Thạch Khóa có thể đổi lấy phần thưởng hiếm tại cửa hàng Thảo Phạt Hiểm Họa.\n\n[Tinh Cực Liên Kích]\nTrong chế độ Nhiều Người Chơi, sau khi một thành viên trong đội khiến Boss rơi vào Trạng Thái Phá Vỡ, nếu các thành viên khác kích hoạt Đòn Đánh Hợp Lực trong thời gian giới hạn, Tinh Cực Liên Kích sẽ phát động và gây sát thương lớn lên Boss.\nTrong thời gian Tinh Cực Liên Kích, Thanh Sức Bền của Boss sẽ không tự động hồi phục. Khi toàn bộ thành viên hoàn tất Tinh Cực Liên Kích hoặc hết giờ, sẽ kích hoạt thêm hiệu ứng liên kích bổ sung dựa trên số người tham gia.\n"
+    "vi": "[Điều kiện tham gia]\nMở khóa sau khi hoàn thành Ủy Thác Chính Tuyến \"1-5 Dân An Thịnh Vượng\"\n\n[Giới thiệu cách chơi]\nTrong Thảo Phạt Hiểm Họa, bạn có thể nhận các nhiệm vụ ủy thác ở nhiều độ khó khác nhau.\nKhi thực hiện các hoạt động như thám hiểm thực địa, tiêu hao Nguyên Sơ Chi Lưu, tham gia Đấu Kibo, hoàn thành sản xuất tại Nông Trại..., sẽ có tỷ lệ xuất hiện ủy thác khẩn cấp với phần thưởng hậu hĩnh hơn.\nMỗi người có thể gặp tối đa 2 ủy thác khẩn cấp mỗi ngày và mỗi ủy thác đều có giới hạn thời gian. Đừng quên chia sẻ với bạn bè để cùng hợp sức hoàn thành thử thách nhé.\n\n[Nhận thưởng]\nĐể nhận thưởng từ nhiệm vụ ủy thác và ủy thác khẩn cấp, cần tiêu hao lần lượt Tinh Thạch Khóa và Tinh Thạch Khóa Dị Sắc.\nTinh Thạch Khóa tự động hồi 5 viên vào mỗi thứ Hai hàng tuần, nhưng sẽ ngừng tự động hồi khi đạt giới hạn sở hữu.\nHoàn thành mục tiêu ải Thảo Phạt Hiểm Họa hoặc mở rương Thảo Phạt Hiểm Họa sẽ nhận được Mảnh Tinh Thạch Khóa làm phần thưởng. Mảnh Tinh Thạch Khóa có thể đổi lấy phần thưởng hiếm tại cửa hàng Thảo Phạt Hiểm Họa.\n\n[Tinh Cực Liên Kích]\nTrong chế độ Nhiều Người Chơi, sau khi một thành viên trong đội khiến Boss rơi vào Trạng Thái Phá Vỡ, nếu các thành viên khác kích hoạt Đòn Đánh Hợp Lực trong thời gian giới hạn, Tinh Cực Liên Kích sẽ phát động và gây sát thương lớn lên Boss.\nTrong thời gian Tinh Cực Liên Kích, Thanh Sức Bền của Boss sẽ không tự động hồi phục. Khi toàn bộ thành viên hoàn tất Tinh Cực Liên Kích hoặc hết giờ, sẽ kích hoạt thêm hiệu ứng liên kích bổ sung dựa trên số người tham gia.\n"
   },
   {
     "cn": "「潜能训练」功能说明",
@@ -145032,12 +145037,12 @@
   {
     "cn": "",
     "jp": "<size=26><b>◆開催期間◆</b></size>\n<size=24>恒序テスト期間中</size>\n\n<size=26><b>◆参加条件◆</b></size>\n<size=24>メインストーリー『村民の願い』をクリア</size>\n\n<size=26><b>◆イベント情報◆</b></size>\n<size=24>冒険とはそういうものだ。つい先程まで凶獣と死闘を繰り広げていたかと思えば、次の瞬間には村人のためにキャバードの群れを追い払っている――旅とは、こうした大小様々な物語で構成されている！もちろん、みんなの笑顔を守ることはお金では測れない価値がある……だがしかし！冒険は情熱だけで成り立つものでもない。冒険の成果として報酬も手に入れば、旅の励みになるだろう。そう、これは暗黙の了解としての、追加の褒美だと思って受け取ってほしい――</size>\n\n<size=26><b>◆イベントルール◆</b></size>\n<size=24>イベント期間中、星臨者が[up]マーク付きの依頼をクリアし、宝箱報酬を受け取ると、イベント回数を自動で消費して報酬が2倍になります。\n※毎日獲得できる2倍報酬の回数には上限があります。上限と残り回数はイベント画面で確認でき、毎日の2倍報酬回数は当日05:00にリセットされます。</size>",
-    "vi": "<size=26><b>◆Thời Gian Diễn Ra◆</b></size>\n<size=24>Trong thời gian Thử Nghiệm Hằng Tự</size>\n\n<size=26><b>◆Điều Kiện Tham Gia◆</b></size>\n<size=24>Hoàn thành cốt truyện chính \"Nguyện Ước Của Dân Làng\"</size>\n\n<size=26><b>◆Thông Tin Sự Kiện◆</b></size>\n<size=24>Phiêu lưu vốn là như thế. Vừa mới khoảnh khắc trước còn tử chiến với Hung Thú, khoảnh khắc sau đã đi xua đuổi bầy Cabbird giúp dân làng -- chuyến hành trình được dệt nên từ vô vàn câu chuyện lớn nhỏ như vậy đấy! Đương nhiên, bảo vệ nụ cười của mọi người mang giá trị không gì đo đếm được bằng tiền bạc... Nhưng mà! Phiêu lưu cũng chẳng thể chỉ dựa vào nhiệt huyết suông. Nếu thành quả mạo hiểm mang lại cả phần thưởng, hẳn sẽ tiếp thêm động lực cho chuyến đi. Phải rồi, hãy xem đây như phần thưởng thêm theo thỏa thuận ngầm mà đón nhận nhé --</size>\n\n<size=26><b>◆Quy Tắc Sự Kiện◆</b></size>\n<size=24>Trong thời gian sự kiện, khi Tinh Lâm Giả hoàn thành ủy thác có dấu [up] và nhận thưởng rương báu, hệ thống sẽ tự động tiêu hao lượt sự kiện để nhân đôi phần thưởng.\n※Số lần nhận thưởng nhân đôi mỗi ngày có giới hạn. Có thể kiểm tra giới hạn và số lượt còn lại tại màn hình sự kiện; lượt nhân đôi hàng ngày được làm mới vào 05:00 cùng ngày.</size>"
+    "vi": "<size=26><b>◆Thời Gian Diễn Ra◆</b></size>\n<size=24>Trong thời gian Thử Nghiệm Hằng Tự</size>\n\n<size=26><b>◆Điều Kiện Tham Gia◆</b></size>\n<size=24>Hoàn thành cốt truyện chính \"Nguyện Ước Của Dân Làng\"</size>\n\n<size=26><b>◆Thông Tin Sự Kiện◆</b></size>\n<size=24>Phiêu lưu vốn là như thế. Vừa mới khoảnh khắc trước còn tử chiến với Hung Thú, khoảnh khắc sau đã đi xua đuổi bầy Cabbird giúp dân làng -- chuyến hành trình được dệt nên từ vô vàn câu chuyện lớn nhỏ như vậy đấy! Đương nhiên, bảo vệ nụ cười của mọi người mang giá trị không gì đo đếm được bằng tiền bạc... Nhưng mà! Phiêu lưu cũng chẳng thể chỉ dựa vào nhiệt huyết suông. Nếu thành quả mạo hiểm mang lại cả phần thưởng, hẳn sẽ tiếp thêm động lực cho chuyến đi. Phải rồi, hãy xem đây như phần thưởng thêm theo thỏa thuận ngầm mà đón nhận nhé --</size>\n\n<size=26><b>◆Quy Tắc Sự Kiện◆</b></size>\n<size=24>Trong thời gian sự kiện, khi Tinh Lâm Giả hoàn thành ủy thác có dấu [up] và nhận thưởng rương báu, hệ thống sẽ tự động tiêu hao lượt sự kiện để nhân đôi phần thưởng.\n※Số lần nhận thưởng nhân đôi mỗi ngày có giới hạn. Có thể kiểm tra giới hạn và số lượt còn lại tại màn hình sự kiện; lượt nhân đôi hằng ngày được làm mới vào 05:00 cùng ngày.</size>"
   },
   {
     "cn": "<size=26><b>◆活动时间◆</b></size>\n<size=24>恒序测试期间</size>\n\n<size=26><b>◆参与条件◆</b></size>\n<size=24>完成主线 村民的心愿</size>\n\n<size=26><b>◆活动介绍◆</b></size>\n<size=24>冒险嘛，就是这样，上一秒可能还在十万火急地和凶兽拼杀，下一秒就要帮村民驱赶成群的菜鸡一一旅途本就是由这些大大小小的故事组成的呐！\n虽然说，守护大家的笑容是无价的......但是！冒险可不能只靠一腔热血，如果能让自己的钱袋和背包都更鼓一点，这种好事谁会拒绝？\n所以，就把这当成一份心照不宣的额外嘉奖吧——</size>\n\n<size=26><b>◆活动规则◆</b></size>\n<size=24>活动期间，星临者完成带有[up]标记的委托后，在领取宝箱奖励时，将自动消耗活动次数获得双倍奖励。\n※每日双倍奖励的次数有限，上限与可用的剩余次数，可在活动界面确认，每日的双倍奖励次数将于当日04:00 (服务器时间)重置。</size>",
     "jp": "",
-    "vi": "<size=26><b>◆Thời Gian Diễn Ra◆</b></size>\n<size=24>Trong thời gian Thử Nghiệm Hằng Tự</size>\n\n<size=26><b>◆Điều Kiện Tham Gia◆</b></size>\n<size=24>Hoàn thành cốt truyện chính \"Nguyện Ước Của Dân Làng\"</size>\n\n<size=26><b>◆Thông Tin Sự Kiện◆</b></size>\n<size=24>Phiêu lưu vốn là như thế. Vừa mới khoảnh khắc trước còn tử chiến với Hung Thú, khoảnh khắc sau đã đi xua đuổi bầy Cabbird giúp dân làng -- chuyến hành trình được dệt nên từ vô vàn câu chuyện lớn nhỏ như vậy đấy! Đương nhiên, bảo vệ nụ cười của mọi người mang giá trị không gì đo đếm được bằng tiền bạc... Nhưng mà! Phiêu lưu cũng chẳng thể chỉ dựa vào nhiệt huyết suông. Nếu thành quả mạo hiểm mang lại cả phần thưởng, hẳn sẽ tiếp thêm động lực cho chuyến đi. Phải rồi, hãy xem đây như phần thưởng thêm theo thỏa thuận ngầm mà đón nhận nhé --</size>\n\n<size=26><b>◆Quy Tắc Sự Kiện◆</b></size>\n<size=24>Trong thời gian sự kiện, khi Tinh Lâm Giả hoàn thành ủy thác có dấu [up] và nhận thưởng rương báu, hệ thống sẽ tự động tiêu hao lượt sự kiện để nhân đôi phần thưởng.\n※Số lần nhận thưởng nhân đôi mỗi ngày có giới hạn. Có thể kiểm tra giới hạn và số lượt còn lại tại màn hình sự kiện; lượt nhân đôi hàng ngày được làm mới vào 04:00 cùng ngày.</size>"
+    "vi": "<size=26><b>◆Thời Gian Diễn Ra◆</b></size>\n<size=24>Trong thời gian Thử Nghiệm Hằng Tự</size>\n\n<size=26><b>◆Điều Kiện Tham Gia◆</b></size>\n<size=24>Hoàn thành cốt truyện chính \"Nguyện Ước Của Dân Làng\"</size>\n\n<size=26><b>◆Thông Tin Sự Kiện◆</b></size>\n<size=24>Phiêu lưu vốn là như thế. Vừa mới khoảnh khắc trước còn tử chiến với Hung Thú, khoảnh khắc sau đã đi xua đuổi bầy Cabbird giúp dân làng -- chuyến hành trình được dệt nên từ vô vàn câu chuyện lớn nhỏ như vậy đấy! Đương nhiên, bảo vệ nụ cười của mọi người mang giá trị không gì đo đếm được bằng tiền bạc... Nhưng mà! Phiêu lưu cũng chẳng thể chỉ dựa vào nhiệt huyết suông. Nếu thành quả mạo hiểm mang lại cả phần thưởng, hẳn sẽ tiếp thêm động lực cho chuyến đi. Phải rồi, hãy xem đây như phần thưởng thêm theo thỏa thuận ngầm mà đón nhận nhé --</size>\n\n<size=26><b>◆Quy Tắc Sự Kiện◆</b></size>\n<size=24>Trong thời gian sự kiện, khi Tinh Lâm Giả hoàn thành ủy thác có dấu [up] và nhận thưởng rương báu, hệ thống sẽ tự động tiêu hao lượt sự kiện để nhân đôi phần thưởng.\n※Số lần nhận thưởng nhân đôi mỗi ngày có giới hạn. Có thể kiểm tra giới hạn và số lượt còn lại tại màn hình sự kiện; lượt nhân đôi hằng ngày được làm mới vào 04:00 cùng ngày.</size>"
   },
   {
     "cn": "「特殊概率UP」活动说明",
@@ -145122,7 +145127,7 @@
   {
     "cn": "<size=26><b>◆活动时间◆</b></size>\n<size=24>永久开放</size>\n\n<size=26><b>◆活动简介◆</b></size>\n<size=24>在「星之旅录·启程」期间完成指定旅录内容，可获得「时光留驻之约」、「初始奇波回响」等重要奖励。与此同时，这些旅录内容也会成为在旅途中积累「星识经验」和认识世界的重要桥梁。</size>\n\n<size=26><b>◆参与条件◆</b></size>\n<size=24>「星之旅录」开启</size>\n\n<size=26><b>◆活动规则◆</b></size>\n<size=24>活动期间，星临者可通过完成星之旅录中的各项任务获取旅录积分。累计旅录积分达到对应要求后，即可领取相应阶段奖励。\n当旅录积分累计达到300分时，可获得「时光留驻之约」*1。</size>\n\n<size=26><b>◆活动奖励◆</b></size>\n<size=24>※「时光留驻之约」：可在「米砂-新生」「璐璐卡-唤灵」「末音-厨房的秘密」「夏儿-羽夜的思念」「法兰塔-碧空之下」「阿比-充能时间」「红宝石-月下秘仪」「兰香子-一梦千约」「姬瑟贝露-彻底清理！」「佩佩-修行中」中任选其一。</size>",
     "jp": "<size=26><b>◆開催期間◆</b></size>\n<size=24>常設</size>\n\n<size=26><b>◆イベント情報◆</b></size>\n<size=24>「星旅の記録・旅立ち」の期間中に指定の「星旅の記録」クエストをクリアすると、「時を紡ぐ誓い」、「はじまりのキボの共鳴」などの重要な報酬を獲得できます。また、これらのクエストは、旅路で「星啓経験値」を蓄積し、世界を知るための重要な架け橋となります。</size>\n\n<size=26><b>◆参加条件◆</b></size>\n<size=24>「星旅の記録」を解放</size>\n\n<size=26><b>◆イベントルール◆</b></size>\n<size=24>イベント期間中、星臨者は星旅の記録の各クエストを完了して星旅の記録ポイントを獲得できます。星旅の記録ポイントが条件に達すると、対応する段階報酬を受け取れます。\n星旅の記録ポイントが300ポイントに達すると、「時を紡ぐ誓い」×1を獲得できます。</size>\n\n<size=26><b>◆イベント報酬◆</b></size>\n<size=24>※「時を紡ぐ誓い」：「メーツァ・新生」「ルルカ・霊の呼び声」「モーレン・キッチンの秘密」「シャル・夜に羽ばたく想い」「ファランタ・碧き空の下で」「アビィ・エネルギー補給」「ルビーナ・月下の秘儀」「蘭香子・千朔の夢」「キャスベル・徹底掃除！」「ペイペイ・修行中」から1つ選べます。</size>",
-    "vi": "<size=26><b>◆Thời Gian Diễn Ra◆</b></size>\n<size=24>Thường trực</size>\n\n<size=26><b>◆Thông Tin Sự Kiện◆</b></size>\n<size=24>Hoàn thành các nhiệm vụ \"Ký Sự Tinh Lữ\" chỉ định trong thời gian \"Ký Sự Tinh Lữ: Khởi Hành\" để nhận những phần thưởng quan trọng như \"Lời Thề Thời Gian\" và \"Cộng Hưởng Kibo Khởi Nguyên\". Ngoài ra, các nhiệm vụ này còn giúp tích lũy \"EXP Tinh Khải\" trên hành trình và trở thành nhịp cầu quan trọng để thấu hiểu thế giới.</size>\n\n<size=26><b>◆Điều Kiện Tham Gia◆</b></size>\n<size=24>Mở khóa \"Ký Sự Tinh Lữ\"</size>\n\n<size=26><b>◆Quy Tắc Sự Kiện◆</b></size>\n<size=24>Trong thời gian sự kiện, Tinh Lâm Giả có thể hoàn thành từng nhiệm vụ trong Ký Sự Tinh Lữ để nhận điểm Ký Sự Tinh Lữ. Khi điểm Ký Sự Tinh Lữ đạt điều kiện, có thể nhận phần thưởng giai đoạn tương ứng.\nKhi điểm Ký Sự Tinh Lữ đạt 300 điểm, sẽ nhận được \"Lời Thề Thời Gian\" ×1.</size>\n\n<size=26><b>◆Phần Thưởng Sự Kiện◆</b></size>\n<size=24>※\"Lời Thề Thời Gian\": Có thể chọn 1 trong số \"Metsa: Tân Sinh\", \"Luruka: Tiếng Gọi Của Linh Hồn\", \"Morwyn: Bí Mật Gian Bếp\", \"Shalle: Tâm Tư Vỗ Cánh Trong Đêm\", \"Faridah: Dưới Bầu Trời Xanh Biếc\", \"Abby: Nạp Năng Lượng\", \"Ruby: Bí Nghi Dưới Trăng\", \"Lan Xiangzi: Giấc Mộng Thiên Sóc\", \"Cathbelle: Tổng Vệ Sinh!\", \"Peipei: Đang Tu Luyện\".</size>"
+    "vi": "<size=26><b>◆Thời Gian Diễn Ra◆</b></size>\n<size=24>Thường trực</size>\n\n<size=26><b>◆Thông Tin Sự Kiện◆</b></size>\n<size=24>Hoàn thành các nhiệm vụ \"Ký Sự Tinh Lữ\" chỉ định trong thời gian \"Ký Sự Tinh Lữ: Khởi Hành\" để nhận những phần thưởng quan trọng như \"Lời Thề Thời Gian\" và \"Cộng Hưởng Kibo Khởi Nguyên\". Ngoài ra, các nhiệm vụ này còn giúp tích lũy \"EXP Tinh Khải\" trên hành trình và trở thành nhịp cầu quan trọng để thấu hiểu thế giới.</size>\n\n<size=26><b>◆Điều Kiện Tham Gia◆</b></size>\n<size=24>Mở khóa \"Ký Sự Tinh Lữ\"</size>\n\n<size=26><b>◆Quy Tắc Sự Kiện◆</b></size>\n<size=24>Trong thời gian sự kiện, Tinh Lâm Giả có thể hoàn thành từng nhiệm vụ trong Ký Sự Tinh Lữ để nhận điểm Ký Sự Tinh Lữ. Khi điểm Ký Sự Tinh Lữ đạt điều kiện, có thể nhận phần thưởng giai đoạn tương ứng.\nKhi điểm Ký Sự Tinh Lữ đạt 300 điểm, sẽ nhận được \"Lời Thề Thời Gian\" ×1.</size>\n\n<size=26><b>◆Phần Thưởng Sự Kiện◆</b></size>\n<size=24>※\"Lời Thề Thời Gian\": Có thể chọn 1 trong số \"Metsa: Tân Sinh\", \"Luruka: Tiếng Gọi Của Linh Hồn\", \"Morwyn: Bí Mật Căn Bếp\", \"Shalle: Tâm Tư Tung Cánh Trong Đêm\", \"Faridah: Dưới Bầu Trời Xanh Biếc\", \"Abby: Tiếp Năng Lượng\", \"Ruby: Bí Nghi Dưới Trăng\", \"Lan Xiangzi: Giấc Mộng Nghìn Kỳ\", \"Cathbelle: Tổng Vệ Sinh!\", \"Peipei: Đang Tu Luyện\".</size>"
   },
   {
     "cn": "「星芒预演」活动说明",
@@ -145152,7 +145157,7 @@
   {
     "cn": "签订飞信订约后，可立即获得300「星虹」。\n飞信订约存续期间，在交易站处提交订单时，「闪亮的硬币」收益提升5%。\n飞信订约存续期间，每日登录后可领取90「秘虹晶」、「凝萃原初水滴」、20「普通小份波波饼」。因未登录导致的领取奖励，将不会返还，敬请留意。\n每日登录的领取次数将在服务器时间4:00刷新。\n月卡剩余有效期小于等于150天时，可继续签订飞信订约，并延长30天存续时间。\n飞信订约有效期大于150天时，无法继续签订。",
     "jp": "伝書契約を結ぶと、すぐに「星虹×300」を獲得できます。\n伝書契約の有効期間中、取引所で注文を提出する際、「輝くコイン」の収益が5%増加します。\n伝書契約の有効期間中、毎日ログインすることで「秘虹晶×90」、「凝結した原初の雫」、「普通のポポクッキー（小）×20」を受け取れます。ログインしなかった日の報酬は補填されませんので、ご注意ください。\n毎日ログインの受け取り回数はサーバー時間の4:00に更新されます。\n伝書契約の残り有効期間が150日以下の場合は、伝書契約の継続が可能で、有効期間が30日延長されます。\n伝書契約の有効期間が150日を超えている場合は、継続できません。",
-    "vi": "Ký kết Khế Ước Truyền Thư sẽ nhận ngay \"Tinh Hồng ×300\".\nTrong thời gian hiệu lực của Khế Ước Truyền Thư, khi nộp đơn hàng tại sàn giao dịch, thu nhập \"Xu Lấp Lánh\" tăng 5%.\nTrong thời gian hiệu lực của Khế Ước Truyền Thư, đăng nhập mỗi ngày để nhận \"Bí Hồng Tinh ×90\", \"Giọt Nguyên Sơ Ngưng Tụ\" và \"Bánh Quy Popo (Nhỏ) Thường ×20\". Xin lưu ý phần thưởng của những ngày không đăng nhập sẽ không được bù.\nLượt nhận đăng nhập hàng ngày được làm mới vào lúc 4:00 theo giờ máy chủ.\nNếu thời hạn còn lại của Khế Ước Truyền Thư từ 150 ngày trở xuống, bạn có thể gia hạn Khế Ước Truyền Thư và thời hạn hiệu lực sẽ được kéo dài thêm 30 ngày.\nNếu thời hạn hiệu lực của Khế Ước Truyền Thư vượt quá 150 ngày, bạn không thể gia hạn thêm."
+    "vi": "Ký kết Khế Ước Truyền Thư sẽ nhận ngay \"Tinh Hồng ×300\".\nTrong thời gian hiệu lực của Khế Ước Truyền Thư, khi nộp đơn hàng tại sàn giao dịch, thu nhập \"Xu Lấp Lánh\" tăng 5%.\nTrong thời gian hiệu lực của Khế Ước Truyền Thư, đăng nhập mỗi ngày để nhận \"Bí Hồng Tinh ×90\", \"Giọt Nguyên Sơ Ngưng Tụ\" và \"Bánh Quy Popo (Nhỏ) Thường ×20\". Xin lưu ý phần thưởng của những ngày không đăng nhập sẽ không được bù.\nLượt nhận đăng nhập hằng ngày được làm mới vào lúc 4:00 theo giờ máy chủ.\nNếu thời hạn còn lại của Khế Ước Truyền Thư từ 150 ngày trở xuống, bạn có thể gia hạn Khế Ước Truyền Thư và thời hạn hiệu lực sẽ được kéo dài thêm 30 ngày.\nNếu thời hạn hiệu lực của Khế Ước Truyền Thư vượt quá 150 ngày, bạn không thể gia hạn thêm."
   },
   {
     "cn": "「普罗米利亚游记」系统说明",
@@ -145162,12 +145167,12 @@
   {
     "cn": "",
     "jp": "【プロミリア漫遊記】\nこの漫遊記には、旅人たちがプロミリアで刻んだ足跡が記されている。そして今、あなたの足跡もまたそこに刻まれることになる……\n各シーズンのプロミリア漫遊記が開始されると、ベーシック漫遊記がデフォルトで解放されます。\n星臨者は「プレミアム漫遊記」または「漫遊記追憶」を購入することで、より多くの報酬を獲得できます。\n\n【漫遊記クエスト説明】\n星臨者は漫遊記クエストをクリアすることでマイルポイントを獲得し、漫遊記レベルを上げてより多くの報酬を入手できます。\n漫遊記クエストにはデイリークエスト、ウィークリークエスト、シーズンクエストが含まれます。なお、シーズンクエストのマイルポイントは週間ポイント上限にはカウントされません。\nデイリークエストは毎日サーバー時間 05:00に、ウィークリークエストは毎週月曜日の05:00に更新されます。\n各シーズンのプロミリア漫遊記は、レベルが上限に達するとそれ以上は上がりません。\n\n【注意事項】\n特殊な状況により「プレミアム漫遊記」や「漫遊記追憶」を重複購入した場合、または「プレミアム漫遊記」から「漫遊記追憶」へアップグレードした場合、即時獲得報酬は重複せず、購入価格相当の星虹が直接返還されます。\n当期のプロミリア漫遊記が終了した際、未受取の漫遊記レベル報酬がある場合は消失します。漫遊記の終了時間にご注意ください。",
-    "vi": "[Promilia Du Ký]\nCuốn du ký này ghi lại dấu chân của những lữ khách trên khắp Promilia. Và giờ đây, dấu chân của bạn cũng sẽ được khắc ghi vào đó...\nKhi Promilia Du Ký mỗi mùa bắt đầu, Du Ký Cơ Bản sẽ được mở khóa mặc định.\nTinh Lâm Giả có thể mua \"Du Ký Cao Cấp\" hoặc \"Du Ký Truy Ức\" để nhận thêm nhiều phần thưởng hơn.\n\n[Hướng dẫn nhiệm vụ Du Ký]\nTinh Lâm Giả có thể hoàn thành nhiệm vụ Du Ký để nhận điểm Hành Trình, nâng cấp Du Ký để nhận thêm nhiều phần thưởng.\nNhiệm vụ Du Ký bao gồm nhiệm vụ hàng ngày, nhiệm vụ hàng tuần và nhiệm vụ mùa. Lưu ý điểm Hành Trình từ nhiệm vụ mùa không tính vào giới hạn điểm hàng tuần.\nNhiệm vụ hàng ngày được làm mới vào lúc 05:00 hàng ngày theo giờ máy chủ, nhiệm vụ hàng tuần được làm mới vào lúc 05:00 thứ Hai hàng tuần.\nTrong mỗi mùa Promilia Du Ký, khi cấp độ đạt giới hạn sẽ không thể tăng thêm nữa.\n\n[Lưu ý]\nNếu do tình huống đặc biệt mà bạn mua trùng \"Du Ký Cao Cấp\" hoặc \"Du Ký Truy Ức\", hoặc nâng cấp từ \"Du Ký Cao Cấp\" lên \"Du Ký Truy Ức\", phần thưởng nhận ngay sẽ không cộng dồn và lượng Tinh Hồng tương đương giá mua sẽ được hoàn trả trực tiếp.\nKhi kỳ Promilia Du Ký hiện tại kết thúc, các phần thưởng cấp Du Ký chưa nhận sẽ biến mất. Vui lòng chú ý thời gian kết thúc của Du Ký."
+    "vi": "[Promilia Du Ký]\nCuốn du ký này ghi lại dấu chân của những lữ khách trên khắp Promilia. Và giờ đây, dấu chân của bạn cũng sẽ được khắc ghi vào đó...\nKhi Promilia Du Ký mỗi mùa bắt đầu, Du Ký Cơ Bản sẽ được mở khóa mặc định.\nTinh Lâm Giả có thể mua \"Du Ký Cao Cấp\" hoặc \"Du Ký Truy Ức\" để nhận thêm nhiều phần thưởng hơn.\n\n[Hướng dẫn nhiệm vụ Du Ký]\nTinh Lâm Giả có thể hoàn thành nhiệm vụ Du Ký để nhận điểm Hành Trình, nâng cấp Du Ký để nhận thêm nhiều phần thưởng.\nNhiệm vụ Du Ký bao gồm nhiệm vụ hằng ngày, nhiệm vụ hàng tuần và nhiệm vụ mùa. Lưu ý điểm Hành Trình từ nhiệm vụ mùa không tính vào giới hạn điểm hàng tuần.\nNhiệm vụ hằng ngày được làm mới vào lúc 05:00 hằng ngày theo giờ máy chủ, nhiệm vụ hàng tuần được làm mới vào lúc 05:00 thứ Hai hàng tuần.\nTrong mỗi mùa Promilia Du Ký, khi cấp độ đạt giới hạn sẽ không thể tăng thêm nữa.\n\n[Lưu ý]\nNếu do tình huống đặc biệt mà bạn mua trùng \"Du Ký Cao Cấp\" hoặc \"Du Ký Truy Ức\", hoặc nâng cấp từ \"Du Ký Cao Cấp\" lên \"Du Ký Truy Ức\", phần thưởng nhận ngay sẽ không cộng dồn và lượng Tinh Hồng tương đương giá mua sẽ được hoàn trả trực tiếp.\nKhi kỳ Promilia Du Ký hiện tại kết thúc, các phần thưởng cấp Du Ký chưa nhận sẽ biến mất. Vui lòng chú ý thời gian kết thúc của Du Ký."
   },
   {
     "cn": "【普罗米利亚游记】\n       这份游记记录着，旅人们在普罗米利亚的每一寸脚步。而现在，你的脚步也将出现在他们之间…\n每期普罗米利亚游记开启时，基础版游记默认解锁。\n星临者可通过购买豪华版游记或游记拾遗，来获取更多奖励。\n\n【游记任务说明】\n星临者可通过完成游记任务获得里程点数，从而提升游记等级，获取更多奖励。\n游记任务包含日常任务、周常任务、本期任务、其中本期任务的历程点数不会计入本周点数上限中。\n日常任务将在每天服务器时间04:00更新，周常任务将在每周一服务器时间04:00更新。\n每期普罗米利亚游记，等级达到上限后将不会再增加。\n\n【注意事项】\n如因特殊情况导致重复购买豪华版游记、游记拾遗或豪华版游记升级为游记拾遗，立即获得奖励将不会叠加，会直接返还对应购买价格的星虹。\n当期普罗米利亚游记到期结束时，若存在未领取的游记等级奖励，将直接消失。请星临者注意游记到期时间",
     "jp": "",
-    "vi": "[Promilia Du Ký]\nCuốn du ký này ghi lại dấu chân của những lữ khách trên khắp Promilia. Và giờ đây, dấu chân của bạn cũng sẽ được khắc ghi vào đó...\nKhi Promilia Du Ký mỗi mùa bắt đầu, Du Ký Cơ Bản sẽ được mở khóa mặc định.\nTinh Lâm Giả có thể mua \"Du Ký Cao Cấp\" hoặc \"Du Ký Truy Ức\" để nhận thêm nhiều phần thưởng hơn.\n\n[Hướng dẫn nhiệm vụ Du Ký]\nTinh Lâm Giả có thể hoàn thành nhiệm vụ Du Ký để nhận điểm Hành Trình, nâng cấp Du Ký để nhận thêm nhiều phần thưởng.\nNhiệm vụ Du Ký bao gồm nhiệm vụ hàng ngày, nhiệm vụ hàng tuần và nhiệm vụ mùa. Lưu ý điểm Hành Trình từ nhiệm vụ mùa không tính vào giới hạn điểm hàng tuần.\nNhiệm vụ hàng ngày được làm mới vào lúc 04:00 hàng ngày theo giờ máy chủ, nhiệm vụ hàng tuần được làm mới vào lúc 04:00 thứ Hai hàng tuần.\nTrong mỗi mùa Promilia Du Ký, khi cấp độ đạt giới hạn sẽ không thể tăng thêm nữa.\n\n[Lưu ý]\nNếu do tình huống đặc biệt mà bạn mua trùng \"Du Ký Cao Cấp\" hoặc \"Du Ký Truy Ức\", hoặc nâng cấp từ \"Du Ký Cao Cấp\" lên \"Du Ký Truy Ức\", phần thưởng nhận ngay sẽ không cộng dồn và lượng Tinh Hồng tương đương giá mua sẽ được hoàn trả trực tiếp.\nKhi kỳ Promilia Du Ký hiện tại kết thúc, các phần thưởng cấp Du Ký chưa nhận sẽ biến mất. Vui lòng chú ý thời gian kết thúc của Du Ký."
+    "vi": "[Promilia Du Ký]\nCuốn du ký này ghi lại dấu chân của những lữ khách trên khắp Promilia. Và giờ đây, dấu chân của bạn cũng sẽ được khắc ghi vào đó...\nKhi Promilia Du Ký mỗi mùa bắt đầu, Du Ký Cơ Bản sẽ được mở khóa mặc định.\nTinh Lâm Giả có thể mua \"Du Ký Cao Cấp\" hoặc \"Du Ký Truy Ức\" để nhận thêm nhiều phần thưởng hơn.\n\n[Hướng dẫn nhiệm vụ Du Ký]\nTinh Lâm Giả có thể hoàn thành nhiệm vụ Du Ký để nhận điểm Hành Trình, nâng cấp Du Ký để nhận thêm nhiều phần thưởng.\nNhiệm vụ Du Ký bao gồm nhiệm vụ hằng ngày, nhiệm vụ hàng tuần và nhiệm vụ mùa. Lưu ý điểm Hành Trình từ nhiệm vụ mùa không tính vào giới hạn điểm hàng tuần.\nNhiệm vụ hằng ngày được làm mới vào lúc 04:00 hằng ngày theo giờ máy chủ, nhiệm vụ hàng tuần được làm mới vào lúc 04:00 thứ Hai hàng tuần.\nTrong mỗi mùa Promilia Du Ký, khi cấp độ đạt giới hạn sẽ không thể tăng thêm nữa.\n\n[Lưu ý]\nNếu do tình huống đặc biệt mà bạn mua trùng \"Du Ký Cao Cấp\" hoặc \"Du Ký Truy Ức\", hoặc nâng cấp từ \"Du Ký Cao Cấp\" lên \"Du Ký Truy Ức\", phần thưởng nhận ngay sẽ không cộng dồn và lượng Tinh Hồng tương đương giá mua sẽ được hoàn trả trực tiếp.\nKhi kỳ Promilia Du Ký hiện tại kết thúc, các phần thưởng cấp Du Ký chưa nhận sẽ biến mất. Vui lòng chú ý thời gian kết thúc của Du Ký."
   },
   {
     "cn": "「祖灵战歌」活动说明",
@@ -145192,7 +145197,7 @@
   {
     "cn": "<size=26><b>◆参与条件◆</b></size>\n<size=24>完成「初见新芽山谷」任务「继续前行」环节</size>\n\n<size=26><b>◆活动规则◆</b></size>\n<size=24>活动「奇波侦查队」开启期间，星临者可通过星结指定奇波获得积分。每日目标积分达到一定程度后，可以领取对应奖励。\n活动内容将分7天依次开放更新，星临者在活动内容开放前已星结的奇波也会计入积分。\n\n寻找并星结清单上的奇波，整理报告领取报酬吧！</size>",
     "jp": "<size=26><b>◆参加条件◆</b></size>\n<size=24>クエスト「はじめての芽吹の谷」の「先へ進む」をクリア</size>\n\n<size=26><b>◆イベントルール◆</b></size>\n<size=24>イベント「キボ偵察隊」の開催期間中、星臨者は指定のキボとスターリンクすることでポイントを獲得できます。毎日の目標ポイントが一定数に達すると、対応する報酬を受け取ることができます。\nイベント内容は7日間に分けて順次解放・更新されます。イベント内容が解放される前に星臨者がすでにスターリンクしたキボもポイントにカウントされます。\n\nリストにあるキボを探してスターリンクし、レポートを整理して報酬を受け取りましょう！</size>",
-    "vi": "<size=26><b>◆Điều Kiện Tham Gia◆</b></size>\n<size=24>Hoàn thành bước \"Tiến về phía trước\" trong nhiệm vụ \"Lần Đầu Đến Thung Lũng Nảy Mầm\"</size>\n\n<size=26><b>◆Quy Tắc Sự Kiện◆</b></size>\n<size=24>Trong thời gian diễn ra sự kiện \"Đội Trinh Sát Kibo\", Tinh Lâm Giả có thể nhận điểm bằng cách thực hiện Tinh Thệ với các Kibo chỉ định. Khi đạt mức điểm mục tiêu hàng ngày, có thể nhận phần thưởng tương ứng.\nNội dung sự kiện sẽ được lần lượt mở khóa và cập nhật trong 7 ngày. Những Kibo mà Tinh Lâm Giả đã thực hiện Tinh Thệ trước khi nội dung sự kiện mở khóa cũng sẽ được tính điểm.\n\nHãy tìm các Kibo trong danh sách, thực hiện Tinh Thệ, tổng hợp báo cáo và nhận thưởng!</size>"
+    "vi": "<size=26><b>◆Điều Kiện Tham Gia◆</b></size>\n<size=24>Hoàn thành bước \"Tiến về phía trước\" trong nhiệm vụ \"Lần Đầu Đến Thung Lũng Nảy Mầm\"</size>\n\n<size=26><b>◆Quy Tắc Sự Kiện◆</b></size>\n<size=24>Trong thời gian diễn ra sự kiện \"Đội Trinh Sát Kibo\", Tinh Lâm Giả có thể nhận điểm bằng cách thực hiện Tinh Thệ với các Kibo chỉ định. Khi đạt mức điểm mục tiêu hằng ngày, có thể nhận phần thưởng tương ứng.\nNội dung sự kiện sẽ được lần lượt mở khóa và cập nhật trong 7 ngày. Những Kibo mà Tinh Lâm Giả đã thực hiện Tinh Thệ trước khi nội dung sự kiện mở khóa cũng sẽ được tính điểm.\n\nHãy tìm các Kibo trong danh sách, thực hiện Tinh Thệ, tổng hợp báo cáo và nhận thưởng!</size>"
   },
   {
     "cn": "「启行福利指南」说明",
@@ -145242,7 +145247,7 @@
   {
     "cn": "<size=26>◆选购之道◆</size>\n<size=24>游历过程中，千代可以在游历商店购买各种实用道具。\n合理利用手中的「资金」，规划未来的「债务」，\n让千代变得更强、获取更多出征积分、赢得更高额的奖金吧！</size>\n\n<size=26>◆软壳餐厅◆</size>\n<size=24>千代每日可以在「软壳餐厅」选购一份「甜品」和一份「菜肴」。\n美食虽好，可不能贪吃~\n\n「甜品」和「菜肴」可以为千代回复专注，\n还有可能获得其他增益。</size>\n\n<size=26>◆缤纷巡游团◆</size>\n<size=24>「缤纷巡游团」售卖帕莉莉的神秘祝福与道具，\n还可以观看帕米们表演的各种精彩故事。\n\n千代可在此进行不限次数的购买。\n\n「缤纷巡游团」的商品可以为千代带来属性提升，\n还有可能获得短期「机缘」。</size>\n\n<size=26>◆弗利斯集市◆</size>\n<size=24>「弗利斯集市」售卖各种修行设施与道具，\n千代可在此进行不限次数的购买。\n\n这些商品价格昂贵，\n不过有星临者做担保，千代可以先支付一小笔定金，\n在下次试炼后支付余款。\n\n集市上的商品可以提升千代日常修行的效果，\n还有可能获得长期「机缘」。</size>",
     "jp": "<size=26>◆買いものの極意◆</size>\n<size=24>遊歴中、千代は遊歴ショップで様々な実用アイテムを購入できます。\n手元の「資金」を上手く利用し、今後の「負債」も見越して、\n千代をさらに強化し、より多くの出征スコアを獲得して、より高額な賞金を手に入れましょう！</size>\n\n<size=26>◆メイメイハウス◆</size>\n<size=24>千代は毎日「メイメイハウス」で「スイーツ」と「料理」をそれぞれ1品ずつ購入できます。\n美味しいですが、食べ過ぎには注意ですよ～\n\n「スイーツ」と「料理」は千代の集中を回復し、\nその他のバフを獲得できる可能性もあります。</size>\n\n<size=26>◆カラフルパレード団◆</size>\n<size=24>「カラフルパレード団」ではパリリの神秘的な祝福やアイテムを販売しており、\nパミーたちが演じる様々な素晴らしい物語を見ることもできます。\n\n千代はここで何度でも購入可能です。\n\n「カラフルパレード団」の商品は千代のステータスを上昇させ、\n短期間の「機縁」を獲得できる可能性もあります。</size>\n\n<size=26>◆フリスのマルシェ◆</size>\n<size=24>「フリスのマルシェ」では様々な修行施設やアイテムを販売しており、\n千代はここで何度でも商品を購入できます。\n\nこれらの商品は高価ですが、\n星臨者が保証人になれば、千代は先に少額の手付金を支払い、\n残金は次回の試練後に支払うことができます。\n\n市場の商品は千代の日常修行の効果を高め、\n長期間の「機縁」を獲得できる可能性もあります。</size>",
-    "vi": "<size=26>◆Tuyệt chiêu mua sắm◆</size>\n<size=24>Trong lúc du Hành, Chiyo có thể mua nhiều vật phẩm hữu ích tại cửa hàng du Hành.\nHãy khéo léo tận dụng \"Ngân Quỹ\" hiện có và tính toán cả khoản \"Nợ\" sắp tới để cường hóa Chiyo mạnh hơn nữa, giành thật nhiều điểm xuất chinh và mang về tiền thưởng cao hơn!</size>\n\n<size=26>◆Quán Meimei◆</size>\n<size=24>Mỗi ngày Chiyo có thể mua 1 \"Món Tráng Miệng\" và 1 \"Món Ăn\" tại \"Quán Meimei\".\nTuy rất ngon nhưng nhớ đừng ăn quá đà nhé~\n\n\"Món Tráng Miệng\" và \"Món Ăn\" giúp hồi phục Tập Trung cho Chiyo, đồng thời có khả năng nhận thêm các hiệu ứng có lợi khác.</size>\n\n<size=26>◆Đoàn Diễu Hành Sắc Màu◆</size>\n<size=24>\"Đoàn Diễu Hành Sắc Màu\" bày bán chúc phúc thần bí của Pariri cùng nhiều vật phẩm, bạn còn có thể thưởng thức đủ mọi câu chuyện đặc sắc do các Pammy biểu diễn.\n\nChiyo có thể mua sắm tại đây bao nhiêu lần tùy thích.\n\nHàng hóa của \"Đoàn Diễu Hành Sắc Màu\" giúp tăng chỉ số cho Chiyo và có khả năng nhận được \"Cơ Duyên\" ngắn hạn.</size>\n\n<size=26>◆Chợ Phiên Fleece◆</size>\n<size=24>\"Chợ Phiên Fleece\" bày bán nhiều cơ sở tu luyện và vật phẩm khác nhau, Chiyo có thể mua hàng tại đây bao nhiêu lần tùy thích.\n\nNhững món hàng này có giá khá cao, nhưng nếu Tinh Lâm Giả đứng ra bảo lãnh, Chiyo có thể trả trước một khoản tiền cọc nhỏ và thanh toán phần còn lại sau kỳ thử thách tiếp theo.\n\nHàng hóa tại chợ giúp tăng hiệu quả tu luyện hàng ngày của Chiyo và có khả năng nhận được \"Cơ Duyên\" dài hạn.</size>"
+    "vi": "<size=26>◆Tuyệt chiêu mua sắm◆</size>\n<size=24>Trong lúc du Hành, Chiyo có thể mua nhiều vật phẩm hữu ích tại cửa hàng du Hành.\nHãy khéo léo tận dụng \"Ngân Quỹ\" hiện có và tính toán cả khoản \"Nợ\" sắp tới để cường hóa Chiyo mạnh hơn nữa, giành thật nhiều điểm xuất chinh và mang về tiền thưởng cao hơn!</size>\n\n<size=26>◆Quán Meimei◆</size>\n<size=24>Mỗi ngày Chiyo có thể mua 1 \"Món Tráng Miệng\" và 1 \"Món Ăn\" tại \"Quán Meimei\".\nTuy rất ngon nhưng nhớ đừng ăn quá đà nhé~\n\n\"Món Tráng Miệng\" và \"Món Ăn\" giúp hồi phục Tập Trung cho Chiyo, đồng thời có khả năng nhận thêm các hiệu ứng có lợi khác.</size>\n\n<size=26>◆Đoàn Diễu Hành Sắc Màu◆</size>\n<size=24>\"Đoàn Diễu Hành Sắc Màu\" bày bán chúc phúc thần bí của Pariri cùng nhiều vật phẩm, bạn còn có thể thưởng thức đủ mọi câu chuyện đặc sắc do các Pammy biểu diễn.\n\nChiyo có thể mua sắm tại đây bao nhiêu lần tùy thích.\n\nHàng hóa của \"Đoàn Diễu Hành Sắc Màu\" giúp tăng chỉ số cho Chiyo và có khả năng nhận được \"Cơ Duyên\" ngắn hạn.</size>\n\n<size=26>◆Chợ Phiên Fleece◆</size>\n<size=24>\"Chợ Phiên Fleece\" bày bán nhiều cơ sở tu luyện và vật phẩm khác nhau, Chiyo có thể mua hàng tại đây bao nhiêu lần tùy thích.\n\nNhững món hàng này có giá khá cao, nhưng nếu Tinh Lâm Giả đứng ra bảo lãnh, Chiyo có thể trả trước một khoản tiền cọc nhỏ và thanh toán phần còn lại sau kỳ thử thách tiếp theo.\n\nHàng hóa tại chợ giúp tăng hiệu quả tu luyện hằng ngày của Chiyo và có khả năng nhận được \"Cơ Duyên\" dài hạn.</size>"
   },
   {
     "cn": "「奇波对决中心」玩法说明",
@@ -145605,8 +145610,13 @@
     "vi": "Hoàn Thành Nhiệm Vụ"
   },
   {
-    "cn": "完成主线或支线任务，可以获得星识经验",
+    "cn": "",
     "jp": "メインクエストまたはサブクエストをクリアすると、星啓経験値を獲得できます",
+    "vi": "Hoàn thành Nhiệm Vụ Chính Tuyến hoặc Nhiệm Vụ Phụ để nhận EXP Tinh Khải."
+  },
+  {
+    "cn": "完成主线或支线任务，可以获得星识经验",
+    "jp": "",
     "vi": "Hoàn thành Nhiệm Vụ Chính hoặc Nhiệm Vụ Phụ để nhận EXP Tinh Khải."
   },
   {
@@ -145627,12 +145637,12 @@
   {
     "cn": "完成日常活跃任务",
     "jp": "デイリークエストをクリアする",
-    "vi": "Hoàn Thành Nhiệm Vụ Hàng Ngày"
+    "vi": "Hoàn Thành Nhiệm Vụ Hằng Ngày"
   },
   {
     "cn": "完成日常活跃任务，可以获得星识经验",
     "jp": "デイリークエストをクリアすると、星啓経験値を獲得できます",
-    "vi": "Hoàn thành Nhiệm Vụ Hàng Ngày để nhận EXP Tinh Khải."
+    "vi": "Hoàn thành Nhiệm Vụ Hằng Ngày để nhận EXP Tinh Khải."
   },
   {
     "cn": "消耗原初之流",
@@ -145642,7 +145652,7 @@
   {
     "cn": "完成「地区委托」中的「主线委托」、「日常委托」、「往厄残影」等任务，消耗原初之流，可以获得星识经验",
     "jp": "「エリアクエスト」の「メインストーリー依頼」、「デイリー依頼」、「災厄の残影」などのクエストをクリアし、原初の潮を消費すると、星啓経験値を獲得できます",
-    "vi": "Hoàn thành các \"Nhiệm Vụ Khu Vực\" như \"Ủy Thác Cốt Truyện Chính\", \"Ủy Thác Hàng Ngày\", \"Tàn Ảnh Tai Ương\" và tiêu hao Nguyên Sơ Chi Lưu để nhận EXP Tinh Khải."
+    "vi": "Hoàn thành các \"Nhiệm Vụ Khu Vực\" như \"Ủy Thác Chính Tuyến\", \"Ủy Thác Hằng Ngày\", \"Tàn Ảnh Tai Ương\" và tiêu hao Nguyên Sơ Chi Lưu để nhận EXP Tinh Khải."
   },
   {
     "cn": "提升角色等级",
@@ -146172,7 +146182,7 @@
   {
     "cn": "完成主线任务「{0}」解锁",
     "jp": "メインクエスト『{0}』をクリアすると解放",
-    "vi": "Mở khóa sau khi hoàn thành nhiệm vụ chính \"{0}\""
+    "vi": "Mở khóa sau khi hoàn thành nhiệm vụ chính tuyến \"{0}\""
   },
   {
     "cn": "迫近的阴影",
@@ -146272,42 +146282,42 @@
   {
     "cn": "主线委托·一",
     "jp": "メインストーリー依頼・1",
-    "vi": "Ủy Thác Cốt Truyện Chính I"
+    "vi": "Ủy Thác Chính Tuyến I"
   },
   {
     "cn": "主线委托·二",
     "jp": "メインストーリー依頼・2",
-    "vi": "Ủy Thác Cốt Truyện Chính II"
+    "vi": "Ủy Thác Chính Tuyến II"
   },
   {
     "cn": "主线委托·三",
     "jp": "メインストーリー依頼・3",
-    "vi": "Ủy Thác Cốt Truyện Chính III"
+    "vi": "Ủy Thác Chính Tuyến III"
   },
   {
     "cn": "主线委托·四",
     "jp": "メインストーリー依頼・4",
-    "vi": "Ủy Thác Cốt Truyện Chính IV"
+    "vi": "Ủy Thác Chính Tuyến IV"
   },
   {
     "cn": "主线委托·五",
     "jp": "メインストーリー依頼・5",
-    "vi": "Ủy Thác Cốt Truyện Chính V"
+    "vi": "Ủy Thác Chính Tuyến V"
   },
   {
     "cn": "主线委托·六",
     "jp": "メインストーリー依頼・6",
-    "vi": "Ủy Thác Cốt Truyện Chính VI"
+    "vi": "Ủy Thác Chính Tuyến VI"
   },
   {
     "cn": "主线委托·七",
     "jp": "メインストーリー依頼・7",
-    "vi": "Ủy Thác Cốt Truyện Chính VII"
+    "vi": "Ủy Thác Chính Tuyến VII"
   },
   {
     "cn": "主线委托·八",
     "jp": "メインストーリー依頼・8",
-    "vi": "Ủy Thác Cốt Truyện Chính VIII"
+    "vi": "Ủy Thác Chính Tuyến VIII"
   },
   {
     "cn": "首领挑战·一",
@@ -146622,7 +146632,7 @@
   {
     "cn": "完成主线委托 「{0}」",
     "jp": "メインストーリー依頼『{0}』をクリア",
-    "vi": "Hoàn thành ủy thác cốt truyện chính \"{0}\""
+    "vi": "Hoàn thành ủy thác chính tuyến \"{0}\""
   },
   {
     "cn": "1-1 离故土",
@@ -149082,12 +149092,12 @@
   {
     "cn": "主线委托·一",
     "jp": "メインストーリー依頼・一",
-    "vi": "Ủy Thác Cốt Truyện Chính I"
+    "vi": "Ủy Thác Chính Tuyến I"
   },
   {
     "cn": "完成主线委托 「1-1 离故土」",
     "jp": "メインストーリー依頼「1-1 故郷を離れて」をクリアする",
-    "vi": "Hoàn thành Ủy Thác Cốt Truyện Chính \"1-1 Rời Xa Quê Hương\""
+    "vi": "Hoàn thành Ủy Thác Chính Tuyến \"1-1 Rời Xa Quê Hương\""
   },
   {
     "cn": "挑战委托，不断向前！",
@@ -149097,77 +149107,77 @@
   {
     "cn": "主线委托·二",
     "jp": "メインストーリー依頼・二",
-    "vi": "Ủy Thác Cốt Truyện Chính II"
+    "vi": "Ủy Thác Chính Tuyến II"
   },
   {
     "cn": "完成主线委托 「1-4 居陌谷」",
     "jp": "メインストーリー依頼「1-4 未知の谷」をクリアする",
-    "vi": "Hoàn thành Ủy Thác Cốt Truyện Chính \"1-4 Thung Lũng Chưa Biết\""
+    "vi": "Hoàn thành Ủy Thác Chính Tuyến \"1-4 Thung Lũng Chưa Biết\""
   },
   {
     "cn": "主线委托·三",
     "jp": "メインストーリー依頼・三",
-    "vi": "Ủy Thác Cốt Truyện Chính III"
+    "vi": "Ủy Thác Chính Tuyến III"
   },
   {
     "cn": "完成主线委托 「1-8 逢星临」",
     "jp": "メインストーリー依頼「1-8 星の導き」をクリアする",
-    "vi": "Hoàn thành Ủy Thác Cốt Truyện Chính \"1-8 Dẫn Lối Của Tinh Tú\""
+    "vi": "Hoàn thành Ủy Thác Chính Tuyến \"1-8 Dẫn Lối Của Tinh Tú\""
   },
   {
     "cn": "主线委托·四",
     "jp": "メインストーリー依頼・四",
-    "vi": "Ủy Thác Cốt Truyện Chính IV"
+    "vi": "Ủy Thác Chính Tuyến IV"
   },
   {
     "cn": "完成主线委托 「2-4 万灵懵懂」",
     "jp": "メインストーリー依頼「2-4 万霊の黎明」をクリアする",
-    "vi": "Hoàn thành Ủy Thác Cốt Truyện Chính \"2-4 Bình Minh Vạn Linh\""
+    "vi": "Hoàn thành Ủy Thác Chính Tuyến \"2-4 Bình Minh Vạn Linh\""
   },
   {
     "cn": "主线委托·五",
     "jp": "メインストーリー依頼・五",
-    "vi": "Ủy Thác Cốt Truyện Chính V"
+    "vi": "Ủy Thác Chính Tuyến V"
   },
   {
     "cn": "完成主线委托 「2-7 铭继图腾」",
     "jp": "メインストーリー依頼「2-7 受け継がれた誓い」をクリアする",
-    "vi": "Hoàn thành Ủy Thác Cốt Truyện Chính \"2-7 Lời Thề Kế Thừa\""
+    "vi": "Hoàn thành Ủy Thác Chính Tuyến \"2-7 Lời Thề Kế Thừa\""
   },
   {
     "cn": "主线委托·六",
     "jp": "メインストーリー依頼・六",
-    "vi": "Ủy Thác Cốt Truyện Chính VI"
+    "vi": "Ủy Thác Chính Tuyến VI"
   },
   {
     "cn": "完成主线委托 「3-4 前路茫茫」",
     "jp": "メインストーリー依頼「3-4 未知の前路」をクリアする",
-    "vi": "Hoàn thành Ủy Thác Cốt Truyện Chính \"3-4 Tiền Lộ Mịt Mù\""
+    "vi": "Hoàn thành Ủy Thác Chính Tuyến \"3-4 Tiền Lộ Mịt Mù\""
   },
   {
     "cn": "主线委托·七",
     "jp": "メインストーリー依頼・七",
-    "vi": "Ủy Thác Cốt Truyện Chính VII"
+    "vi": "Ủy Thác Chính Tuyến VII"
   },
   {
     "cn": "完成主线委托 「3-7 狼神守望」",
     "jp": "メインストーリー依頼「3-7 大狼の守護」をクリアする",
-    "vi": "Hoàn thành Ủy Thác Cốt Truyện Chính \"3-7 Hộ Vệ Đại Lang\""
+    "vi": "Hoàn thành Ủy Thác Chính Tuyến \"3-7 Hộ Vệ Đại Lang\""
   },
   {
     "cn": "主线委托·八",
     "jp": "メインストーリー依頼・八",
-    "vi": "Ủy Thác Cốt Truyện Chính VIII"
+    "vi": "Ủy Thác Chính Tuyến VIII"
   },
   {
     "cn": "完成主线委托 「4-10 除狂厄」",
     "jp": "メインストーリー依頼「4-10 災厄の討滅」をクリアする",
-    "vi": "Hoàn thành Ủy Thác Cốt Truyện Chính \"4-10 Tiêu Diệt Tai Ương\""
+    "vi": "Hoàn thành Ủy Thác Chính Tuyến \"4-10 Tiêu Diệt Tai Ương\""
   },
   {
     "cn": "完成1次日常委托-基础材料-银光闪闪",
     "jp": "デイリー依頼-基本素材-銀の輝きを1回クリアする",
-    "vi": "Hoàn thành Ủy Thác Hàng Ngày - Nguyên Liệu Cơ Bản - Ánh Bạc Rạng Ngời 1 lần"
+    "vi": "Hoàn thành Ủy Thác Hằng Ngày - Nguyên Liệu Cơ Bản - Ánh Bạc Rạng Ngời 1 lần"
   },
   {
     "cn": "变强之路，离不开一砖一瓦的积累。",
@@ -149177,17 +149187,17 @@
   {
     "cn": "完成1次日常委托-基础材料-千锤百炼",
     "jp": "デイリー依頼-基本素材-千錘百錬を1回クリアする",
-    "vi": "Hoàn thành Ủy Thác Hàng Ngày - Nguyên Liệu Cơ Bản - Thiên Chùy Bách Luyện 1 lần"
+    "vi": "Hoàn thành Ủy Thác Hằng Ngày - Nguyên Liệu Cơ Bản - Thiên Chùy Bách Luyện 1 lần"
   },
   {
     "cn": "完成1次日常委托-基础材料-结晶萃取",
     "jp": "デイリー依頼-基本素材-結晶抽出を1回クリアする",
-    "vi": "Hoàn thành Ủy Thác Hàng Ngày - Nguyên Liệu Cơ Bản - Chiết Xuất Tinh Thể 1 lần"
+    "vi": "Hoàn thành Ủy Thác Hằng Ngày - Nguyên Liệu Cơ Bản - Chiết Xuất Tinh Thể 1 lần"
   },
   {
     "cn": "完成1次难度II的日常委托-首领挑战",
     "jp": "難易度IIのデイリー依頼-ボス挑戦を1回クリアする",
-    "vi": "Hoàn thành Ủy Thác Hàng Ngày - Khiêu Chiến Boss độ khó II 1 lần"
+    "vi": "Hoàn thành Ủy Thác Hằng Ngày - Khiêu Chiến Boss độ khó II 1 lần"
   },
   {
     "cn": "不畏强敌！",
@@ -149197,12 +149207,12 @@
   {
     "cn": "完成1次难度IV的日常委托-首领挑战",
     "jp": "難易度IVのデイリー依頼-ボス挑戦を1回クリアする",
-    "vi": "Hoàn thành Ủy Thác Hàng Ngày - Khiêu Chiến Boss độ khó IV 1 lần"
+    "vi": "Hoàn thành Ủy Thác Hằng Ngày - Khiêu Chiến Boss độ khó IV 1 lần"
   },
   {
     "cn": "完成1次难度VI的日常委托-首领挑战",
     "jp": "難易度VIのデイリー依頼-ボス挑戦を1回クリアする",
-    "vi": "Hoàn thành Ủy Thác Hàng Ngày - Khiêu Chiến Boss độ khó VI 1 lần"
+    "vi": "Hoàn thành Ủy Thác Hằng Ngày - Khiêu Chiến Boss độ khó VI 1 lần"
   },
   {
     "cn": "武备获取·二",
@@ -149212,7 +149222,7 @@
   {
     "cn": "完成1次难度III的日常委托-武备获取",
     "jp": "難易度IIIのデイリー依頼-装備品の獲得を1回クリアする",
-    "vi": "Hoàn thành Ủy Thác Hàng Ngày - Thu Thập Trang Bị độ khó III 1 lần"
+    "vi": "Hoàn thành Ủy Thác Hằng Ngày - Thu Thập Trang Bị độ khó III 1 lần"
   },
   {
     "cn": "武装到牙齿！",
@@ -149227,7 +149237,7 @@
   {
     "cn": "完成1次难度V的日常委托-武备获取",
     "jp": "難易度Vのデイリー依頼-装備品の獲得を1回クリアする",
-    "vi": "Hoàn thành Ủy Thác Hàng Ngày - Thu Thập Trang Bị độ khó V 1 lần"
+    "vi": "Hoàn thành Ủy Thác Hằng Ngày - Thu Thập Trang Bị độ khó V 1 lần"
   },
   {
     "cn": "武备获取·四",
@@ -149237,7 +149247,7 @@
   {
     "cn": "完成10次难度V的日常委托-武备获取",
     "jp": "難易度Vのデイリー依頼-装備品の獲得を10回クリアする",
-    "vi": "Hoàn thành Ủy Thác Hàng Ngày - Thu Thập Trang Bị độ khó V 10 lần"
+    "vi": "Hoàn thành Ủy Thác Hằng Ngày - Thu Thập Trang Bị độ khó V 10 lần"
   },
   {
     "cn": "武备获取·五",
@@ -149247,7 +149257,7 @@
   {
     "cn": "完成20次难度V的日常委托-武备获取",
     "jp": "難易度Vのデイリー依頼-装備品の獲得を20回クリアする",
-    "vi": "Hoàn thành Ủy Thác Hàng Ngày - Thu Thập Trang Bị độ khó V 20 lần"
+    "vi": "Hoàn thành Ủy Thác Hằng Ngày - Thu Thập Trang Bị độ khó V 20 lần"
   },
   {
     "cn": "危机讨伐·二",
@@ -149607,7 +149617,7 @@
   {
     "cn": "获赠家园后，你将开启一段全新的经营与创造之旅，继续完成主线任务吧~",
     "jp": "農園を譲り受けた今、星臨者は経営と創造の新たな旅路を歩みはじめることになる。さあ、引き続きメインストーリークエストをクリアしよう〜",
-    "vi": "Giờ đã tiếp quản Nông Trại, Tinh Lâm Giả sẽ bắt đầu hành trình mới của quản lý và sáng tạo. Nào, hãy tiếp tục hoàn thành nhiệm vụ Cốt Truyện Chính thôi~"
+    "vi": "Giờ đã tiếp quản Nông Trại, Tinh Lâm Giả sẽ bắt đầu hành trình mới của quản lý và sáng tạo. Nào, hãy tiếp tục hoàn thành Nhiệm Vụ Chính Tuyến thôi~"
   },
   {
     "cn": "星结奇波·二",
@@ -149842,7 +149852,7 @@
   {
     "cn": "完成1次日常委托-基础材料",
     "jp": "デイリー依頼-基本素材を1回完了する",
-    "vi": "Hoàn thành 1 lần Ủy Thác Hàng Ngày - Nguyên Liệu Cơ Bản"
+    "vi": "Hoàn thành 1 lần Ủy Thác Hằng Ngày - Nguyên Liệu Cơ Bản"
   },
   {
     "cn": "完成首领挑战",
@@ -149852,7 +149862,7 @@
   {
     "cn": "完成1次日常委托-首领挑战",
     "jp": "デイリー依頼-ボス挑戦を1回完了する",
-    "vi": "Hoàn thành 1 lần Ủy Thác Hàng Ngày - Khiêu Chiến Boss"
+    "vi": "Hoàn thành 1 lần Ủy Thác Hằng Ngày - Khiêu Chiến Boss"
   },
   {
     "cn": "危机讨伐·一",
@@ -150012,7 +150022,7 @@
   {
     "cn": "完成1次日常委托-武备获取",
     "jp": "デイリー依頼-装備品の獲得を1回完了する",
-    "vi": "Hoàn thành Ủy Thác Hàng Ngày - Nhận Trang Bị 1 lần"
+    "vi": "Hoàn thành Ủy Thác Hằng Ngày - Nhận Trang Bị 1 lần"
   },
   {
     "cn": "装备强化·一",
@@ -153892,7 +153902,7 @@
   {
     "cn": "<lbcenterDesc><b>于黑夜中燃起的不熄火焰</b></lbcenterDesc>远古时代的剥夺之兽帕尔曼·查查曾降下了永恒的「黑夜之灾」。\n它爬到极高的山顶上吞噬了乌尔，令黑暗笼罩大地，黑暗所到之处，剥夺之兽便会变得强大。\n只有打败帕尔曼·查查，让它吐出乌尔，才能让光明重归大地。可是在黑暗中，兽人们无法辨认方向，无法找到帕尔曼·查查究竟在哪里，而他们也被剥夺之兽袭击损伤惨重。为了能够帮助兽人，烈焰角牛们聚集了起来，燃起不会熄灭的火焰，让黑夜如白昼一般，以火焰引领大家前进的方向。\n然而火焰的存在也变成了剥夺之兽的靶子，一只只烈焰角牛在黑暗中倒下，它们被剥夺之兽啃食，头上的火苗摇摇欲坠，最初的烈焰角牛大军也逐渐变成了零星的几个火苗。但它们依然没有退却，最后一只烈焰角牛带领大家来到山顶上，用自己的火苗帮助大家击败了帕尔曼·查查，而它也就此化为了火星，整个烈焰角牛种群至此只剩下一只年幼的焰哞哞。\n帕尔曼·查查被打败，它在逃跑前吐出了乌尔。但乌尔的力量已经被吞噬殆尽，变成了一具黑黢黢的空壳，没有任何力量可言。于是，最后剩下的那只焰哞哞便钻进了乌尔里，用自己微弱的火焰重新点燃乌尔，而那些曾经死去的烈焰角牛也化身为灵，飞向乌尔，大地上于是重新拥有了光明。\n<lbcenterDesc><b>于亡者之水中以身躯铸成堤坝</b></lbcenterDesc>那邪恶的剥夺之兽帕尔曼·查查，并未因失败，而放弃对大地的破坏。\n它再度降下了「洪水之灾」，巨大洪水狂暴涌来，吞噬着陆地。\n喜欢水流的河狸仔们起初十分喜悦，然而渐渐的，它们却从水中品尝到了某些的腥咸味道，那是在洪水中失去亲人的兽人们留下的眼泪。河狸仔不喜欢水中这些咸咸的味道，它们对兽人们的痛苦感同身受，于是它们开始与兽人们一起修建堤坝。然而洪水比想象中猛烈，无论河狸仔多么努力地啃食树木建造堤坝，都会有更加汹涌的浪潮涌来。\n一只河狸仔游到水中看到了洪水的来源——那是一个被帕尔曼·查查撕咬出来的巨大地面空洞，地面世界与死者世界的界限被撕裂，因而「普切」中的水全部涌了上来。这些亡者之水会将所有生者卷走，最终大地上将再无生灵。然而那片空洞却不是能用普通的木材、石料填补的，于是河狸大师率领着河狸仔与波河狸进入水中，用身体填补大地的空洞。这是它们至高的建筑杰作，也是它们团结的最好证明。\n当整个空洞被填满，亡者之水不再向地面涌出，乌尔蒸发掉了多余的水分，陆地与河流的界限再次分明。河狸仔们建造的堤坝耸立在陆地上，只是已经没有了河狸仔的身影。\n<lbcenterDesc><b>于恒冰之途令繁花重绽</b></lbcenterDesc>曾经大地上锦约与丰约自然轮回，植物在丰约缩在地里，到锦约发芽、开花，到下一年的锦约结满果实。然而帕尔曼·查查降下了「恒冰之灾」，它呼出的寒气，让地面上凝结出厚重且无法融化的冰层。地面上的植物都畏惧严寒的力量，深埋地下，不愿再生长，锦约于是不再到来。\n祖赞卡向祖灵们询问如何才能令恒冰破裂、令温暖之日重临？祖灵回答，只有生长的力量才能使冰层破壳。\n祖赞卡尝试与植物们对话，却只听到一片沉默。此时调皮的萝冠灵狐却发出了叫声，它告诉祖赞卡，植物们并非不愿意生长，只是被冰封太久失去了力量。它于是将自己的力量分给深埋底下的种子，并轻声细语地安抚它们，种子获得了力量颤抖着破土而出，最后终于顶裂冰层。\n那之后萝冠灵狐便带着小草狐和蓬尾狐们踏上了漫长的恒冰之途。它们轻柔地与每一株植物对话，分享自己的力量，让它们重新拥有破土而生的力量和勇气。冰层一点点破碎，然而萝冠灵狐们也越来越疲惫，但它们还是坚持着鼓励完最后一粒种子。\n当锦约再次到来，微风拂过，大地重新焕发生机，只有萝冠灵狐和它的族人们躺倒在柔软的草地上，嘴角露出幸福的笑容，陷入了永远的沉睡。",
     "jp": "<lbcenterDesc><b>闇夜に消えぬ炎を灯した者</b></lbcenterDesc>太古の略奪の獣、ファルマン・チャチャは永遠に続く『闇夜の災い』をもたらした。\nファルマン・チャチャは高い山頂に登るとウルを喰らい、大地を闇で覆った。闇のなかで略奪の獣は力を増す。\nファルマン・チャチャを倒してウルを吐き出させなければ、大地に光は戻らない。しかし、闇のなかで獣人たちは方向を見失い、ファルマン・チャチャの居場所がわからぬまま略奪の獣の襲撃で深手を負ってしまった。タウリックは彼らを救うために集い、消えることのない炎を燃え上がらせて闇夜を白昼のごとく照らし、その炎でもって進むべき道筋を示した。\nだが、略奪の獣は炎を目印としてタウリックたちに襲いかかった。タウリックたちは次々と闇に倒れ、略奪の獣に食いちぎられた。頭上の炎は揺らめき、かつての頼もしいタウリックの群れはわずかな火種にまで減ってしまった。しかし、それでも彼らは退かなかった。最後のタウリックは仲間たちを山頂へ導き、みずからの炎でファルマン・チャチャを倒すと小さな火種となって消えてしまった。タウリックの群れに残されたのはまだ幼い一頭のモーモだけとなった。\n敗れたファルマン・チャチャは逃げるまえにウルを吐き出した。だが、ウルの力はすでに奪い尽くされ、黒ずんだ空っぽの殻と化していてなんの力も残されてはいなかった。最後に残されたモーモはウルのなかに潜り込み、みずからの微かな炎でウルの火を再び灯した。死んだタウリックたちもアウラとなってウルのもとへ舞い上がった。こうして大地は再び光を取り戻したのだ。 \n<lbcenterDesc><b>死者の水のなかで、みずからの体を堤防とした者たち</b></lbcenterDesc>邪悪なる略奪の獣ファルマン・チャチャは、敗れてもなお大地の破壊を諦めてはいなかった。\nファルマン・チャチャは大地に再び『洪水の災い』をもたらした。巨大な洪水が激しい勢いで押し寄せて、陸を飲み込んだ。\n水を愛するビリバーたちははじめこそ大いに喜んだが、それも水に混じる塩辛さに気づくまでのこと――それは洪水で家族を失った獣人たちの涙だった。ビリバーはこの味を嫌い、獣人たちの苦しみを思って、彼らとともに堤防を築きはじめた。だが、洪水は彼らが思うよりずっと激しく、ビリバーたちがどれほど懸命に木をかじって堤防を築いても、さらなる大波が押し寄せてきた。\nそんななか一頭のビリバーが潜った水のなかで洪水の原因を見つけた――それはファルマン・チャチャが噛み裂いた地底の大きな穴だった。地上にある生者の世界と地下にある死者の世界の境界が引き裂かれたせいで、『プチェ』の水がすべて流れ込んでいたのだ。死者の世界の水はすべての生者を飲み込み、やがて地上を虚無の地とする。ただの木や石ではその穴を埋めることはできない。マスティーバはビリバーとウェイバーを率いて水に潜り、みずからの体でその穴を埋めた。それは彼らの最高の建築傑作で、結束の証でもあった。\n穴が塞がれ死者の世界の水が地上に流れなくなると、ウルが増えすぎた水を蒸発させて陸と川の境界が戻った。ビリバーたちが築いた堤防は変わらず陸にそびえたっていたが、そこにビリバーたちの姿はなかった。\n<lbcenterDesc><b>永久凍土の道に花を咲かせた者</b></lbcenterDesc>かつて大地には錦朔と豊朔の自然な巡りがあった。植物は豊朔に地中で眠りにつき、錦朔に芽吹いて花を咲かせ、そして次の錦朔には実を結んで大地に満ちる。しかし、ファルマン・チャチャは『凍土の災い』をもたらし、吐く息で大地に分厚く溶けない氷を張った。地上の植物は冷気を恐れて地中に深く潜り、再び芽吹くことを拒んだ。こうして、錦朔は訪れなくなった。\nソザンカは御霊に問うた――「どうすればあの氷を砕き、暖かな日々を取り戻せるのか？」御霊はこう答えた――「芽吹きの力だけが氷を破ることができる」\nソザンカは植物たちに語りかけたが、返ってくるのは沈黙だけだった。そのとき、悪戯好きなクローネックが鳴き声をあげた。クローネックはソザンカに、植物たちは芽吹くことを拒んでいるのではなく、長く氷に閉じ込められていたせいで力を失ってしまっただけだと教えた。クローネックはみずからの力を深く埋もれた種に分け与え、優しく語りかけて慰めた。種はついに力を得て、震えながら土を破り、氷を押し上げて割った。\nそしてクローネックはリーフォとフラテールを連れて、長い永久凍土の道を歩き出した。彼らは目にした植物すべてに優しく語りかけてみずからの力を分け与え、再び土を破って生きる力と勇気を取り戻させた。氷はすこしずつ砕けていったが、クローネックたちは次第に弱っていった。それでもクローネックたちは最後の種が芽吹くまで励まし続けた。\n再び錦朔が訪れたとき、大地はそよ風の息吹を取り戻していた。クローネックとその群れは柔らかな草原に横たわり、口元に幸せそうな笑みを浮かべたまま永遠の眠りへと落ちていった。",
-    "vi": "<lbcenterDesc><b>Kẻ Thắp Ngọn Lửa Bất Diệt Trong Đêm Tối</b></lbcenterDesc>Cổ thú cướp bóc Falman Chacha đã mang đến \"Tai Họa Đêm Tối\" bất tận.\nFalman Chacha trèo lên đỉnh núi cao nuốt chửng Uru, bao phủ đại địa trong bóng tối. Trong bóng tối, lũ thú cướp bóc ngày càng mạnh mẽ.\nNếu không đánh bại Falman Chacha để buộc nó nhả Uru ra, ánh sáng sẽ không thể trở lại đại địa. Nhưng trong màn đêm, các Thú Nhân mất phương hướng, chưa kịp biết Falman Chacha ẩn nấp nơi đâu đã bị lũ thú cướp bóc tập kích trọng thương. Đàn Taurick tụ hội để cứu giúp họ, thắp lên ngọn lửa bất diệt soi sáng đêm đen như ban ngày, dùng chính ngọn lửa ấy chỉ dẫn lối đi phía trước.\nThế nhưng, lũ thú cướp bóc lại lấy ánh lửa làm mục tiêu mà lao vào tấn công đàn Taurick. Từng con Taurick lần lượt ngã xuống trong bóng tối, bị lũ thú cướp bóc xé xác. Ngọn lửa trên đầu chập chờn, bầy Taurick hùng mạnh thuở nào nay chỉ còn sót lại vài đốm lửa tàn. Dẫu vậy, chúng vẫn không lùi bước. Con Taurick cuối cùng dẫn dắt đồng đội lên tới đỉnh núi, dùng ngọn lửa của chính mình đánh bại Falman Chacha rồi tan biến thành một đốm tàn tro nhỏ bé. Cả bầy Taurick chỉ còn sót lại duy nhất một chú Flamoo còn rất nhỏ.\nFalman Chacha bại trận đã nhả Uru ra trước khi bỏ chạy. Nhưng sức mạnh của Uru đã bị rút cạn, chỉ còn là lớp vỏ trống rỗng đen sạm chẳng còn chút sinh lực. Chú Flamoo cuối cùng bèn chui vào bên trong Uru, dùng ngọn lửa yếu ớt của chính mình thắp sáng lại ngọn lửa của Uru. Những Taurick đã hy sinh cũng hóa thành Linh Khí bay lên bên cạnh Uru. Nhờ thế, đại địa đã tìm lại được ánh sáng. \n<lbcenterDesc><b>Những Kẻ Lấy Thân Mình Làm Đê Chắn Giữa Dòng Nước Của Cõi Chết</b></lbcenterDesc>Ác thú cướp bóc Falman Chacha dẫu bại trận vẫn không từ bỏ dã tâm hủy diệt đại địa.\nFalman Chacha lại giáng xuống đại địa \"Tai Họa Hồng Thủy\". Cơn đại hồng thủy cuồn cuộn ập tới nhấn chìm đất liền.\nĐàn Beaver vốn yêu nước ban đầu vô cùng thích thú, cho đến khi nhận ra vị mặn chát hòa trong dòng nước -- đó chính là nước mắt của những Thú Nhân mất gia đình trong cơn lũ. Beaver ghét vị mặn ấy, thương cảm nỗi thống khổ của các Thú Nhân nên bắt đầu cùng họ đắp đê. Nhưng cơn lũ dữ dội hơn chúng tưởng rất nhiều; dù Beaver ra sức gặm gỗ dựng đê đến đâu, những con sóng lớn hơn vẫn cứ ào ạt ập tới.\nGiữa lúc ấy, một chú Beaver lặn xuống nước đã tìm ra nguyên nhân của trận lũ -- một hố sâu khổng lồ dưới lòng đất do Falman Chacha cắn xé tạo nên. Vì ranh giới giữa thế giới người sống trên mặt đất và thế giới người chết dưới lòng đất bị xé toạc, toàn bộ nước từ \"Puche\" đã tràn lên. Dòng nước của cõi chết sẽ nuốt chửng mọi sinh linh, biến mặt đất thành vùng đất hư vô. Gỗ đá tầm thường không thể lấp nổi cái hố đó. Master Beaver dẫn đầu Beaver và Weiber lặn xuống đáy nước, dùng chính thân thể mình lấp kín lỗ hổng ấy. Đó là kiệt tác kiến trúc vĩ đại nhất của chúng, và cũng là minh chứng cho tình đoàn kết.\nKhi lỗ hổng được bịt kín và nước cõi chết ngừng tràn lên, Uru làm bốc hơi lượng nước dư thừa, khôi phục ranh giới giữa đất liền và sông ngòi. Con đê Beaver dựng nên vẫn sừng sững trên mặt đất như xưa, nhưng bóng dáng của những chú Beaver thì không còn thấy đâu nữa.\n<lbcenterDesc><b>Kẻ Khiến Hoa Nở Trên Con Đường Băng Giá Vĩnh Cửu</b></lbcenterDesc>Thuở xưa, đại địa vốn có vòng tuần hoàn tự nhiên giữa Cẩm Kỳ và Phong Kỳ. Thực vật ngủ yên dưới lòng đất vào Phong Kỳ, nảy mầm nở hoa vào Cẩm Kỳ, rồi đến Cẩm Kỳ kế tiếp lại kết trái trĩu cành khắp mặt đất. Nhưng Falman Chacha đã mang đến \"Tai Họa Băng Giá\", dùng hơi thở phủ lên đại địa lớp băng dày vĩnh cửu không tan. Thực vật trên mặt đất sợ hãi cái lạnh, chui sâu xuống lòng đất và từ chối nảy mầm trở lại. Thế là Cẩm Kỳ chẳng còn ghé thăm nữa.\nSozanka hỏi Ngài Ngự Linh: \"Làm sao mới có thể phá tan lớp băng kia, mang những ngày ấm áp trở lại?\" Ngài Ngự Linh đáp: \"Chỉ có sức mạnh của sự nảy mầm mới có thể phá vỡ băng giá.\"\nSozanka cất tiếng gọi thực vật, nhưng đáp lại chỉ là sự im lặng. Đúng lúc ấy, một chú Corovulpe tinh nghịch cất tiếng kêu. Corovulpe nói với Sozanka rằng thực vật không phải từ chối nảy mầm, mà chỉ vì bị giam cầm dưới lớp băng quá lâu nên đã cạn kiệt sức lực. Corovulpe san sẻ sức mạnh của chính mình cho những hạt giống vùi sâu, dịu dàng trò chuyện và an ủi chúng. Cuối cùng hạt giống đã có lại sức mạnh, run rẩy đội đất vươn lên, đẩy nứt lớp băng dày.\nRồi Corovulpe dẫn theo Leafo và Floratail bước đi trên con đường băng giá vĩnh cửu dài đằng đẵng. Chúng dịu dàng trò chuyện với mọi loài cây gặp trên đường, san sẻ sức mạnh để chúng lấy lại sinh lực và dũng khí phá đất vươn lên. Lớp băng dần vỡ tan từng chút một, nhưng đám Corovulpe cũng ngày càng kiệt sức. Dẫu vậy, chúng vẫn tiếp tục cổ vũ cho đến khi hạt giống cuối cùng nảy mầm.\nKhi Cẩm Kỳ trở lại, đại địa đã tìm lại hơi thở của làn gió nhẹ. Corovulpe cùng bầy đàn nằm xuống thảm cỏ mềm mại, mang theo nụ cười hạnh phúc trên môi mà chìm vào giấc ngủ vĩnh hằng."
+    "vi": "<lbcenterDesc><b>Kẻ Thắp Ngọn Lửa Bất Diệt Trong Đêm Tối</b></lbcenterDesc>Cổ thú cướp bóc Falman Chacha đã mang đến \"Tai Họa Đêm Tối\" bất tận.\nFalman Chacha trèo lên đỉnh núi cao nuốt chửng Uru, bao phủ đại địa trong bóng tối. Trong bóng tối, lũ thú cướp bóc ngày càng mạnh mẽ.\nNếu không đánh bại Falman Chacha để buộc nó nhả Uru ra, ánh sáng sẽ không thể trở lại đại địa. Nhưng trong màn đêm, các Thú Nhân mất phương hướng, chưa kịp biết Falman Chacha ẩn nấp nơi đâu đã bị lũ thú cướp bóc tập kích trọng thương. Đàn Taurick tụ hội để cứu giúp họ, thắp lên ngọn lửa bất diệt soi sáng đêm đen như ban ngày, dùng chính ngọn lửa ấy chỉ dẫn lối đi phía trước.\nThế nhưng, lũ thú cướp bóc lại lấy ánh lửa làm mục tiêu mà lao vào tấn công đàn Taurick. Từng con Taurick lần lượt ngã xuống trong bóng tối, bị lũ thú cướp bóc xé xác. Ngọn lửa trên đầu chập chờn, bầy Taurick hùng mạnh thuở nào nay chỉ còn sót lại vài đốm lửa tàn. Dẫu vậy, chúng vẫn không lùi bước. Con Taurick cuối cùng dẫn dắt đồng đội lên tới đỉnh núi, dùng ngọn lửa của chính mình đánh bại Falman Chacha rồi tan biến thành một đốm tàn tro nhỏ bé. Cả bầy Taurick chỉ còn sót lại duy nhất một chú Flamoo còn rất nhỏ.\nFalman Chacha bại trận đã nhả Uru ra trước khi bỏ chạy. Nhưng sức mạnh của Uru đã bị rút cạn, chỉ còn là lớp vỏ trống rỗng đen sạm chẳng còn chút sinh lực. Chú Flamoo cuối cùng bèn chui vào bên trong Uru, dùng ngọn lửa yếu ớt của chính mình thắp sáng lại ngọn lửa của Uru. Những Taurick đã hy sinh cũng hóa thành Linh Khí bay lên bên cạnh Uru. Nhờ thế, đại địa đã tìm lại được ánh sáng. \n<lbcenterDesc><b>Những Kẻ Lấy Thân Mình Làm Đê Chắn Giữa Dòng Nước Của Cõi Chết</b></lbcenterDesc>Ác thú cướp bóc Falman Chacha dẫu bại trận vẫn không từ bỏ dã tâm hủy diệt đại địa.\nFalman Chacha lại giáng xuống đại địa \"Tai Họa Hồng Thủy\". Cơn đại hồng thủy cuồn cuộn ập tới nhấn chìm đất liền.\nĐàn Beaver vốn yêu nước ban đầu vô cùng thích thú, cho đến khi nhận ra vị mặn chát hòa trong dòng nước -- đó chính là nước mắt của những Thú Nhân mất gia đình trong cơn lũ. Beaver ghét vị mặn ấy, thương cảm nỗi thống khổ của các Thú Nhân nên bắt đầu cùng họ đắp đê. Nhưng cơn lũ dữ dội hơn chúng tưởng rất nhiều; dù Beaver ra sức gặm gỗ dựng đê đến đâu, những con sóng lớn hơn vẫn cứ ào ạt ập tới.\nGiữa lúc ấy, một chú Beaver lặn xuống nước đã tìm ra nguyên nhân của trận lũ -- một hố sâu khổng lồ dưới lòng đất do Falman Chacha cắn xé tạo nên. Vì ranh giới giữa thế giới người sống trên mặt đất và thế giới người chết dưới lòng đất bị xé toạc, toàn bộ nước từ \"Puche\" đã tràn lên. Dòng nước của cõi chết sẽ nuốt chửng mọi sinh linh, biến mặt đất thành vùng đất hư vô. Gỗ đá tầm thường không thể lấp nổi cái hố đó. Master Beaver dẫn đầu Beaver và Weiber lặn xuống đáy nước, dùng chính thân thể mình lấp kín lỗ hổng ấy. Đó là kiệt tác kiến trúc vĩ đại nhất của chúng, và cũng là minh chứng cho tình đoàn kết.\nKhi lỗ hổng được bịt kín và nước cõi chết ngừng tràn lên, Uru làm bốc hơi lượng nước dư thừa, khôi phục ranh giới giữa đất liền và sông ngòi. Con đê Beaver dựng nên vẫn sừng sững trên mặt đất như xưa, nhưng bóng dáng của những chú Beaver thì không còn thấy đâu nữa.\n<lbcenterDesc><b>Kẻ Khiến Hoa Nở Trên Con Đường Băng Giá Vĩnh Cửu</b></lbcenterDesc>Thuở xưa, đại địa vốn có vòng tuần hoàn tự nhiên giữa Cẩm Kỳ và Phong Kỳ. Thực vật ngủ yên dưới lòng đất vào Phong Kỳ, nảy mầm nở hoa vào Cẩm Kỳ, rồi đến Cẩm Kỳ kế tiếp lại kết trái trĩu cành khắp mặt đất. Nhưng Falman Chacha đã mang đến \"Tai Họa Băng Giá\", dùng hơi thở phủ lên đại địa lớp băng dày vĩnh cửu không tan. Thực vật trên mặt đất sợ hãi cái lạnh, chui sâu xuống lòng đất và từ chối nảy mầm trở lại. Thế là Cẩm Kỳ chẳng còn ghé thăm nữa.\nSozanka hỏi Ngài Ngự Linh: \"Làm sao mới có thể phá tan lớp băng kia, mang những ngày ấm áp trở lại?\" Ngài Ngự Linh đáp: \"Chỉ có sức mạnh của sự nảy mầm mới có thể phá vỡ băng giá.\"\nSozanka cất tiếng gọi thực vật, nhưng đáp lại chỉ là sự im lặng. Đúng lúc ấy, một chú Corovulpe tinh nghịch cất tiếng kêu. Corovulpe nói với Sozanka rằng thực vật không phải từ chối nảy mầm, mà chỉ vì bị giam cầm dưới lớp băng quá lâu nên đã cạn kiệt sức lực. Corovulpe san sẻ sức mạnh của chính mình cho những hạt giống vùi sâu, dịu dàng trò chuyện và an ủi chúng. Cuối cùng hạt giống đã có lại sức mạnh, run rẩy đội đất vươn lên, đẩy nứt lớp băng dày.\nRồi Corovulpe dẫn theo Leafox và Floratail bước đi trên con đường băng giá vĩnh cửu dài đằng đẵng. Chúng dịu dàng trò chuyện với mọi loài cây gặp trên đường, san sẻ sức mạnh để chúng lấy lại sinh lực và dũng khí phá đất vươn lên. Lớp băng dần vỡ tan từng chút một, nhưng đám Corovulpe cũng ngày càng kiệt sức. Dẫu vậy, chúng vẫn tiếp tục cổ vũ cho đến khi hạt giống cuối cùng nảy mầm.\nKhi Cẩm Kỳ trở lại, đại địa đã tìm lại hơi thở của làn gió nhẹ. Corovulpe cùng bầy đàn nằm xuống thảm cỏ mềm mại, mang theo nụ cười hạnh phúc trên môi mà chìm vào giấc ngủ vĩnh hằng."
   },
   {
     "cn": "守则一 祭祀祖先与祖灵时，应心怀敬畏\n守则二 珍惜族人生命\n守则三 不可以浪费食物\n守则四 远离卡拉玛娜以北的禁区\n守则五 在狩猎时，应当相互合作\n守则六 不能狩猎照顾幼崽的猎物和猎物幼崽\n守则七 不可以伤害白狼\n守则八 塔娜圆满的夜晚，不可以踢别人屁股\n守则九 禁止半夜去舔菜鸡的叶片\n守则十 打雷时，不要大声说话",
@@ -154177,7 +154187,7 @@
   {
     "cn": "<lbcenterDesc><b>【弗利斯丰获之厅拍卖行】奇物保价专场精品选粹</b></lbcenterDesc>本场拍卖会主要拍卖一些常用、保值的保价拍品，拍品均有弗利斯居民提供。各拍品价格区间相差很大，拍品类别也千奇百怪，从半瓶奇波绒毛柔顺剂、手工陶泥制品到家传彩珀项链，应有尽有。\n\n以下为本场上拍的保价奇物：\n\n……\nLot59：十手心愿花\n年代：当代\n尺寸：3*2.5*35\n起拍价：900尤尼\n拍品介绍：单枝布制假花，共有9枚花瓣，8枚叶片，花枝内为空铁丝，外面缠绕细密软绒制成的丝线。其保价之处源于它的结实耐用、永不凋谢，以及转手了十任拥有者的悠久历史。\n\n<i>不会凋谢的布制花束，通常会被放在主人的珍视之物上，蕴含着希望美好事物永存的心愿。这枝花在一任又一任拥有者的手中传递，但那些曾经被珍视、许愿能一直留存的宝贵之物却已然不见踪影。</i>\n\n藏品来源：廉价花艺坊<lbimg>UI/Texture/ReadingsPic/tex_illustratedbook_readings_bookbanner05.png</lbimg>\n\nLot78：普通奇波箱\n年代：当代\n尺寸：30*30*40\n起拍价：60尤尼\n拍品介绍：一个画着可爱奇波笑容的普通箱子，尺寸略微狭小，边角还有点残破，然而却成为很多奇波梦想中最甜美的睡床。\n\n<i>这是一个普通的箱子，废品回收店的老板也不明白它为什么这么受欢迎。迄今为止，没有一个奇波能抵挡它的魔力。曾参与拍卖的人声情并茂地讲述了当时的情况——拍卖师打开箱子，在里面发现了挤在一起的一只乌咪、一只布鲁达、一只雪球、一只目绒兔和四只糖鸟，没有人知道它们是什么时候塞进去的——而体型巨大的叶冠驼也试图把脚塞进里面。</i>\n\n藏品来源：废品回收店<lbimg>UI/Texture/ReadingsPic/tex_illustratedbook_readings_bookbanner04.png</lbimg>……",
     "jp": "<lbcenterDesc><b>【フリスハーベストホールオークションハウス】奇物価値保証付き特集オークション　選りすぐりの逸品</b></lbcenterDesc>本オークションでは日常的に使用され、価値が保たれる価値保証付きの品を出品する。競売品はすべてフリスの住民より提供されるものだ。各競売品の価格帯は大きく異なっており、カテゴリーも多岐にわたる。キボ用毛艶柔軟剤半ボトルから、手作りの陶土製品、家伝の彩色琥珀ネックレスまで、あらゆる品が揃っている。\n\n以下に本オークション出品の保証価格付き奇物を紹介：\n\n……\nLot59：テンスハンド　願いの花\n年代：現代\nサイズ：3×2.5×35\n開始価格：900ユニ\n競売品説明：布製の造花一本。花びら9枚、葉8枚付き。花茎は中空のワイヤーが使われており、外側にはふわふわの綿毛で作られた糸が絡みついている。価格保証ができる理由は、頑丈で長持ちする性質、決して枯れない特性、そして十名の所有者を経てきた長い歴史にある。\n<i>枯れない布製の花束は、通常持ち主が大切にしているものの上に置かれ、美しいものが永遠に続くことを願う気持ちが込められている。この花は次々と所有者を変えたが、かつて大切にされ、永遠に残していけるようにと願われた貴重な品々は、いずれもどこかへと消えていった。</i>\n所蔵元：格安花屋<lbimg>UI/Texture/ReadingsPic/tex_illustratedbook_readings_bookbanner05.png</lbimg>\n\nLot78：普通のキボ段ボール\n年代：現代\nサイズ：30×30×40\n開始価格：60ユニ\n競売品説明：愛らしいキボの笑顔が描かれた普通の紙段ボール。サイズは通常サイズよりすこし小さく、角がすこし傷んでいるが、多くのキボが夢見るような最高の寝床となっている。\n<i>ただこれはごく普通の紙箱で、廃品回収店のボスもなぜこれほど人気なのか理解できない。これまで、この段ボールの魔力に抗えるキボは一体もいなかった。かつてオークションに参加した者は、当時の様子を感動的に語った――競売人が箱を開けると、なかにはウミィ1体、ブルーダ1体、スノボウ1体、メロウミー1体そして糖鳥4羽がぎゅうぎゅうに詰まっていたのだ。いつ入ったのかだれも知らない。そして最後にはなんと――巨大なカメレウスまでもが足を押し込もうとしたそうだ。</i>\n所蔵元：廃品回収店<lbimg>UI/Texture/ReadingsPic/tex_illustratedbook_readings_bookbanner04.png</lbimg>……",
-    "vi": "<lbcenterDesc><b>[Nhà Đấu Giá Đại Sảnh Thu Hoạch Fleece] Đấu Giá Chuyên Đề Kỳ Vật Bảo Đảm Giá Trị -- Tuyển Chọn Tuyệt Phẩm</b></lbcenterDesc>Phiên đấu giá này trưng bày các vật phẩm sử dụng thường ngày có bảo đảm giá trị. Toàn bộ hiện vật đấu giá đều do cư dân Fleece cung cấp. Mức giá của từng hiện vật chênh lệch rất lớn và chủng loại vô cùng đa dạng, từ nửa chai dầu làm mượt lông Kibo, đồ gốm đất nung thủ công cho đến dây chuyền hổ phách màu gia truyền, thứ gì cũng có.\n\nDưới đây là các kỳ vật bảo đảm giá trị góp mặt trong phiên đấu giá:\n\n...\nLot 59: Đóa Hoa Ước Nguyện Qua Mười Đời Chủ\nNiên đại: Hiện đại\nKích thước: 3×2.5×35\nGiá khởi điểm: 900 Uni\nMô tả hiện vật: Một cành hoa giả bằng vải gồm 9 cánh hoa và 8 chiếc lá. Cuống hoa làm từ dây thép rỗng, bên ngoài quấn sợi chỉ dệt từ lông tơ mềm mịn. Lý do bảo đảm được giá trị là nhờ độ bền chắc lâu dài, đặc tính không bao giờ héo tàn cùng lịch sử lâu đời trải qua mười đời chủ nhân.\n<i>Những bó hoa vải không tàn thường được đặt lên trên món đồ mà chủ nhân trân quý, gửi gắm ước nguyện rằng điều đẹp đẽ sẽ trường tồn mãi mãi. Đóa hoa này hết lần này đến lần khác đổi chủ, còn những báu vật từng được nâng niu và cầu chúc tồn tại vĩnh hằng kia thì đều đã biến mất về một nơi nào đó.</i>\nNơi lưu giữ: Tiệm Hoa Giá Rẻ<lbimg>UI/Texture/ReadingsPic/tex_illustratedbook_readings_bookbanner05.png</lbimg>\n\nLot 78: Thùng Carton Kibo Bình Thường\nNiên đại: Hiện đại\nKích thước: 30×30×40\nGiá khởi điểm: 60 Uni\nMô tả hiện vật: Một chiếc thùng carton giấy bình thường có vẽ khuôn mặt Kibo mỉm cười đáng yêu. Kích thước nhỏ hơn loại thường một chút và các góc hơi sờn, nhưng lại là chiếc giường tuyệt hảo trong mơ của biết bao Kibo.\n<i>Dẫu vậy, đây chỉ là một chiếc hộp giấy hết sức bình thường, đến cả ông chủ tiệm phế liệu cũng không hiểu sao nó lại được ưa chuộng đến thế. Từ trước đến nay chưa từng có một Kibo nào cưỡng lại được ma lực của chiếc thùng carton này. Một người từng tham dự đấu giá đã kể lại đầy xúc động cảnh tượng khi ấy -- lúc người đấu giá mở nắp thùng ra, bên trong nhét chật cứng 1 Umi, 1 Bluda, 1 Snowble, 1 Mellowmi và 4 chú Chim Đường. Chẳng ai biết chúng chui vào từ lúc nào. Và cuối cùng, tin nổi không -- ngay cả một con Kameleus khổng lồ cũng cố nhét chân vào trong.</i>\nNơi lưu giữ: Tiệm Phế Liệu<lbimg>UI/Texture/ReadingsPic/tex_illustratedbook_readings_bookbanner04.png</lbimg>..."
+    "vi": "<lbcenterDesc><b>[Nhà Đấu Giá Đại Sảnh Thu Hoạch Fleece] Đấu Giá Chuyên Đề Kỳ Vật Bảo Đảm Giá Trị -- Tuyển Chọn Tuyệt Phẩm</b></lbcenterDesc>Phiên đấu giá này trưng bày các vật phẩm sử dụng thường ngày có bảo đảm giá trị. Toàn bộ hiện vật đấu giá đều do cư dân Fleece cung cấp. Mức giá của từng hiện vật chênh lệch rất lớn và chủng loại vô cùng đa dạng, từ nửa chai dầu làm mượt lông Kibo, đồ gốm đất nung thủ công cho đến dây chuyền hổ phách màu gia truyền, thứ gì cũng có.\n\nDưới đây là các kỳ vật bảo đảm giá trị góp mặt trong phiên đấu giá:\n\n...\nLot 59: Đóa Hoa Ước Nguyện Qua Mười Đời Chủ\nNiên đại: Hiện đại\nKích thước: 3×2.5×35\nGiá khởi điểm: 900 Uni\nMô tả hiện vật: Một cành hoa giả bằng vải gồm 9 cánh hoa và 8 chiếc lá. Cuống hoa làm từ dây thép rỗng, bên ngoài quấn sợi chỉ dệt từ lông tơ mềm mịn. Lý do bảo đảm được giá trị là nhờ độ bền chắc lâu dài, đặc tính không bao giờ héo tàn cùng lịch sử lâu đời trải qua mười đời chủ nhân.\n<i>Những bó hoa vải không tàn thường được đặt lên trên món đồ mà chủ nhân trân quý, gửi gắm ước nguyện rằng điều đẹp đẽ sẽ trường tồn mãi mãi. Đóa hoa này hết lần này đến lần khác đổi chủ, còn những báu vật từng được nâng niu và cầu chúc tồn tại vĩnh hằng kia thì đều đã biến mất về một nơi nào đó.</i>\nNơi lưu giữ: Tiệm Hoa Giá Rẻ<lbimg>UI/Texture/ReadingsPic/tex_illustratedbook_readings_bookbanner05.png</lbimg>\n\nLot 78: Thùng Carton Kibo Bình Thường\nNiên đại: Hiện đại\nKích thước: 30×30×40\nGiá khởi điểm: 60 Uni\nMô tả hiện vật: Một chiếc thùng carton giấy bình thường có vẽ khuôn mặt Kibo mỉm cười đáng yêu. Kích thước nhỏ hơn loại thường một chút và các góc hơi sờn, nhưng lại là chiếc giường tuyệt hảo trong mơ của biết bao Kibo.\n<i>Dẫu vậy, đây chỉ là một chiếc hộp giấy hết sức bình thường, đến cả ông chủ tiệm phế liệu cũng không hiểu sao nó lại được ưa chuộng đến thế. Từ trước đến nay chưa từng có một Kibo nào cưỡng lại được ma lực của chiếc thùng carton này. Một người từng tham dự đấu giá đã kể lại đầy xúc động cảnh tượng khi ấy -- lúc người đấu giá mở nắp thùng ra, bên trong nhét chật cứng 1 Umi, 1 Bluda, 1 Snowbow, 1 Mellowmi và 4 chú Chim Đường. Chẳng ai biết chúng chui vào từ lúc nào. Và cuối cùng, tin nổi không -- ngay cả một con Kameleus khổng lồ cũng cố nhét chân vào trong.</i>\nNơi lưu giữ: Tiệm Phế Liệu<lbimg>UI/Texture/ReadingsPic/tex_illustratedbook_readings_bookbanner04.png</lbimg>..."
   },
   {
     "cn": "<b>日志编号10927</b>\n本季度的值守工作将由我，埃德，以及沃亚特和利维轮换担任。\n我们深知，融冬湖的水质和城镇内民众的生活质量息息相关。我将会尽我所能，保护这片区域的和平与安宁。\n今日的工作内容主要为交接和培训，巡逻时并未在融冬湖及其周边发现异常。\n<pos=36em>——埃德\n\n<b>日志编号10930</b>\n这还是我第一次来到守林人之家，埃德告诉我，只要在清晨进行一次水质检测、在早上和下午巡逻两次森林里的情况、在晚上睡觉前写好工作日志，一天的工作就算结束了。\n不得不说，这份工作真的太适合我了。我喜欢森林的味道、湖水的气息、巡逻时踩着落叶发出沙沙的声响，还有那些时不时会好奇地探出脑袋的奇波们，我和它们打招呼，其中一些甚至会主动蹭过来要我摸它们的头…啊啊，我已经完全沉浸在幸福之中了！\n毫无疑问，今天是和平又美好的一天，森林焕发的生机就是最有力的证明，而我也要在融冬湖那安静、温柔又清澈的水声中睡去了。\n<pos=36em>——沃亚特\n\n<b>日志编号10933</b>\n今天什么事都没发生。\n还有，这地方实在是太冷了！我的手指都被冻僵了，根本劈不了柴！沃亚特，下次轮岗到你的时候能不能多留下点木柴给我？\n<pos=36em>——利维\n\n<b>日志编号10936</b>\n今日天气：晴。\n水质检测：水体正常、沉淀物正常、符合健康标准。\n巡逻结果：安全，无异常活动痕迹。\n日志记录：一切工作按计划推进中。\n备注：利维，虽然日志没有标准格式，但你的记录未免太过敷衍，下次不要再这样了。以及请尊重沃亚特，他是你的同事，没有义务利用自己的工作时间替你做准备。\n<pos=36em>——埃德\n\n<b>日志编号10939</b>\n今天我像上一次一样进入森林，开始早上的第一次巡查，奇怪的现象出现了，之前那些大胆的奇波都变得警惕起来，不肯轻易和我亲近…这让我忍不住有些难过，它们大概是把我忘记了吧。不过接下来我还会在守林人之家住上几日，总有机会和奇波们缓和关系！此外倒是没什么特别的了，融冬湖的水依然清澈，我依旧可以伴着它的水声入眠。\n写给利维：正如埃德所说，我的闲暇时间有限，但我还是留下了一些木柴给你，冷的话就拿它们烤火吧。\n<pos=36em>——沃亚特\n\n<b>日志编号10942</b>\n埃德！你自己都说了这玩意没有标准格式，写多点写少点又有什么区别？上面的人又不会因为你把这个破日志写得漂漂亮亮就多给你点钱！而且我都说了，今天什么都没发生，别的也没什么好写的！\n沃亚特，你留给我的柴火太少了，是想冻坏我吗！\n<pos=36em>——利维\n\n<b>日志编号10945</b>\n今日天气：多云，微风。\n水质检测：水体正常、沉淀物正常、符合健康标准。\n巡逻结果：森林中发现陌生人活动的痕迹，巡逻员留下的记号遭到了破坏。\n日志记录：已上报治安官。\n备注：利维，工作期间禁止饮用小麦饮料！我已经把剩下的半箱收缴了。无论如何，希望你能以更加严肃的态度对待这份工作！\n<pos=36em>——埃德\n\n<b>日志编号10948</b>\n很明显，森林变得越发奇怪了。\n奇波们不再出来活动，一些灌木被人破坏，就连融冬湖的声音都不再清澈悦耳…但好在，今天我并没有从湖水里检测出什么奇怪的东西。\n或许是昨天的雨冲走了灌木丛中的大部分线索，除了加强警戒，我别无他法。\n写给利维：我已经尽我所能了！如果帮助换不来你的感谢，那你就自己去砍柴吧！\n<pos=36em>——沃亚特\n\n<b>日志编号10951</b>\n埃德、沃亚特，你们两个是打算联起手来欺负我吗？还有，那些小麦饮料是朋友送给我的！你凭什么拿走？一个个让我尊重这份工作，怎么没见你们尊重我这个同事？木柴什么的我也不需要了，告诉你们，我新交的朋友可比你们俩讲义气多了！\n<pos=36em>——利维\n\n<b>日志编号10954</b>\n今日天气：雾，微风。\n水质检测：水体浑浊、沉淀物超标。\n巡逻结果：确认有赤蝎团在附近活动，巡逻路线大概率已经暴露。\n日志记录：已上报治安官，请求增加人手支援。\n备注：利维！我不知道你是怎么在这种地方交到「朋友」的，但毫无疑问，你的「朋友」很危险！\n<pos=36em>——埃德\n\n<b>日志编号10957</b>\n这一季度的工作就要结束了，听说治安官会派新的人手来接替我们。走之前我又去了森林一趟，奇波的状态似乎有所好转，谢天谢地，它们没事就是最大的好消息。\n利维…奇波们带我找到了一些东西，我真希望那件事与你无关，如果你能看到这篇日志，请听我一句劝，千万别去做不好的事情！\n<pos=36em>——沃亚特\n\n<b>日志编号10960</b>\n今日天气：晴。\n水质检测：水体正常、沉淀物正常、符合健康标准。\n巡逻结果：安全，无异常活动痕迹。\n日志记录：确认值守人员利维已失踪，之后的工作将由治安官指派的新人负责执行。\n<pos=36em>——埃德",
@@ -154237,7 +154247,7 @@
   {
     "cn": "<lbcenterDesc><b>昨日的眼泪与未来的荆棘</b></lbcenterDesc><lbcenterDesc>四幕正剧</lbcenterDesc>\n<lbcenterDesc><b>人物</b></lbcenterDesc>尼古拉·安德烈耶维奇——退休教师。\n伊戈尔·尼古拉耶维奇——他的儿子，已故。\n艾琳娜·维克托罗夫娜——他的儿媳，已故。\n索菲亚·伊戈列夫娜——他的孙女，音乐学院学生，已辍学。\n\n<lbcenterDesc><b>第一幕</b></lbcenterDesc>起居室，可见一张老旧的木桌和两把椅子，烛光昏暗，壁炉中燃烧着微弱的火焰。桌面上有一杯茶，几张纸，一根羽毛笔，一瓶开了盖子的墨水。角落里有一只蜷缩起来睡觉的雪球。\n尼古拉戴着一副眼镜，正在坐在桌前翻看一沓信件。索菲亚在房里来回走动。\n\n<b>索菲亚</b> 爷爷！您别再看那些旧信了！自从…从那以后，还有人给您寄信吗？\n<b>尼古拉</b> 过去的回忆，并不会因为时间推移而失去光彩。\n<b>索菲亚</b> （冷笑）请您睁开眼看看吧，倘若您能行行好，就知道我们的壁炉快灭了，我们都会冻死在这里！您的那些旧日回忆，就让它们在火光中继续燃烧吧！\n<b>尼古拉</b> 再等等。我想把这些信记住…\n<b>索菲亚</b> 您的学生早把您忘了。\n<b>尼古拉</b> 我还记得他们每个人。\n<b>索菲亚</b> 那您记得您的学生亲手批示了那份通报吗？您的儿子，我的父亲，全都死在了那场动乱中，您以为您还是那个饱受尊敬的老教授吗？他们杀了我们的家人，把我们像燃尽的柴灰一样倒在世界的角落之中。我倒想像您一样沉浸在过去的旧梦之中，可我不得不睁着眼，好让咱们这个小木屋还能勉强支撑着！您知道那些人看我们的眼神吗？怜悯之中混杂着鄙夷，像是在说我们可怜，又觉得我们活该。天啊，我宁愿就像四月的雪一样彻底消失，不叫任何人看见我…\n[索菲亚站定，掩面哭泣。]\n<b>尼古拉</b> 索菲亚…好孩子，好好哭一场吧。\n<b>索菲亚</b> 您为什么不哭呢？我从来没见过您流泪…\n<b>尼古拉</b> 我的泪早就流尽了。拿着这些，让过去再温暖我们一回吧。\n[索菲亚接过尼古拉手中的信件，将它们丢进壁炉。壁炉的火光亮了一瞬，又渐渐微弱下去。]\n<b>索菲亚</b> 还有，我的谱子…我的谱子很厚，足足能烧一宿…\n<b>尼古拉</b> 留着你的谱子。\n<b>索菲亚</b> 我都记住了。\n<b>尼古拉</b> 留着吧。我们能扛过去。\n[角落里的雪球站了起来，朝索菲亚靠近。]\n<b>尼古拉</b> 好孩子，唱首歌吧。你的歌声总能让我们忘记一切烦恼。\n<b>索菲亚</b> 我几天没练嗓子了。\n<b>尼古拉</b> 你的歌声依旧美妙。\n[索菲亚抱起雪球，低声哼唱起来。雪球睡着了。]",
     "jp": "<lbcenterDesc><b>昨日の涙と明日の茨</b></lbcenterDesc><lbcenterDesc>四幕劇 シリアスドラマ</lbcenterDesc>\n<lbcenterDesc><b>登場人物</b></lbcenterDesc>ニコライ・アンドレイェヴィチ――退職教師。\nイゴール・ニコライェヴィチ――彼の息子、故人。\nエレナ・ヴィクトロヴィナ――彼の息子の嫁、故人。\nソフィア・イゴールレヴナ――彼の孫娘、音楽院の学生で、学校を中退した。\n\n<lbcenterDesc><b>第一幕</b></lbcenterDesc>居間。古びた木製の机と二脚の椅子が置かれ、ろうそくの灯りは薄暗く光り、暖炉にはかすかな炎が燃えている。机の上には茶碗、数枚の紙、羽根ペン、蓋の開いたインク瓶がある。隅には丸まって眠るスノボウがいる。\n眼鏡をかけたニコライは、机に向かって手紙の束をめくっている。ソフィアが部屋を行き来している。\n\n<b>ソフィア</b> おじいちゃん！もう古い手紙を見ないで！あの日……あの日から、だれかが手紙を送ってくれたことはあったんでしょうか？\n\n<b>ニコライ</b> 過ぎ去った思い出は、ときが経っても色褪せないものだ。\n\n<b>ソフィア</b> （冷ややかに笑う）目を開けてごらんなさい！もしお心遣いがあれば、暖炉の火が消えかけていることに気づくはずです。おわかりになるでしょう、私たちが凍え死ぬところだと！あなたの昔の思い出は、炎のなかで燃やして、暖をとるくらいしか役に立たないんですよ！\n\n<b>ニコライ</b> もうすこし待ってくれ。これらの手紙を記憶に留めたい…… \n\n<b>ソフィア</b> あなたの教え子たちは、とっくにあなたを忘れています。 \n\n<b>ニコライ</b> 私は彼らひとりひとりを覚えている。 \n\n<b>ソフィア</b> では、覚えてますか？あなたの教え子があの通達にサインをしたことを。あなたの息子や私の父さんは、あの動乱で殺されてしまった。それなのに、あなたはまだ自分のことを教え子から尊敬される老教授だと思っているのですか？彼らは私たちの家族を殺し、私たちを燃え尽きた薪の灰のように扱い、世界の片隅に捨てたのです。もしできれば、私だってあなたみたく過去の夢に浸っていたいわ。でもこの小さな小屋での暮らしをなんとか維持するために、私は目を見開いていなければならないのです！あの者たちが私たちをどんな目で見るのを知っていますか？憐れみに軽蔑が混じっているんです。哀れだ、とかの建前を言っていて、本心では自業自得だと思っているのです。ああ、4月の雪のように消え去れれば……だれにも見られないように……\n［ソフィアは立ち止まり、顔を覆って泣いた。］\n<b>ニコライ</b> ソフィア……いい子だ、思いっきり泣いていいんだ。\n<b>ソフィア</b> あなたはどうして泣かないのですか？あなたの涙、一度も見たことないわ……\n<b>ニコライ</b> 私の涙はとうに枯れ果ててしまった。さあ、これを持って、過去にもう一度だけ温もりを与えてもらおう。\n［ソフィアはニコライの手から手紙の束を受け取り、暖炉に投げ込む。炎は一瞬明るく燃え上がり、そしてまたゆっくり弱まっていく。］\n<b>ソフィア</b> それと、私の楽譜……あれは分厚いから、一晩中燃やせるわ……\n<b>ニコライ</b> 楽譜は残しておけ。\n<b>ソフィア</b> 大丈夫、もう全部覚えたから。\n<b>ニコライ</b> 取っておくんだ。私たちはこれを乗り越えられるさ。\n［隅にいたスノボウが起き上がり、ソフィアに近づいていく。］\n<b>ニコライ</b> いい子よ、歌を聞かせてくれ。君の歌声はいつも私たちの悩みを忘れさせてくれる。\n<b>ソフィア</b> 何日も歌の練習をしていないの。\n<b>ニコライ</b> それでも君の声は相変わらず美しいんだ。\n［ソフィアはスノボウを抱き上げ、低く口ずさみはじめた。スノボウは眠りについた。］",
-    "vi": "<lbcenterDesc><b>Nước Mắt Hôm Qua Và Gai Nhọn Ngày Mai</b></lbcenterDesc><lbcenterDesc>Chính kịch bốn hồi</lbcenterDesc>\n<lbcenterDesc><b>Nhân vật</b></lbcenterDesc>Nikolai Andreyevich -- Giáo viên về hưu.\nIgor Nikolayevich -- Con trai ông, đã mất.\nElena Viktorovna -- Con dâu ông, đã mất.\nSofia Igorevna -- Cháu gái ông, sinh viên nhạc viện đã bỏ học giữa chừng.\n\n<lbcenterDesc><b>Hồi Một</b></lbcenterDesc>Phòng khách. Đặt một chiếc bàn gỗ cũ kỹ và hai chiếc ghế, ánh nến leo lét, trong lò sưởi cháy ngọn lửa yếu ớt. Trên bàn có chén trà, vài tờ giấy, bút lông ngỗng và lọ mực mở nắp. Trong góc có một chú Snowble cuộn tròn ngủ.\nNikolai đeo kính, ngồi bên bàn lật giở xấp thư. Sofia đi đi lại lại trong phòng.\n\n<b>Sofia</b> Ông nội ơi! Đừng xem mấy lá thư cũ nữa! Từ ngày hôm đó... kể từ ngày hôm đó, có ai từng gửi thư cho ông không?\n\n<b>Nikolai</b> Ký ức đã qua sẽ chẳng phai nhòa dù năm tháng trôi đi.\n\n<b>Sofia</b> (cười lạnh lẽo) Ông mở mắt ra nhìn đi! Nếu ông còn chút bận tâm, hẳn ông sẽ thấy lửa trong lò sưởi sắp tắt rồi. Ông cũng hiểu chúng ta sắp chết cóng đến nơi rồi chứ! Mấy ký ức cũ kỹ của ông chẳng còn tác dụng gì ngoài việc ném vào lửa để sưởi ấm đâu!\n\n<b>Nikolai</b> Chờ thêm chút nữa đi. Ông muốn ghi nhớ những bức thư này vào tâm trí... \n\n<b>Sofia</b> Học trò của ông đã quên ông từ lâu lắm rồi. \n\n<b>Nikolai</b> Nhưng ông vẫn nhớ từng đứa một. \n\n<b>Sofia</b> Vậy ông có nhớ không? Chính học trò của ông đã ký vào tờ thông báo đó. Con trai ông -- cha cháu -- đã bị giết trong cuộc biến loạn ấy. Thế mà ông vẫn tự coi mình là vị lão giáo sư được học trò kính trọng sao? Chúng giết gia đình ta, coi ta như đống tro tàn của củi cháy rồi vứt bỏ nơi góc khuất thế gian. Nếu có thể, cháu cũng muốn đắm mình trong giấc mộng quá khứ như ông lắm chứ. Nhưng để duy trì cuộc sống trong căn lều nhỏ này, cháu buộc phải mở to mắt ra! Ông có biết bọn họ nhìn chúng ta bằng ánh mắt gì không? Sự thương hại pha lẫn khinh miệt đấy. Ngoài miệng nói mấy lời xã giao \"tội nghiệp quá\", còn trong bụng lại nghĩ đáng đời chúng ta. Ôi, ước gì có thể tan biến như tuyết tháng Tư... để chẳng ai nhìn thấy nữa...\n[Sofia dừng bước, ôm mặt khóc.]\n<b>Nikolai</b> Sofia... cháu ngoan, cứ khóc cho thỏa đi.\n<b>Sofia</b> Sao ông không khóc? Cháu chưa từng thấy nước mắt của ông bao giờ...\n<b>Nikolai</b> Nước mắt của ông đã cạn khô từ lâu rồi. Nào, cầm lấy chỗ này đi, hãy để quá khứ sưởi ấm cho chúng ta thêm một lần cuối.\n[Sofia nhận xấp thư từ tay Nikolai và ném vào lò sưởi. Ngọn lửa bùng sáng rực trong thoáng chốc rồi lại từ từ yếu dần.]\n<b>Sofia</b> Còn tập bản nhạc của cháu nữa... nó dày lắm, đốt được cả đêm đấy...\n<b>Nikolai</b> Giữ tập bản nhạc lại đi.\n<b>Sofia</b> Không sao đâu, cháu thuộc lòng hết cả rồi.\n<b>Nikolai</b> Cứ giữ lại đi. Chúng ta sẽ vượt qua chuyện này thôi.\n[Chú Snowble trong góc thức dậy, tiến lại gần Sofia.]\n<b>Nikolai</b> Cháu ngoan, hát cho ông nghe đi. Giọng hát của cháu luôn giúp ta quên đi muộn phiền.\n<b>Sofia</b> Cháu đã nhiều ngày không luyện hát rồi.\n<b>Nikolai</b> Dẫu vậy, giọng cháu vẫn đẹp như thuở nào.\n[Sofia bế chú Snowble lên, khẽ ngân nga. Chú Snowble chìm vào giấc ngủ.]"
+    "vi": "<lbcenterDesc><b>Nước Mắt Hôm Qua Và Gai Nhọn Ngày Mai</b></lbcenterDesc><lbcenterDesc>Chính kịch bốn hồi</lbcenterDesc>\n<lbcenterDesc><b>Nhân vật</b></lbcenterDesc>Nikolai Andreyevich -- Giáo viên về hưu.\nIgor Nikolayevich -- Con trai ông, đã mất.\nElena Viktorovna -- Con dâu ông, đã mất.\nSofia Igorevna -- Cháu gái ông, sinh viên nhạc viện đã bỏ học giữa chừng.\n\n<lbcenterDesc><b>Hồi Một</b></lbcenterDesc>Phòng khách. Đặt một chiếc bàn gỗ cũ kỹ và hai chiếc ghế, ánh nến leo lét, trong lò sưởi cháy ngọn lửa yếu ớt. Trên bàn có chén trà, vài tờ giấy, bút lông ngỗng và lọ mực mở nắp. Trong góc có một chú Snowbow cuộn tròn ngủ.\nNikolai đeo kính, ngồi bên bàn lật giở xấp thư. Sofia đi đi lại lại trong phòng.\n\n<b>Sofia</b> Ông nội ơi! Đừng xem mấy lá thư cũ nữa! Từ ngày hôm đó... kể từ ngày hôm đó, có ai từng gửi thư cho ông không?\n\n<b>Nikolai</b> Ký ức đã qua sẽ chẳng phai nhòa dù năm tháng trôi đi.\n\n<b>Sofia</b> (cười lạnh lẽo) Ông mở mắt ra nhìn đi! Nếu ông còn chút bận tâm, hẳn ông sẽ thấy lửa trong lò sưởi sắp tắt rồi. Ông cũng hiểu chúng ta sắp chết cóng đến nơi rồi chứ! Mấy ký ức cũ kỹ của ông chẳng còn tác dụng gì ngoài việc ném vào lửa để sưởi ấm đâu!\n\n<b>Nikolai</b> Chờ thêm chút nữa đi. Ông muốn ghi nhớ những bức thư này vào tâm trí... \n\n<b>Sofia</b> Học trò của ông đã quên ông từ lâu lắm rồi. \n\n<b>Nikolai</b> Nhưng ông vẫn nhớ từng đứa một. \n\n<b>Sofia</b> Vậy ông có nhớ không? Chính học trò của ông đã ký vào tờ thông báo đó. Con trai ông -- cha cháu -- đã bị giết trong cuộc biến loạn ấy. Thế mà ông vẫn tự coi mình là vị lão giáo sư được học trò kính trọng sao? Chúng giết gia đình ta, coi ta như đống tro tàn của củi cháy rồi vứt bỏ nơi góc khuất thế gian. Nếu có thể, cháu cũng muốn đắm mình trong giấc mộng quá khứ như ông lắm chứ. Nhưng để duy trì cuộc sống trong căn lều nhỏ này, cháu buộc phải mở to mắt ra! Ông có biết bọn họ nhìn chúng ta bằng ánh mắt gì không? Sự thương hại pha lẫn khinh miệt đấy. Ngoài miệng nói mấy lời xã giao \"tội nghiệp quá\", còn trong bụng lại nghĩ đáng đời chúng ta. Ôi, ước gì có thể tan biến như tuyết tháng Tư... để chẳng ai nhìn thấy nữa...\n[Sofia dừng bước, ôm mặt khóc.]\n<b>Nikolai</b> Sofia... cháu ngoan, cứ khóc cho thỏa đi.\n<b>Sofia</b> Sao ông không khóc? Cháu chưa từng thấy nước mắt của ông bao giờ...\n<b>Nikolai</b> Nước mắt của ông đã cạn khô từ lâu rồi. Nào, cầm lấy chỗ này đi, hãy để quá khứ sưởi ấm cho chúng ta thêm một lần cuối.\n[Sofia nhận xấp thư từ tay Nikolai và ném vào lò sưởi. Ngọn lửa bùng sáng rực trong thoáng chốc rồi lại từ từ yếu dần.]\n<b>Sofia</b> Còn tập bản nhạc của cháu nữa... nó dày lắm, đốt được cả đêm đấy...\n<b>Nikolai</b> Giữ tập bản nhạc lại đi.\n<b>Sofia</b> Không sao đâu, cháu thuộc lòng hết cả rồi.\n<b>Nikolai</b> Cứ giữ lại đi. Chúng ta sẽ vượt qua chuyện này thôi.\n[Chú Snowbow trong góc thức dậy, tiến lại gần Sofia.]\n<b>Nikolai</b> Cháu ngoan, hát cho ông nghe đi. Giọng hát của cháu luôn giúp ta quên đi muộn phiền.\n<b>Sofia</b> Cháu đã nhiều ngày không luyện hát rồi.\n<b>Nikolai</b> Dẫu vậy, giọng cháu vẫn đẹp như thuở nào.\n[Sofia bế chú Snowbow lên, khẽ ngân nga. Chú Snowbow chìm vào giấc ngủ.]"
   },
   {
     "cn": "很久很久之前——但并非是智慧初蒙的时代，人们不知疲倦地攫取着新的知识，而这其实是一种非常危险的行为。探究秘密就代表着要将手伸入黑暗中四处搜寻，于是在将唾手可得的智慧被采撷殆尽之后，有的人便选择了停留在了被解明的安全区域，观测着黑暗奥秘的边缘——毕竟以他们现在所开发的技术也足以过上很好的生活了，\n但仍有一群学者、一群漂泊的旅人，他们坚信着探求知识才是生命的目标，并为此跋山涉水，渴望找到一片供他们深耕奥秘的净土。最终，他们在水草丰茂却空寂的土地上驻足，准备建立起新的家园。可他们不曾知晓的是，有一支流淌着古老血脉的种族也在此处沉眠。新生命活动的声量让尚且年轻的幼雷爪翼注意到了忙碌的旅人，它们潜藏在湿地、树荫下、芦苇丛之类的地方，看着一座新的城市是如何诞生的…而后又挥动着它们稚嫩的羽翼回到有着古老血脉的领袖身边，一遍遍诉说着旅人们是如何进取的。\n「你要等他们遭遇过挫折之后，再去看他们是否还有勇气和耐心，迎接生物和自然为其所准备的、更多的考验。」\n在神兽降下预言后不久，城市就迎来了雷电的侵袭。天空中的雷光闪烁，爆鸣声穿过云朵，旅人们建立起的高楼迸裂，花窗上的琉璃破碎，一切华美之物逝去，家园化为焦土。\n「过度的求知和过度的欲望等同，这或许是对我们的惩罚。」一个旅人说。\n「但放弃求知就是放弃灵魂。」另一个旅人回答。\n「你不畏惧欲望？」\n「我更渴望知识。」\n幼雷爪翼和古老血脉的领袖听见了他们的问答，旅人们只是短暂地哀伤片刻，继而又投入到学习、重构、设计、建造之中…更坚固的家园拔地而起。旅人们没有怀着侥幸认为之后都是平静的日子，知识就是他们的武装。终于，在这片名为阿瓦利安的土地上，雷电再一次向旅人们降下了无情的审判。\n「我想去帮帮他们。」幼雷爪翼试图展开它尚且柔软的翅膀。\n「你不畏惧雷电？」领袖的声音比雷声还要浩大。\n「我渴望雷电！」幼雷爪翼飞向了高空，它身上缠绕着的电荷扰乱了雷暴的路径，电光追随着它的身影，它第一次感受到这样的力量——本该与自己融为一体的力量。它的身体变得修长，角、尾开始延展，爪变得锋利…它尽情地和雷电嬉戏，直到天空再次放晴，旅人们向着这只威风凛凛的霆羽兽投来了尊敬的目光。\n「感谢你保护了土地。」\n「我只是有着和你们一样的渴望而已。」\n霆羽兽走向了那位坚持着探求知识的旅人，而其他依偎在领袖身边稚嫩的幼雷爪翼也抬起头：「它选择了自己的伙伴。」\n「它选择了一颗闪耀的灵魂。」领袖回答。",
@@ -154422,7 +154432,7 @@
   {
     "cn": "阿比-可以吃吗",
     "jp": "アビィ-はむはむするの",
-    "vi": "Abby - Măm Măm Nào"
+    "vi": "Abby - Nham Nham Nè"
   },
   {
     "cn": "忒拉拉-狩猎姿态",
@@ -154437,7 +154447,7 @@
   {
     "cn": "法兰塔-归来",
     "jp": "ファランタ-帰還",
-    "vi": "Faridah - Trở Về"
+    "vi": "Faridah - Quy Hoàn"
   },
   {
     "cn": "米砂-新生",
@@ -154452,7 +154462,7 @@
   {
     "cn": "芃芃-功夫是这样的！",
     "jp": "ポンポン-カンフーの極意",
-    "vi": "Pengpeng - Tuyệt Kỹ Kung Fu"
+    "vi": "Pengpeng - Tuyệt Học Kung Fu"
   },
   {
     "cn": "佩佩-修行中",
@@ -154482,17 +154492,17 @@
   {
     "cn": "兰香子-一梦千约\n",
     "jp": "蘭香子-千朔の夢",
-    "vi": "Lan Xiangzi - Giấc Mơ Nghìn Kỳ"
+    "vi": "Lan Xiangzi - Giấc Mộng Nghìn Kỳ"
   },
   {
     "cn": "西芙莉雅-风语之愿",
     "jp": "シンフォーリア-風が語る願い",
-    "vi": "Symphoria - Ước Nguyện Gió Kể"
+    "vi": "Symphoria - Ước Nguyện Gió Thì Thầm"
   },
   {
     "cn": "夏儿-陪伴",
     "jp": "シャル-寄り添う思い出",
-    "vi": "Shalle - Kỷ Niệm Sát Kề"
+    "vi": "Shalle - Kỷ Niệm Kề Bên"
   },
   {
     "cn": "莉莉-甜点时光",
@@ -154512,7 +154522,7 @@
   {
     "cn": "涂山小玉-折纸寄情",
     "jp": "塗山小玉-儚き紙に心寄せ",
-    "vi": "Tushan Xiaoyu - Gửi Lòng Lên Trang Giấy Mỏng"
+    "vi": "Tushan Xiaoyu - Gửi Lòng Vào Trang Giấy Mong Manh"
   },
   {
     "cn": "涂山小玉-花之舞",
@@ -154522,7 +154532,7 @@
   {
     "cn": "姬瑟贝露-女仆的疗养日",
     "jp": "キャスベル-メイドの羽休め",
-    "vi": "Cathbelle - Giờ Nghỉ Của Hầu Gái"
+    "vi": "Cathbelle - Phút Nghỉ Ngơi Của Hầu Gái"
   },
   {
     "cn": "米砂-暗中观察",
@@ -154537,22 +154547,22 @@
   {
     "cn": "红宝石-月下秘仪",
     "jp": "ルビーナ-月下の秘儀",
-    "vi": "Ruby - Bí Nghi Dưới Ánh Trăng"
+    "vi": "Ruby - Bí Nghi Dưới Trăng"
   },
   {
     "cn": "红宝石-恶作剧前奏",
     "jp": "ルビーナ-イタズラ大作戦",
-    "vi": "Ruby - Đại Chiến Dịch Trêu Chọc"
+    "vi": "Ruby - Đại Chiến Dịch Nghịch Ngợm"
   },
   {
     "cn": "卡塔露-攀高的幼崽",
     "jp": "カタル-かわいい木登り",
-    "vi": "Katalua - Trèo Cây Đáng Yêu"
+    "vi": "Katalua - Leo Cây Đáng Yêu"
   },
   {
     "cn": "艾妮丝-一点都不痛",
     "jp": "アニス-痛くな～い♪",
-    "vi": "Anais - Không Đau Đâu Nhé"
+    "vi": "Anais - Không Đau Đâu~♪"
   },
   {
     "cn": "枫糖-未来之星",
@@ -154562,7 +154572,7 @@
   {
     "cn": "佩佩-精打细算",
     "jp": "ペイペイ-はじめてのおつかい",
-    "vi": "Peipei - Lần Đầu Chạy Việc Vặt"
+    "vi": "Peipei - Lần Đầu Chạy Việc"
   },
   {
     "cn": "姬瑟贝露-彻底清理！",
@@ -155517,7 +155527,7 @@
   {
     "cn": "",
     "jp": "デイリー",
-    "vi": "Hàng ngày"
+    "vi": "Hằng ngày"
   },
   {
     "cn": "日常活跃",
@@ -155547,7 +155557,7 @@
   {
     "cn": "每日限购：{0}/{1}",
     "jp": "毎日購入制限：{0}/{1}",
-    "vi": "Giới hạn mua hàng ngày: {0}/{1}"
+    "vi": "Giới hạn mua hằng ngày: {0}/{1}"
   },
   {
     "cn": "Lv.10见闻凭证",
@@ -155727,7 +155737,7 @@
   {
     "cn": "涂山小玉·桃兔绮乐",
     "jp": "塗山小玉・桃色うさぎの宴",
-    "vi": "Tushan Xiaoyu - Yến Yến Yến Yến Yến Tiệc Thỏ Hồng"
+    "vi": "Tushan Xiaoyu - Yến Tiệc Thỏ Hồng"
   },
   {
     "cn": "阿比·羽梦颂歌",
@@ -156017,7 +156027,7 @@
   {
     "cn": "日常珍供",
     "jp": "",
-    "vi": "Gói Hàng Ngày"
+    "vi": "Gói Hằng Ngày"
   },
   {
     "cn": "成长见证",
@@ -165517,7 +165527,7 @@
   {
     "cn": "星彩小芽狐",
     "jp": "星彩のリーフォ",
-    "vi": "Leafo Cosmos"
+    "vi": "Leafox Cosmos"
   },
   {
     "cn": "星彩蓬尾狐",
@@ -166177,7 +166187,7 @@
   {
     "cn": "作为妖刀，「祸津丸」不仅能够吞噬宿主的精神与灵魂，获得宿主的力量，还能在失去宿主后继续战斗。它会解放刀身中所有<ruby=苏亚>妖力</ruby>，由百鬼汇聚形成躯壳，并将对手拉入自己构筑的结界之中，进行无休止的搏杀。",
     "jp": "妖刀である『禍津丸』は、宿主の精神と魂を貪ってその力を得るだけでなく、宿主を失った後も戦闘を続けることができる。刀身に宿るすべての『<ruby=スーニヤ>妖力</ruby>』を解放し、百鬼を集めて躯を形成すると、みずから構築した結界に相手を引きずり込んで、終わりのない殺し合いを愉しむのだ。",
-    "vi": "Yêu đao \"Magatsumaru\" không chỉ hút lấy tinh thần và linh hồn của vật chủ để gia tăng sức mạnh, mà còn có thể tiếp tục chiến đấu ngay cả sau khi mất đi vật chủ. Khi giải phóng toàn bộ \"yêu lực\" (Hư Vô) ẩn chứa trong lưỡi đao và triệu tụ bách quỷ để kết thành thân xác, nó sẽ kéo đối thủ vào kết giới do chính mình tạo ra để tận hưởng cuộc chém giết bất tận."
+    "vi": "Yêu Đao \"Magatsumaru\" không chỉ hút lấy tinh thần và linh hồn của vật chủ để gia tăng sức mạnh, mà còn có thể tiếp tục chiến đấu ngay cả sau khi mất đi vật chủ. Khi giải phóng toàn bộ \"yêu lực\" (Hư Vô) ẩn chứa trong lưỡi đao và triệu tụ bách quỷ để kết thành thân xác, nó sẽ kéo đối thủ vào kết giới do chính mình tạo ra để tận hưởng cuộc chém giết bất tận."
   },
   {
     "cn": "玉鳞玄龙栖息在极寒的冰海海渊，擅长远程攻击和施法技巧，喜欢探索未知，还会对沉入深海的人造物感兴趣。野生的玉鳞玄龙极少在岸上露面。",
@@ -167597,7 +167607,7 @@
   {
     "cn": "可以孵化出小芽狐的蛋",
     "jp": "リーフォが孵化するタマゴ",
-    "vi": "Trứng nở ra Leafo"
+    "vi": "Trứng nở ra Leafox"
   },
   {
     "cn": "可以孵化出未知奇波的蛋。",
@@ -168527,7 +168537,7 @@
   {
     "cn": "战斗星结合击引导-阿比-水灵偶",
     "jp": "戦闘スターリンク攻撃チュートリアル-アビィ-レインエル",
-    "vi": "Hướng Dẫn Tấn Công Tinh Thệ - Abby - Rainel"
+    "vi": "Hướng Dẫn Đòn Tinh Thệ - Abby - Rainel"
   },
   {
     "cn": "兽形族",
@@ -170512,17 +170522,17 @@
   {
     "cn": "「桃兔绮乐」",
     "jp": "「桃色うさぎの宴」",
-    "vi": "\"Yến Yến Yến Tiệc Thỏ Hồng\""
+    "vi": "\"Yến Tiệc Thỏ Hồng\""
   },
   {
     "cn": "头像「桃兔绮乐」",
     "jp": "アイコン「桃色うさぎの宴」",
-    "vi": "Ảnh Đại Diện \"Yến Yến Tiệc Thỏ Hồng\""
+    "vi": "Ảnh Đại Diện \"Yến Tiệc Thỏ Hồng\""
   },
   {
     "cn": "获取「涂山小玉·桃兔绮乐」装扮后解锁",
     "jp": "装飾「塗山小玉・桃色うさぎの宴」獲得で解放",
-    "vi": "Mở khóa khi nhận được Trang Trí \"Tushan Xiaoyu - Yến Yến Yến Yến Tiệc Thỏ Hồng\""
+    "vi": "Mở khóa khi nhận được Trang Trí \"Tushan Xiaoyu - Yến Tiệc Thỏ Hồng\""
   },
   {
     "cn": "一只、两只、三只…唔，好多耳朵。",
@@ -170532,7 +170542,7 @@
   {
     "cn": "一只、两只、三只…唔，好多耳朵。\n获取「涂山小玉·桃兔绮乐」装扮后解锁",
     "jp": "ひとつ、ふたつ、みっつ……うーん、耳がいっぱい。\n「塗山小玉・桃色うさぎの宴」を獲得すると解放",
-    "vi": "Một, hai, ba... Ưm, nhiều tai quá đi mất.\nMở khóa khi nhận được \"Tushan Xiaoyu - Yến Yến Yến Tiệc Thỏ Hồng\""
+    "vi": "Một, hai, ba... Ưm, nhiều tai quá đi mất.\nMở khóa khi nhận được \"Tushan Xiaoyu - Yến Tiệc Thỏ Hồng\""
   },
   {
     "cn": "「胧夜弥纱」",
@@ -171462,7 +171472,7 @@
   {
     "cn": "头像框「桃兔绮乐」",
     "jp": "アイコンフレーム「桃色うさぎの宴」",
-    "vi": "Khung Ảnh Đại Diện \"Yến Yến Tiệc Thỏ Hồng\""
+    "vi": "Khung Ảnh Đại Diện \"Yến Tiệc Thỏ Hồng\""
   },
   {
     "cn": "头像框「胧夜弥纱」",
@@ -174687,7 +174697,7 @@
   {
     "cn": "主线委托 「1-8 逢星临」达到3星",
     "jp": "メインストーリー依頼「1-8 星の導き」を★3でクリアする",
-    "vi": "Hoàn thành Ủy Thác Cốt Truyện Chính \"1-8 Dẫn Lối Tinh Tú\" với 3 sao"
+    "vi": "Hoàn thành Ủy Thác Chính Tuyến \"1-8 Dẫn Lối Tinh Tú\" với 3 sao"
   },
   {
     "cn": "在家园种植1棵星语果树",
@@ -174772,7 +174782,7 @@
   {
     "cn": "主线委托「2-7 铭继图腾」达到3星",
     "jp": "メインストーリー依頼「2-7 受け継がれた誓い」を★3でクリアする",
-    "vi": "Hoàn thành ủy thác cốt truyện chính \"2-7 Lời Thề Kế Thừa\" với 3 sao"
+    "vi": "Hoàn thành Ủy Thác Chính Tuyến \"2-7 Lời Thề Kế Thừa\" với 3 sao"
   },
   {
     "cn": "挑战或星结8只头目或特异体奇波",
@@ -177452,7 +177462,7 @@
   {
     "cn": "芽芽扫尾",
     "jp": "リーフォの尻尾なぎ払い",
-    "vi": "Quét Đuôi Của Leafo"
+    "vi": "Quét Đuôi Của Leafox"
   },
   {
     "cn": "蓬尾之息",
@@ -183167,12 +183177,12 @@
   {
     "cn": "夏儿-此身为枪",
     "jp": "シャル-わが身は槍となす",
-    "vi": "Shalle - Thân Này Hóa Thương"
+    "vi": "Shalle - Thân Này Hóa Trường Thương"
   },
   {
     "cn": "源千代-斩尽妖影",
     "jp": "源千代-妖影斬り",
-    "vi": "Minamoto Chiyo - Trảm Yêu Ảnh"
+    "vi": "Minamoto Chiyo - Yêu Ảnh Trảm"
   },
   {
     "cn": "源千代-庭有时雨",
@@ -183182,7 +183192,7 @@
   {
     "cn": "源千代-不思议集市",
     "jp": "源千代-ふしぎな妖ノ市",
-    "vi": "Minamoto Chiyo - Phiên Chợ Yêu Quái Kỳ Bí"
+    "vi": "Minamoto Chiyo - Chợ Yêu Kỳ Lạ"
   },
   {
     "cn": "星之种",
@@ -183307,12 +183317,12 @@
   {
     "cn": "家园-嘟噜的自我修养",
     "jp": "農園-ドゥルの心得",
-    "vi": "Nông Trại - Tâm Đắc Của Duru"
+    "vi": "Nông Trại - Tâm Đắc của Duru"
   },
   {
     "cn": "家园-美味稍等片刻",
     "jp": "農園-ごちそうまであと少し",
-    "vi": "Nông Trại - Sắp Tới Bữa Tiệc Rồi"
+    "vi": "Nông Trại - Sắp Đến Bữa Tiệc Rồi"
   },
   {
     "cn": "家园-加大火力",
@@ -183322,7 +183332,7 @@
   {
     "cn": "家园-拉锯！战！",
     "jp": "農園-一進一退の攻防！",
-    "vi": "Nông Trại - Thế Trận Giằng Co!"
+    "vi": "Nông Trại - Công Thủ Giằng Co!"
   },
   {
     "cn": "苍鹰图腾",
@@ -183532,12 +183542,12 @@
   {
     "cn": "派对技能雪球一期-小雪球瞄准",
     "jp": "パーティスキルスノボウ第1期-小雪玉照準",
-    "vi": "Kỹ Năng Đội Snowble Đợt 1 - Ngắm Cầu Tuyết Nhỏ"
+    "vi": "Kỹ Năng Đội Cầu Tuyết Đợt 1 - Ngắm Cầu Tuyết Nhỏ"
   },
   {
     "cn": "派对技能雪球一期-小雪球炸裂",
     "jp": "パーティスキルスノボウ第1期-小雪玉炸裂",
-    "vi": "Kỹ Năng Đội Snowble Đợt 1 - Nổ Cầu Tuyết Nhỏ"
+    "vi": "Kỹ Năng Đội Cầu Tuyết Đợt 1 - Nổ Cầu Tuyết Nhỏ"
   },
   {
     "cn": "派对技能雪球一期-大雪球瞄准",
@@ -183552,12 +183562,12 @@
   {
     "cn": "派对技能雪球一期-冲锋",
     "jp": "パーティスキルスノボウ第1期-突撃",
-    "vi": "Kỹ Năng Đội Snowble Đợt 1 - Đột Kích"
+    "vi": "Kỹ Năng Đội Cầu Tuyết Đợt 1 - Đột Kích"
   },
   {
     "cn": "派对技能雪球一期-吐墨",
     "jp": "パーティスキルスノボウ第1期-墨吐き",
-    "vi": "Kỹ Năng Đội Snowble Đợt 1 - Phun Mực"
+    "vi": "Kỹ Năng Đội Cầu Tuyết Đợt 1 - Phun Mực"
   },
   {
     "cn": "派对技能雪球一期-隐身",
@@ -183567,12 +183577,12 @@
   {
     "cn": "派对技能雪球一期-防御罩",
     "jp": "パーティスキルスノボウ第1期-防御シールド",
-    "vi": "Kỹ Năng Đội Snowble Đợt 1 - Khiên Phòng Thủ"
+    "vi": "Kỹ Năng Đội Cầu Tuyết Đợt 1 - Khiên Phòng Thủ"
   },
   {
     "cn": "派对技能雪球一期-加速",
     "jp": "パーティスキルスノボウ第1期-加速",
-    "vi": "Kỹ Năng Đội Snowble Đợt 1 - Tăng Tốc"
+    "vi": "Kỹ Năng Đội Cầu Tuyết Đợt 1 - Tăng Tốc"
   },
   {
     "cn": "装备（词条）技能",
@@ -185537,7 +185547,7 @@
   {
     "cn": "加大火力",
     "jp": "火力強化",
-    "vi": "Tăng Cường Hỏa Lực"
+    "vi": "Cường Hóa Hỏa Lực"
   },
   {
     "cn": "携带者施放星鸣技时，自身架势破坏效率提高<color=#4d92e7>{0}</color>，持续16秒。",
@@ -186097,7 +186107,7 @@
   {
     "cn": "星结合击",
     "jp": "スターリンク攻撃",
-    "vi": "Đòn Đánh Tinh Thệ"
+    "vi": "Đòn Tinh Thệ"
   },
   {
     "cn": "【星携技】离场时触发。\n对敌方造成{0}攻击力的<color=#d25556>火属性伤害</color>。获得1枚<img name=\"tex_icon_skilldesc_earth\" /><link=explain#4><color=#d58a6c>地印记</color></link>。\n\n【极限反击】造成{1}攻击力的<color=#d25556>火属性伤害</color>。\n\n【精准防御】格挡敌方本次伤害，并可反击，造成{2}攻击力的<color=#d25556>火属性伤害</color>。此时施放普攻，直接进入普攻第三段。",
@@ -186167,7 +186177,7 @@
   {
     "cn": "【星鸣技】对敌方造成{0}攻击力的<color=#83959d>无属性伤害</color>。施放星鸣技后，全队获得「辉映」效果：防御穿透提高10%，持续24秒。第一击命中敌方后，再次获得1枚全队上次获得的印记，若该属性印记已达上限，则变为随机其他属性印记。\n命中敌方后，可派生突刺，造成{1}攻击力的<color=#83959d>无属性伤害</color>。突刺后可派生普攻第三段。\n切换主控角色时不打断该技能施放。\n\n【星结合击】造成{2}攻击力的<color=#83959d>无属性伤害</color>。",
     "jp": "【星響スキル】エネミーに攻撃力の{0}分の<color=#83959d>無属性ダメージ</color>を与える。発動後、チーム全体に「輝映」を付与し、防御貫通を10%上昇させる（24秒間）。第1撃がエネミーに命中した後、チーム全体が直近に獲得した刻印をもう1つ獲得する。その属性の刻印が上限に達している場合、ランダムな別の属性の刻印に変わる。\nエネミーに命中後、突きに派生して攻撃力の{1}分の<color=#83959d>無属性ダメージ</color>を与える。突きの後は通常攻撃3段目に派生できる。\n操作キャラを切り替えても、このスキルは中断されない。\n\n【スターリンク攻撃】攻撃力の{2}分の<color=#83959d>無属性ダメージ</color>を与える。",
-    "vi": "[Kỹ Năng Tinh Hưởng] Gây cho kẻ địch <color=#83959d>sát thương Vô thuộc tính</color> bằng {0} Tấn Công. Sau khi thi triển, gắn \"Huy Ánh\" cho toàn đội, tăng 10% Xuyên Phòng Thủ (duy trì 24 giây). Sau khi đòn thứ nhất trúng kẻ địch, toàn đội nhận thêm 1 ấn ký cùng loại với ấn ký nhận được gần nhất. Nếu ấn ký nguyên tố đó đã đạt giới hạn, sẽ chuyển thành ấn ký của nguyên tố khác ngẫu nhiên.\nSau khi trúng kẻ địch, nối tiếp bằng đòn đâm gây <color=#83959d>sát thương Vô thuộc tính</color> bằng {1} Tấn Công. Sau đòn đâm có thể nối sang đòn thứ 3 của Đánh Thường.\nKỹ năng này không bị gián đoạn khi đổi nhân vật điều khiển.\n\n[Đòn Đánh Tinh Thệ] Gây <color=#83959d>sát thương Vô thuộc tính</color> bằng {2} Tấn Công."
+    "vi": "[Kỹ Năng Tinh Hưởng] Gây cho kẻ địch <color=#83959d>sát thương Vô thuộc tính</color> bằng {0} Tấn Công. Sau khi thi triển, gắn \"Huy Ánh\" cho toàn đội, tăng 10% Xuyên Phòng Thủ (duy trì 24 giây). Sau khi đòn thứ nhất trúng kẻ địch, toàn đội nhận thêm 1 ấn ký cùng loại với ấn ký nhận được gần nhất. Nếu ấn ký nguyên tố đó đã đạt giới hạn, sẽ chuyển thành ấn ký của nguyên tố khác ngẫu nhiên.\nSau khi trúng kẻ địch, nối tiếp bằng đòn đâm gây <color=#83959d>sát thương Vô thuộc tính</color> bằng {1} Tấn Công. Sau đòn đâm có thể nối sang đòn thứ 3 của Đánh Thường.\nKỹ năng này không bị gián đoạn khi đổi nhân vật điều khiển.\n\n[Đòn Tinh Thệ] Gây <color=#83959d>sát thương Vô thuộc tính</color> bằng {2} Tấn Công."
   },
   {
     "cn": "张开翅膀向前快速冲撞，对被命中的敌方至多造成{0}攻击力的<color=#d58a6c>地属性伤害</color>。",
@@ -190417,12 +190427,12 @@
   {
     "cn": "",
     "jp": "【星響スキル】木棺の初期型を召喚し、エネミーに攻撃力の{0}分の<color=#69c0bd>氷属性ダメージ</color>を与える。発動時に<img name=\"tex_icon_skilldesc_ice\" /><link=explain#6><color=#69c0bd>氷の刻印</color></link>を1つ獲得する。木棺は18秒間残り、3秒ごとに近くのエネミーを攻撃する。\n自身が通常攻撃の4段目、星閃スキルまたは星響スキルを発動した後、木棺が1段階強化される。星極スキルを発動した後は、木棺が2段階強化される。木棺は第三形態まで強化できる。\n木棺・初期型：3秒ごとに魄の影を3つ召喚し、近くのエネミーに攻撃力の{1}分の<color=#7d5bbc>闇属性ダメージ</color>を与える。\n木棺・第二形態：3秒ごとに魄の影を6つ召喚し、近くのエネミーに攻撃力の{2}分の<color=#7d5bbc>闇属性ダメージ</color>を与える。\n木棺・第三形態：3秒ごとに魂の影を3つ召喚し、攻撃力の{3}分の<color=#7d5bbc>闇属性ダメージ</color>を与える。さらに衝撃波でエネミーに攻撃力の{4}分の<color=#69c0bd>氷属性ダメージ</color>を与え、衝撃波を2回放つごとに<img name=\"tex_icon_skilldesc_ice\" /><link=explain#6><color=#69c0bd>氷の刻印</color></link>を1つ獲得する。\n操作キャラを切り替えた時も発動は中断されない。\n\n【スターリンク攻撃】攻撃力の{5}分の<color=#69c0bd>氷属性ダメージ</color>を与える。",
-    "vi": "[Kỹ Năng Tinh Hưởng] Triệu hồi Quan Tài Gỗ - Dạng Sơ Khởi, gây <color=#69c0bd>sát thương Hệ Băng</color> bằng {0} Tấn Công cho kẻ địch. Khi thi triển nhận 1 <img name=\"tex_icon_skilldesc_ice\" /><link=explain#6><color=#69c0bd>Ấn Ký Băng</color></link>. Quan Tài Gỗ tồn tại 18 giây và tấn công kẻ địch gần đó mỗi 3 giây.\nSau khi bản thân thi triển đòn Đánh Thường thứ 4, Kỹ Năng Tinh Thiểm hoặc Kỹ Năng Tinh Hưởng, Quan Tài Gỗ được cường hóa 1 bậc. Sau khi thi triển Kỹ Năng Tinh Cực, Quan Tài Gỗ được cường hóa 2 bậc. Quan Tài Gỗ có thể cường hóa tối đa lên Dạng 3.\nQuan Tài Gỗ - Dạng Sơ Khởi: Mỗi 3 giây triệu hồi 3 Phách Ảnh tấn công kẻ địch gần đó, gây <color=#7d5bbc>sát thương Hệ Ám</color> bằng {1} Tấn Công.\nQuan Tài Gỗ - Dạng 2: Mỗi 3 giây triệu hồi 6 Phách Ảnh tấn công kẻ địch gần đó, gây <color=#7d5bbc>sát thương Hệ Ám</color> bằng {2} Tấn Công.\nQuan Tài Gỗ - Dạng 3: Mỗi 3 giây triệu hồi 3 Hồn Ảnh, gây <color=#7d5bbc>sát thương Hệ Ám</color> bằng {3} Tấn Công. Đồng thời tung sóng xung kích gây <color=#69c0bd>sát thương Hệ Băng</color> bằng {4} Tấn Công cho kẻ địch, cứ mỗi 2 lần tung sóng xung kích nhận 1 <img name=\"tex_icon_skilldesc_ice\" /><link=explain#6><color=#69c0bd>Ấn Ký Băng</color></link>.\nKhi đổi nhân vật điều khiển cũng không bị gián đoạn.\n\n[Đòn Hợp Kích Tinh Thệ] Gây <color=#69c0bd>sát thương Hệ Băng</color> bằng {5} Tấn Công."
+    "vi": "[Kỹ Năng Tinh Hưởng] Triệu hồi Quan Tài Gỗ - Dạng Sơ Khởi, gây <color=#69c0bd>sát thương Hệ Băng</color> bằng {0} Tấn Công cho kẻ địch. Khi thi triển nhận 1 <img name=\"tex_icon_skilldesc_ice\" /><link=explain#6><color=#69c0bd>Ấn Ký Băng</color></link>. Quan Tài Gỗ tồn tại 18 giây và tấn công kẻ địch gần đó mỗi 3 giây.\nSau khi bản thân thi triển đòn Đánh Thường thứ 4, Kỹ Năng Tinh Thiểm hoặc Kỹ Năng Tinh Hưởng, Quan Tài Gỗ được cường hóa 1 bậc. Sau khi thi triển Kỹ Năng Tinh Cực, Quan Tài Gỗ được cường hóa 2 bậc. Quan Tài Gỗ có thể cường hóa tối đa lên Dạng 3.\nQuan Tài Gỗ - Dạng Sơ Khởi: Mỗi 3 giây triệu hồi 3 Phách Ảnh tấn công kẻ địch gần đó, gây <color=#7d5bbc>sát thương Hệ Ám</color> bằng {1} Tấn Công.\nQuan Tài Gỗ - Dạng 2: Mỗi 3 giây triệu hồi 6 Phách Ảnh tấn công kẻ địch gần đó, gây <color=#7d5bbc>sát thương Hệ Ám</color> bằng {2} Tấn Công.\nQuan Tài Gỗ - Dạng 3: Mỗi 3 giây triệu hồi 3 Hồn Ảnh, gây <color=#7d5bbc>sát thương Hệ Ám</color> bằng {3} Tấn Công. Đồng thời tung sóng xung kích gây <color=#69c0bd>sát thương Hệ Băng</color> bằng {4} Tấn Công cho kẻ địch, cứ mỗi 2 lần tung sóng xung kích nhận 1 <img name=\"tex_icon_skilldesc_ice\" /><link=explain#6><color=#69c0bd>Ấn Ký Băng</color></link>.\nKhi đổi nhân vật điều khiển cũng không bị gián đoạn.\n\n[Đòn Tinh Thệ] Gây <color=#69c0bd>sát thương Hệ Băng</color> bằng {5} Tấn Công."
   },
   {
     "cn": "【星鸣技】召唤木棺初始型，造成{0}攻击力的<color=#69c0bd>冰属性伤害</color>，施放时获得1枚<img name=\"tex_icon_skilldesc_ice\" /><link=explain#6><color=#69c0bd>冰印记</color></link>，木棺在场18秒。每3秒攻击附近敌方。\n自身施放普攻第四段、星携技、星鸣技后，木棺提升1级；施放星决技后，木棺提升2级。木棺至多提升为木棺第三型。\n木棺初始型：每3秒召唤3道魄影攻击附近敌方；造成{1}攻击力的<color=#7d5bbc>暗属性伤害</color>；\n木棺第二型：每3秒召唤6道魄影攻击附近敌方；造成{2}攻击力的<color=#7d5bbc>暗属性伤害</color>；\n木棺第三型：每3秒召唤3道魂影，造成{3}攻击力的<color=#7d5bbc>暗属性伤害</color> ，伴随冲击攻击敌方，造成{4}攻击力的<color=#69c0bd>冰属性伤害</color> 。每两次施放冲击，获得1枚<img name=\"tex_icon_skilldesc_ice\" /><link=explain#6><color=#69c0bd>冰印记</color></link>。\n切换主控角色时不打断该技能施放。\n\n【星结合击】造成{5}攻击力的<color=#69c0bd>冰属性伤害</color>。",
     "jp": "",
-    "vi": "[Kỹ Năng Tinh Hưởng] Triệu hồi Quan Tài Gỗ dạng sơ khởi, gây <color=#69c0bd>sát thương Hệ Băng</color> bằng {0} Tấn Công, khi thi triển nhận 1 <img name=\"tex_icon_skilldesc_ice\" /><link=explain#6><color=#69c0bd>Ấn Ký Băng</color></link>, Quan Tài Gỗ tồn tại trên sân 18 giây. Mỗi 3 giây tấn công kẻ địch gần đó.\nSau khi bản thân thi triển đòn Đánh Thường thứ 4, Kỹ Năng Tinh Thiểm hoặc Kỹ Năng Tinh Hưởng, Quan Tài Gỗ tăng 1 cấp; sau khi thi triển Kỹ Năng Tinh Cực, Quan Tài Gỗ tăng 2 cấp. Quan Tài Gỗ nâng cấp tối đa lên Quan Tài Gỗ dạng 3.\nQuan Tài Gỗ dạng sơ khởi: Mỗi 3 giây triệu hồi 3 đạo Phách Ảnh tấn công kẻ địch gần đó, gây <color=#7d5bbc>sát thương Hệ Ám</color> bằng {1} Tấn Công;\nQuan Tài Gỗ dạng 2: Mỗi 3 giây triệu hồi 6 đạo Phách Ảnh tấn công kẻ địch gần đó, gây <color=#7d5bbc>sát thương Hệ Ám</color> bằng {2} Tấn Công;\nQuan Tài Gỗ dạng 3: Mỗi 3 giây triệu hồi 3 đạo Hồn Ảnh gây <color=#7d5bbc>sát thương Hệ Ám</color> bằng {3} Tấn Công, kèm theo xung kích tấn công kẻ địch, gây <color=#69c0bd>sát thương Hệ Băng</color> bằng {4} Tấn Công. Mỗi 2 lần thi triển xung kích sẽ nhận 1 <img name=\"tex_icon_skilldesc_ice\" /><link=explain#6><color=#69c0bd>Ấn Ký Băng</color></link>.\nKhi đổi nhân vật điều khiển chính sẽ không làm gián đoạn việc thi triển kỹ năng này.\n\n[Đòn Đánh Tinh Thệ] Gây <color=#69c0bd>sát thương Hệ Băng</color> bằng {5} Tấn Công."
+    "vi": "[Kỹ Năng Tinh Hưởng] Triệu hồi Quan Tài Gỗ dạng sơ khởi, gây <color=#69c0bd>sát thương Hệ Băng</color> bằng {0} Tấn Công, khi thi triển nhận 1 <img name=\"tex_icon_skilldesc_ice\" /><link=explain#6><color=#69c0bd>Ấn Ký Băng</color></link>, Quan Tài Gỗ tồn tại trên sân 18 giây. Mỗi 3 giây tấn công kẻ địch gần đó.\nSau khi bản thân thi triển đòn Đánh Thường thứ 4, Kỹ Năng Tinh Thiểm hoặc Kỹ Năng Tinh Hưởng, Quan Tài Gỗ tăng 1 cấp; sau khi thi triển Kỹ Năng Tinh Cực, Quan Tài Gỗ tăng 2 cấp. Quan Tài Gỗ nâng cấp tối đa lên Quan Tài Gỗ dạng 3.\nQuan Tài Gỗ dạng sơ khởi: Mỗi 3 giây triệu hồi 3 đạo Phách Ảnh tấn công kẻ địch gần đó, gây <color=#7d5bbc>sát thương Hệ Ám</color> bằng {1} Tấn Công;\nQuan Tài Gỗ dạng 2: Mỗi 3 giây triệu hồi 6 đạo Phách Ảnh tấn công kẻ địch gần đó, gây <color=#7d5bbc>sát thương Hệ Ám</color> bằng {2} Tấn Công;\nQuan Tài Gỗ dạng 3: Mỗi 3 giây triệu hồi 3 đạo Hồn Ảnh gây <color=#7d5bbc>sát thương Hệ Ám</color> bằng {3} Tấn Công, kèm theo xung kích tấn công kẻ địch, gây <color=#69c0bd>sát thương Hệ Băng</color> bằng {4} Tấn Công. Mỗi 2 lần thi triển xung kích sẽ nhận 1 <img name=\"tex_icon_skilldesc_ice\" /><link=explain#6><color=#69c0bd>Ấn Ký Băng</color></link>.\nKhi đổi nhân vật điều khiển chính sẽ không làm gián đoạn việc thi triển kỹ năng này.\n\n[Đòn Tinh Thệ] Gây <color=#69c0bd>sát thương Hệ Băng</color> bằng {5} Tấn Công."
   },
   {
     "cn": "连续发射多道向前移动的风刃，对敌方造成<color=#d2915d>风属性伤害</color>。",
@@ -198665,13 +198675,8 @@
     "vi": "Ánh sáng của Uru len lỏi qua kẽ lá, soi rọi những trái cây thu hoạch trông thật ngon lành.\nDẫu có kẻ nhỏ bé nào không kìm được mà cắn thử một miếng, Nữ Thần Rừng hẳn cũng chỉ mỉm cười dịu dàng."
   },
   {
-    "cn": "",
-    "jp": "『キラキラ』を捕まえて",
-    "vi": "Bắt lấy \"Lấp Lánh\""
-  },
-  {
     "cn": "捕捉「闪亮」",
-    "jp": "",
+    "jp": "『キラキラ』を捕まえて",
     "vi": "Bắt Lấy \"Lấp Lánh\""
   },
   {
@@ -199657,7 +199662,7 @@
   {
     "cn": "第二日，星临者在巡游团边的瀑布旁找到了锻炼的源千代，在星临者的追问下，源千代向星临者讲述了「妖影刀」、自己、以及鬼人一族的过往。",
     "jp": "",
-    "vi": "Ngày thứ hai, Tinh Lâm Giả tìm thấy Minamoto Chiyo đang rèn luyện bên thác nước cạnh đoàn diễu hành, trước sự gặng hỏi của Tinh Lâm Giả, Minamoto Chiyo đã kể cho Tinh Lâm Giả nghe về \"Yêu Ảnh Đao\", bản thân mình, và quá khứ của tộc Quỷ Nhân."
+    "vi": "Ngày thứ hai, Tinh Lâm Giả tìm thấy Minamoto Chiyo đang rèn luyện bên thác nước cạnh đoàn diễu hành, trước sự gặng hỏi của Tinh Lâm Giả, Minamoto Chiyo đã kể cho Tinh Lâm Giả nghe về \"Yêu Đao\", bản thân mình, và quá khứ của tộc Quỷ Nhân."
   },
   {
     "cn": "",
@@ -199677,7 +199682,7 @@
   {
     "cn": "能够感知其他妖刀气息的「胧影」开始颤抖起来，源千代感知到了祸津丸的位置正在弗利斯的方向…",
     "jp": "",
-    "vi": "Thanh \"Lung Ảnh\" có khả năng cảm nhận hơi thở của các yêu đao khác bắt đầu run rẩy, Minamoto Chiyo cảm nhận được vị trí của Magatsumaru đang ở hướng Fleece..."
+    "vi": "Thanh \"Lung Ảnh\" có khả năng cảm nhận hơi thở của các Yêu Đao khác bắt đầu run rẩy, Minamoto Chiyo cảm nhận được vị trí của Magatsumaru đang ở hướng Fleece..."
   },
   {
     "cn": "",
@@ -199687,7 +199692,7 @@
   {
     "cn": "在弗利斯等待着二人的，是手持妖刀的埃齐奥，埃齐奥被祸津丸蛊惑，向着二人发起攻击。",
     "jp": "",
-    "vi": "Đang chờ đợi hai người tại Fleece là Ezio tay cầm yêu đao, Ezio bị Magatsumaru mê hoặc, lao vào tấn công cả hai."
+    "vi": "Đang chờ đợi hai người tại Fleece là Ezio tay cầm Yêu Đao, Ezio bị Magatsumaru mê hoặc, lao vào tấn công cả hai."
   },
   {
     "cn": "",
@@ -199697,7 +199702,7 @@
   {
     "cn": "埃齐奥用仅有的意识对抗着祸津丸的蛊惑，二人见机合力将其击败，手中的妖刀脱手落下，本以为一切都已结束，然而积蓄于祸津丸之中的妖力却突然散发出来，将二人拖进了祸津丸构筑的结界之中。",
     "jp": "",
-    "vi": "Ezio dùng chút ý thức ít ỏi còn lại để chống cự sự mê hoặc của Magatsumaru, hai người nắm bắt thời cơ hợp lực đánh bại hắn, thanh yêu đao trên tay rơi xuống đất, cứ ngỡ mọi chuyện đã kết thúc, nào ngờ yêu lực tích tụ trong Magatsumaru đột nhiên bùng phát, kéo cả hai vào trong kết giới do Magatsumaru tạo dựng."
+    "vi": "Ezio dùng chút ý thức ít ỏi còn lại để chống cự sự mê hoặc của Magatsumaru, hai người nắm bắt thời cơ hợp lực đánh bại hắn, thanh Yêu Đao trên tay rơi xuống đất, cứ ngỡ mọi chuyện đã kết thúc, nào ngờ yêu lực tích tụ trong Magatsumaru đột nhiên bùng phát, kéo cả hai vào trong kết giới do Magatsumaru tạo dựng."
   },
   {
     "cn": "",
@@ -199707,7 +199712,7 @@
   {
     "cn": "只要身处于妖刀结界之中，「祸津丸」就无法被消灭，唯一能够破局的方法是使用拥有「解」之力量的「胧影」将之破坏，然而现在的千代仍无法将「胧影」拔出，此时过往那些萦绕她的声音，似乎又出现了…",
     "jp": "",
-    "vi": "Chỉ cần còn ở trong kết giới yêu đao, \"Magatsumaru\" sẽ không thể bị tiêu diệt, cách duy nhất để phá cục là dùng \"Lung Ảnh\" mang sức mạnh \"Giải\" để phá hủy nó, nhưng Chiyo hiện tại vẫn chưa thể rút được \"Lung Ảnh\", lúc này những âm thanh từng vây quanh cô trong quá khứ dường như lại vang lên..."
+    "vi": "Chỉ cần còn ở trong kết giới Yêu Đao, \"Magatsumaru\" sẽ không thể bị tiêu diệt, cách duy nhất để phá cục là dùng \"Lung Ảnh\" mang sức mạnh \"Giải\" để phá hủy nó, nhưng Chiyo hiện tại vẫn chưa thể rút được \"Lung Ảnh\", lúc này những âm thanh từng vây quanh cô trong quá khứ dường như lại vang lên..."
   },
   {
     "cn": "",
@@ -199717,7 +199722,7 @@
   {
     "cn": "一夜过去，妖刀袭击事件也终于算是告一段落，星临者完成了枫糖的委托，准备去疗养院看望这次事件的受害者们。",
     "jp": "",
-    "vi": "Một đêm trôi qua, sự kiện yêu đao tập kích cuối cùng cũng tạm khép lại, Tinh Lâm Giả hoàn thành ủy thác của Maple, chuẩn bị đến viện điều dưỡng thăm hỏi các nạn nhân trong vụ việc lần này."
+    "vi": "Một đêm trôi qua, sự kiện Yêu Đao tập kích cuối cùng cũng tạm khép lại, Tinh Lâm Giả hoàn thành ủy thác của Maple, chuẩn bị đến viện điều dưỡng thăm hỏi các nạn nhân trong vụ việc lần này."
   },
   {
     "cn": "",
@@ -199727,7 +199732,7 @@
   {
     "cn": "疗养院中，被妖刀袭击过的人们皆已恢复，源千代则准备将妖刀的碎片交给冒险者公会，之后继续留在弗利斯，赚钱赔偿商人妖刀的损失。家训有言，一诺千金，答应下来的事情就必须如约兑现，这是身为武者的信条，也是源千代自己的坚持。",
     "jp": "",
-    "vi": "Trong viện điều dưỡng, những người bị yêu đao tập kích đều đã bình phục, còn Minamoto Chiyo chuẩn bị giao mảnh vỡ yêu đao cho Hội Mạo Hiểm, sau đó tiếp tục ở lại Fleece, kiếm tiền bồi thường tổn thất thanh yêu đao cho Thương Nhân. Gia huấn có câu, nhất ngôn cửu đỉnh, chuyện đã hứa thì nhất định phải thực hiện đúng hẹn, đây là tín điều của một võ giả, cũng là sự kiên trì của riêng Minamoto Chiyo."
+    "vi": "Trong viện điều dưỡng, những người bị Yêu Đao tập kích đều đã bình phục, còn Minamoto Chiyo chuẩn bị giao mảnh vỡ Yêu Đao cho Hội Mạo Hiểm, sau đó tiếp tục ở lại Fleece, kiếm tiền bồi thường tổn thất thanh Yêu Đao cho Thương Nhân. Gia huấn có câu, nhất ngôn cửu đỉnh, chuyện đã hứa thì nhất định phải thực hiện đúng hẹn, đây là tín điều của một võ giả, cũng là sự kiên trì của riêng Minamoto Chiyo."
   },
   {
     "cn": "",
@@ -199737,7 +199742,7 @@
   {
     "cn": "星临者早就料到了源千代的想法，为了不让这笔债务影响源千代狩猎妖刀的使命，星临者在她归还妖刀之前就已买下了妖刀。\n虽说摆脱了债务，但狩猎妖刀的使命还将继续，崭新的道路在等待着她，只是这一次，走在这条道路上的已经不止她一人。",
     "jp": "",
-    "vi": "Tinh Lâm Giả đã sớm đoán được suy nghĩ của Minamoto Chiyo, để khoản nợ này không ảnh hưởng đến sứ mệnh săn lùng yêu đao của Minamoto Chiyo, Tinh Lâm Giả đã mua lại thanh yêu đao trước khi cô ấy trả lại.\nTuy đã thoát khỏi nợ nần, nhưng sứ mệnh săn lùng yêu đao vẫn sẽ tiếp tục, con đường mới đang chờ đợi cô, chỉ là lần này, người bước đi trên con đường ấy không còn chỉ có một mình cô nữa."
+    "vi": "Tinh Lâm Giả đã sớm đoán được suy nghĩ của Minamoto Chiyo, để khoản nợ này không ảnh hưởng đến sứ mệnh săn lùng Yêu Đao của Minamoto Chiyo, Tinh Lâm Giả đã mua lại thanh Yêu Đao trước khi cô ấy trả lại.\nTuy đã thoát khỏi nợ nần, nhưng sứ mệnh săn lùng Yêu Đao vẫn sẽ tiếp tục, con đường mới đang chờ đợi cô, chỉ là lần này, người bước đi trên con đường ấy không còn chỉ có một mình cô nữa."
   },
   {
     "cn": "",
@@ -200247,7 +200252,7 @@
   {
     "cn": "形似雕像上的奇波「小芽狐」，身上散发着新芽初绽的气息…要选择它作为同伴吗？",
     "jp": "像によく似たキボ『リーフォ』は、芽吹いたばかりの新芽の気配をまとっている……\nこの子を仲間に選ぼうか？",
-    "vi": "Kibo \"Leafo\" trông rất giống bức tượng, mang trên mình hơi thở của chồi non vừa hé nở... Chọn bé này làm bạn đồng hành chứ?"
+    "vi": "Kibo \"Leafox\" trông rất giống bức tượng, mang trên mình hơi thở của chồi non vừa hé nở... Chọn bé này làm bạn đồng hành chứ?"
   },
   {
     "cn": "形似雕像上的奇波「焰哞哞」，温热的火焰环绕着它的周身…要选择它作为同伴吗？",
@@ -233702,7 +233707,7 @@
   {
     "cn": "只要手握这把妖刀…一切强敌在我面前都如同草芥！",
     "jp": "",
-    "vi": "Chỉ cần nắm giữ thanh yêu đao này trong tay... mọi cường địch trước mặt ta đều chỉ như cỏ rác!"
+    "vi": "Chỉ cần nắm giữ thanh Yêu Đao này trong tay... mọi cường địch trước mặt ta đều chỉ như cỏ rác!"
   },
   {
     "cn": "",
@@ -234567,7 +234572,7 @@
   {
     "cn": "在这和平的新世界中，已不再需要妖影刀的力量！",
     "jp": "",
-    "vi": "Trong thế giới mới hòa bình này, không còn cần đến sức mạnh của Yêu Ảnh Đao nữa!"
+    "vi": "Trong thế giới mới hòa bình này, không còn cần đến sức mạnh của Yêu Đao nữa!"
   },
   {
     "cn": "",
@@ -241042,7 +241047,7 @@
   {
     "cn": "星临者，你知道妖刀为什么会选择主人吗？",
     "jp": "",
-    "vi": "Tinh Lâm Giả, cậu có biết vì sao yêu đao lại chọn chủ nhân không?"
+    "vi": "Tinh Lâm Giả, cậu có biết vì sao Yêu Đao lại chọn chủ nhân không?"
   },
   {
     "cn": "",
@@ -273462,7 +273467,7 @@
   {
     "cn": "星临者的声音",
     "jp": "星臨者の声",
-    "vi": "Giọng của Starborn"
+    "vi": "Giọng của Tinh Lâm Giả"
   },
   {
     "cn": "小玉小姐，你还好吗？",
@@ -276562,7 +276567,7 @@
   {
     "cn": "拿起这把妖影刀，便是接受了源氏一族的使命。",
     "jp": "",
-    "vi": "Cầm lấy thanh yêu ảnh đao này, tức là đã tiếp nhận sứ mệnh của gia tộc Minamoto."
+    "vi": "Cầm lấy thanh Yêu Đao này, tức là đã tiếp nhận sứ mệnh của gia tộc Minamoto."
   },
   {
     "cn": "",
@@ -297697,7 +297702,7 @@
   {
     "cn": "<color=#fed196>镜花洲有句俗话，「狮子搏兔亦尽全力」</color>，就算是普通的工作，也需尽全力完成。",
     "jp": "",
-    "vi": "<color=#fed196>Kính Hoa Châu có câu tục ngữ, \"Sư tử vồ thỏ cũng dốc toàn lực\"</color>, dù chỉ là công việc bình thường, cũng phải dốc hết sức để hoàn thành."
+    "vi": "<color=#fed196>Jinghua Cape có câu tục ngữ, \"Sư tử vồ thỏ cũng dốc toàn lực\"</color>, dù chỉ là công việc bình thường, cũng phải dốc hết sức để hoàn thành."
   },
   {
     "cn": "",
@@ -298012,7 +298017,7 @@
   {
     "cn": "我需要立刻去追击那把<color=#fed196>「妖影刀」</color>，这位女士就麻烦你了。",
     "jp": "",
-    "vi": "Tôi cần phải lập tức đi truy kích thanh <color=#fed196>\"Yêu Ảnh Đao\"</color> đó, vị cô nương này đành nhờ cậu chăm sóc vậy."
+    "vi": "Tôi cần phải lập tức đi truy kích thanh <color=#fed196>\"Yêu Đao\"</color> đó, vị cô nương này đành nhờ cậu chăm sóc vậy."
   },
   {
     "cn": "",
@@ -298082,7 +298087,7 @@
   {
     "cn": "（难道说，这些患者的症状，都是源千代小姐口中的「妖影刀」造成的吗…）",
     "jp": "",
-    "vi": "(Chẳng lẽ triệu chứng của những bệnh nhân này đều là do thanh \"Yêu Ảnh Đao\" mà cô Minamoto Chiyo nhắc tới gây ra sao...)"
+    "vi": "(Chẳng lẽ triệu chứng của những bệnh nhân này đều là do thanh \"Yêu Đao\" mà cô Minamoto Chiyo nhắc tới gây ra sao...)"
   },
   {
     "cn": "",
@@ -301147,7 +301152,7 @@
   {
     "cn": "无法拔出妖影刀的你，不是我的对手。",
     "jp": "",
-    "vi": "Kẻ không rút nổi Yêu Ảnh Đao như ngươi, không phải đối thủ của ta."
+    "vi": "Kẻ không rút nổi Yêu Đao như ngươi, không phải đối thủ của ta."
   },
   {
     "cn": "哈啊！",
@@ -301487,7 +301492,7 @@
   {
     "cn": "收缴并封存所有的妖影刀，并严格禁止任何妖影刀的打造，「废刀令」就是这样的法令。",
     "jp": "",
-    "vi": "Thu hồi và phong ấn toàn bộ Yêu Ảnh Đao, đồng thời nghiêm cấm việc rèn đúc bất kỳ thanh Yêu Ảnh Đao nào, \"Lệnh Phế Đao\" chính là sắc lệnh như vậy."
+    "vi": "Thu hồi và phong ấn toàn bộ Yêu Đao, đồng thời nghiêm cấm việc rèn đúc bất kỳ thanh Yêu Đao nào, \"Lệnh Phế Đao\" chính là sắc lệnh như vậy."
   },
   {
     "cn": "",
@@ -301557,7 +301562,7 @@
   {
     "cn": "一把名为<color=#fed196>「祸津丸」</color>的妖影刀。",
     "jp": "",
-    "vi": "Một thanh Yêu Ảnh Đao mang tên <color=#fed196>\"Magatsumaru\"</color>."
+    "vi": "Một thanh Yêu Đao mang tên <color=#fed196>\"Magatsumaru\"</color>."
   },
   {
     "cn": "",
@@ -301567,7 +301572,7 @@
   {
     "cn": "妖影刀？",
     "jp": "",
-    "vi": "Yêu Ảnh Đao?"
+    "vi": "Yêu Đao?"
   },
   {
     "cn": "",
@@ -301577,7 +301582,7 @@
   {
     "cn": "嗯，所谓「妖影刀」，是只有鬼族刀匠才能够打造的独门武器。",
     "jp": "",
-    "vi": "Vâng, cái gọi là \"Yêu Ảnh Đao\" là vũ khí độc môn chỉ thợ rèn Quỷ Tộc mới có thể chế tác."
+    "vi": "Vâng, cái gọi là \"Yêu Đao\" là vũ khí độc môn chỉ thợ rèn Quỷ Tộc mới có thể chế tác."
   },
   {
     "cn": "",
@@ -301587,7 +301592,7 @@
   {
     "cn": "通过将<ruby=苏亚>「妖力」</ruby>注入刀身所锻造的妖影刀，能使鬼人拥有惊人的力量。但获得力量的代价，则是武者的灵魂将逐渐被刀所吞噬，成为永世囚禁于战斗与杀戮之中的刀鬼…",
     "jp": "",
-    "vi": "Yêu Ảnh Đao được rèn bằng cách rót \"Yêu Lực (Hư Vô)\" vào thân đao, giúp Quỷ Nhân sở hữu sức mạnh kinh người. Nhưng cái giá để có được sức mạnh ấy là linh hồn võ giả sẽ dần bị thanh đao nuốt chửng, trở thành Đao Quỷ vĩnh viễn bị giam cầm trong chiến đấu và chém giết..."
+    "vi": "Yêu Đao được rèn bằng cách rót \"Yêu Lực (Hư Vô)\" vào thân đao, giúp Quỷ Nhân sở hữu sức mạnh kinh người. Nhưng cái giá để có được sức mạnh ấy là linh hồn võ giả sẽ dần bị thanh đao nuốt chửng, trở thành Đao Quỷ vĩnh viễn bị giam cầm trong chiến đấu và chém giết..."
   },
   {
     "cn": "",
@@ -301597,7 +301602,7 @@
   {
     "cn": "为了对抗祈云纷争不断的乱世，我族锻造了九十九把妖影刀交予族人之中的强者所用。",
     "jp": "",
-    "vi": "Để chống lại thời loạn thế phân tranh không dứt ở Kỳ Vân, tộc em đã rèn chín mươi chín thanh Yêu Ảnh Đao giao cho những cường giả trong tộc sử dụng."
+    "vi": "Để chống lại thời loạn thế phân tranh không dứt ở Kỳ Vân, tộc em đã rèn chín mươi chín thanh Yêu Đao giao cho những cường giả trong tộc sử dụng."
   },
   {
     "cn": "",
@@ -301627,7 +301632,7 @@
   {
     "cn": "然而，那位武者最终还是倒在了前线，他的灵魂也被那把妖影刀吞噬，永远困在了刀身之上…",
     "jp": "",
-    "vi": "Thế nhưng, vị võ giả ấy cuối cùng vẫn ngã xuống nơi tiền tuyến, linh hồn của ông ta cũng bị thanh Yêu Ảnh Đao đó nuốt chửng, vĩnh viễn bị giam cầm trên thân đao..."
+    "vi": "Thế nhưng, vị võ giả ấy cuối cùng vẫn ngã xuống nơi tiền tuyến, linh hồn của ông ta cũng bị thanh Yêu Đao đó nuốt chửng, vĩnh viễn bị giam cầm trên thân đao..."
   },
   {
     "cn": "",
@@ -301637,7 +301642,7 @@
   {
     "cn": "随着废刀令的发布，包括祸津丸在内的诸多妖影刀被鬼人带离祈云，散落在大陆各地。",
     "jp": "",
-    "vi": "Cùng với việc ban hành Lệnh Phế Đao, rất nhiều Yêu Ảnh Đao bao gồm cả Magatsumaru đã bị Quỷ Nhân mang rời khỏi Kỳ Vân, lưu lạc khắp lục địa."
+    "vi": "Cùng với việc ban hành Lệnh Phế Đao, rất nhiều Yêu Đao bao gồm cả Magatsumaru đã bị Quỷ Nhân mang rời khỏi Kỳ Vân, lưu lạc khắp lục địa."
   },
   {
     "cn": "",
@@ -301647,7 +301652,7 @@
   {
     "cn": "而我游历大陆的目的正是为了追讨这些妖影刀，将它们带回祈云销毁…",
     "jp": "",
-    "vi": "Mà mục đích em chu du khắp lục địa chính là để truy thu những thanh Yêu Ảnh Đao này, mang chúng về Kỳ Vân tiêu hủy..."
+    "vi": "Mà mục đích em chu du khắp lục địa chính là để truy thu những thanh Yêu Đao này, mang chúng về Kỳ Vân tiêu hủy..."
   },
   {
     "cn": "",
@@ -301667,7 +301672,7 @@
   {
     "cn": "既然妖影刀是那么危险的东西，为什么不告诉那个商人真相？",
     "jp": "",
-    "vi": "Đã là thứ nguy hiểm như Yêu Ảnh Đao, sao cậu không nói cho vị thương nhân kia biết sự thật?"
+    "vi": "Đã là thứ nguy hiểm như Yêu Đao, sao cậu không nói cho vị thương nhân kia biết sự thật?"
   },
   {
     "cn": "",
@@ -301892,7 +301897,7 @@
   {
     "cn": "嗯，它也是那九十九把妖影刀的其中之一，名为「胧影」。",
     "jp": "",
-    "vi": "Vâng, nó cũng là một trong chín mươi chín thanh Yêu Ảnh Đao đó, mang tên \"Lung Ảnh\"."
+    "vi": "Vâng, nó cũng là một trong chín mươi chín thanh Yêu Đao đó, mang tên \"Lung Ảnh\"."
   },
   {
     "cn": "",
@@ -301902,7 +301907,7 @@
   {
     "cn": "胧影是一把特殊的刀，它能够感知到其他妖影刀的存在，是我狩刀之路上的不可或缺之物。",
     "jp": "",
-    "vi": "Lung Ảnh là một thanh đao đặc biệt, nó có thể cảm nhận được sự tồn tại của những thanh Yêu Ảnh Đao khác, là thứ không thể thiếu trên con đường săn đao của em."
+    "vi": "Lung Ảnh là một thanh đao đặc biệt, nó có thể cảm nhận được sự tồn tại của những thanh Yêu Đao khác, là thứ không thể thiếu trên con đường săn đao của em."
   },
   {
     "cn": "",
@@ -302252,7 +302257,7 @@
   {
     "cn": "妖影刀不过是个名号，真正寄宿着妖魔的——可是人心本身。",
     "jp": "",
-    "vi": "Yêu Ảnh Đao chẳng qua chỉ là cái danh xưng, nơi thực sự trú ngụ yêu ma— chính là lòng người."
+    "vi": "Yêu Đao chẳng qua chỉ là cái danh xưng, nơi thực sự trú ngụ yêu ma— chính là lòng người."
   },
   {
     "cn": "",
@@ -302282,7 +302287,7 @@
   {
     "cn": "不就是为了用我等妖影刀之力，来实现自己的奢愿吗！",
     "jp": "",
-    "vi": "Chẳng phải là để mượn sức mạnh của Yêu Ảnh Đao bọn ta, nhằm thực hiện tham vọng xa vời của chính mình hay sao!"
+    "vi": "Chẳng phải là để mượn sức mạnh của Yêu Đao bọn ta, nhằm thực hiện tham vọng xa vời của chính mình hay sao!"
   },
   {
     "cn": "",
@@ -302987,7 +302992,7 @@
   {
     "cn": "无名阁下，抱歉…当时只能用那种方法将你与妖影刀分离。",
     "jp": "",
-    "vi": "Vô Danh các hạ, xin lỗi... Lúc đó tôi chỉ có thể dùng cách ấy để tách các hạ khỏi Yêu Ảnh Đao."
+    "vi": "Vô Danh các hạ, xin lỗi... Lúc đó tôi chỉ có thể dùng cách ấy để tách các hạ khỏi Yêu Đao."
   },
   {
     "cn": "",
@@ -303037,7 +303042,7 @@
   {
     "cn": "我明白，手持妖影刀，令人闻风丧胆的鬼人一族，确实不能就这么行走于光天化日之下。",
     "jp": "",
-    "vi": "Tại hạ hiểu, tộc Quỷ Nhân cầm Yêu Ảnh Đao khiến ai nấy đều khiếp sợ, quả thực không thể cứ thế mà bước đi dưới thanh thiên bạch nhật được."
+    "vi": "Tại hạ hiểu, tộc Quỷ Nhân cầm Yêu Đao khiến ai nấy đều khiếp sợ, quả thực không thể cứ thế mà bước đi dưới thanh thiên bạch nhật được."
   },
   {
     "cn": "",
@@ -303087,7 +303092,7 @@
   {
     "cn": "虽然犯下罪过，但所幸领主大人念在我被妖影刀操控，并没有怪罪于我。",
     "jp": "",
-    "vi": "Tuy đã phạm phải tội lỗi, nhưng may mắn được Lãnh Chúa đại nhân niệm tình tại hạ bị Yêu Ảnh Đao khống chế nên không trách tội."
+    "vi": "Tuy đã phạm phải tội lỗi, nhưng may mắn được Lãnh Chúa đại nhân niệm tình tại hạ bị Yêu Đao khống chế nên không trách tội."
   },
   {
     "cn": "",
@@ -303217,7 +303222,7 @@
   {
     "cn": "祸津丸说，真正驱使妖影刀的是人心欲望…曾经的鬼人为了力量和胜负而将自身化作刀鬼。",
     "jp": "",
-    "vi": "Magatsumaru nói thứ thực sự điều khiển Yêu Ảnh Đao là dục vọng trong lòng người... những Quỷ Nhân năm xưa vì sức mạnh và thắng thua mà biến bản thân thành Đao Quỷ."
+    "vi": "Magatsumaru nói thứ thực sự điều khiển Yêu Đao là dục vọng trong lòng người... những Quỷ Nhân năm xưa vì sức mạnh và thắng thua mà biến bản thân thành Đao Quỷ."
   },
   {
     "cn": "",
@@ -303247,7 +303252,7 @@
   {
     "cn": "如今祸津丸已经碎裂，无法再为害于世，我想把这把妖影刀还给那个商人。",
     "jp": "",
-    "vi": "Giờ Magatsumaru đã vỡ nát, không thể gây hại cho thế gian nữa, em muốn trả thanh Yêu Ảnh Đao này lại cho vị thương nhân đó."
+    "vi": "Giờ Magatsumaru đã vỡ nát, không thể gây hại cho thế gian nữa, em muốn trả thanh Yêu Đao này lại cho vị thương nhân đó."
   },
   {
     "cn": "",
@@ -303352,7 +303357,7 @@
   {
     "cn": "昨晚的事件我都听说了，没想到那把古刀居然是把祸乱世间的妖刀…真是太可怕了！",
     "jp": "",
-    "vi": "Maple nghe hết chuyện tối qua rồi. Không ngờ thanh cổ đao ấy lại là yêu đao gây họa cho nhân gian... Đáng sợ quá đi!"
+    "vi": "Maple nghe hết chuyện tối qua rồi. Không ngờ thanh cổ đao ấy lại là Yêu Đao gây họa cho nhân gian... Đáng sợ quá đi!"
   },
   {
     "cn": "",
@@ -303452,7 +303457,7 @@
   {
     "cn": "我早猜到以千代小姐的性格，一定会赔付这把妖影刀的费用，所以我今早就从那个古董商人处买下这把刀。",
     "jp": "",
-    "vi": "Tôi đoán trước với tính cách của cô Chiyo, nhất định sẽ bồi thường chi phí thanh Yêu Ảnh Đao này, nên sáng nay tôi đã đến chỗ gã thương nhân đồ cổ kia mua lại nó rồi."
+    "vi": "Tôi đoán trước với tính cách của cô Chiyo, nhất định sẽ bồi thường chi phí thanh Yêu Đao này, nên sáng nay tôi đã đến chỗ gã thương nhân đồ cổ kia mua lại nó rồi."
   },
   {
     "cn": "",
@@ -303512,7 +303517,7 @@
   {
     "cn": "说到底，这次妖刀事件的扩散，明明已经从你口中得知妖刀危险却仍然四处售卖的他也难辞其咎。",
     "jp": "",
-    "vi": "Nói cho cùng, việc sự kiện yêu đao lần này lan rộng, gã rõ ràng đã nghe cậu nói về sự nguy hiểm của yêu đao mà vẫn đem đi rao bán khắp nơi thì cũng khó thoát khỏi trách nhiệm."
+    "vi": "Nói cho cùng, việc sự kiện Yêu Đao lần này lan rộng, gã rõ ràng đã nghe cậu nói về sự nguy hiểm của Yêu Đao mà vẫn đem đi rao bán khắp nơi thì cũng khó thoát khỏi trách nhiệm."
   },
   {
     "cn": "",
@@ -303710,14 +303715,9 @@
     "vi": "Được luôn! Để Maple xem nào... Quán Meimei đang tuyển người nếm thử món mới, Nhà Bông Lúa Vàng cần người phụ việc ở ruộng thí nghiệm, còn tiệm quần áo thì cần người mẫu..."
   },
   {
-    "cn": "",
+    "cn": "影卫门",
     "jp": "影衛門",
     "vi": "Kageemon"
-  },
-  {
-    "cn": "影卫门",
-    "jp": "",
-    "vi": "Ảnh Vệ Môn"
   },
   {
     "cn": "",
@@ -303737,7 +303737,7 @@
   {
     "cn": "影卫门阁下…对不起。",
     "jp": "",
-    "vi": "Các hạ Ảnh Vệ Môn... xin lỗi."
+    "vi": "Các hạ Kageemon... xin lỗi."
   },
   {
     "cn": "",
@@ -303747,7 +303747,7 @@
   {
     "cn": "不，谢谢你，千代大人，把我从妖影刀中解放出来。",
     "jp": "",
-    "vi": "Không, tôi mới phải cảm ơn tiểu thư Chiyo đã giải thoát tôi khỏi Yêu Ảnh Đao."
+    "vi": "Không, tôi mới phải cảm ơn tiểu thư Chiyo đã giải thoát tôi khỏi Yêu Đao."
   },
   {
     "cn": "",
@@ -303770,14 +303770,9 @@
     "vi": "Chắc hẳn người này rất quan trọng với tiểu thư..."
   },
   {
-    "cn": "",
+    "cn": "影卫门阁下…不，师傅！",
     "jp": "影衛門殿……いえ、師匠！",
     "vi": "Các hạ Kageemon... không, sư phụ!"
-  },
-  {
-    "cn": "影卫门阁下…不，师傅！",
-    "jp": "",
-    "vi": "Các hạ Ảnh Vệ Môn... không, sư phụ!"
   },
   {
     "cn": "",
@@ -303837,7 +303832,7 @@
   {
     "cn": "影卫门阁下，愿你的灵魂…能够回到故乡。",
     "jp": "",
-    "vi": "Các hạ Ảnh Vệ Môn, mong linh hồn các hạ... có thể trở về cố hương."
+    "vi": "Các hạ Kageemon, mong linh hồn các hạ... có thể trở về cố hương."
   },
   {
     "cn": "",
@@ -303907,7 +303902,7 @@
   {
     "cn": "我会继续踏上寻找妖刀的旅途，在完成使命后… 我想回一趟学校看看。",
     "jp": "",
-    "vi": "Em sẽ tiếp tục bước lên hành trình tìm kiếm yêu đao, sau khi hoàn thành sứ mệnh... em muốn quay về trường học thăm một chuyến."
+    "vi": "Em sẽ tiếp tục bước lên hành trình tìm kiếm Yêu Đao, sau khi hoàn thành sứ mệnh... em muốn quay về trường học thăm một chuyến."
   },
   {
     "cn": "",
@@ -313212,7 +313207,7 @@
   {
     "cn": "背负着神秘的妖刀，流淌着强大的血脉，身怀精湛的刀法，拥有如此力量，却沦落到跟着帕米卖艺赚钱…",
     "jp": "",
-    "vi": "Mang trên mình thanh yêu đao bí ẩn, chảy trong người dòng máu hùng mạnh, sở hữu đao pháp tinh thông, có sức mạnh như vậy mà lại lưu lạc đi theo Pammy biểu diễn kiếm tiền..."
+    "vi": "Mang trên mình thanh Yêu Đao bí ẩn, chảy trong người dòng máu hùng mạnh, sở hữu đao pháp tinh thông, có sức mạnh như vậy mà lại lưu lạc đi theo Pammy biểu diễn kiếm tiền..."
   },
   {
     "cn": "",
@@ -382472,17 +382467,17 @@
   {
     "cn": "完成主线委托「1-5 衍子民」后开启",
     "jp": "メインストーリー依頼「1-5 民の繁栄」を達成すると解放",
-    "vi": "Mở khóa sau khi hoàn thành Ủy Thác Cốt Truyện Chính \"1-5 Dân An Thịnh Vượng\""
+    "vi": "Mở khóa sau khi hoàn thành Ủy Thác Chính Tuyến \"1-5 Dân An Thịnh Vượng\""
   },
   {
     "cn": "完成主线委托「1-3 涉万里」后开启",
     "jp": "メインストーリー依頼「1-3 万里を越えて」を達成すると解放",
-    "vi": "Mở khóa sau khi hoàn thành Ủy Thác Cốt Truyện Chính \"1-3 Vượt Muôn Dặm\""
+    "vi": "Mở khóa sau khi hoàn thành Ủy Thác Chính Tuyến \"1-3 Vượt Muôn Dặm\""
   },
   {
     "cn": "完成主线委托「1-8 逢星临」后开启",
     "jp": "メインストーリー依頼「1-8 星の導き」を達成すると解放",
-    "vi": "Mở khóa sau khi hoàn thành Ủy Thác Cốt Truyện Chính \"1-8 Sự dẫn lối của vì sao\""
+    "vi": "Mở khóa sau khi hoàn thành Ủy Thác Chính Tuyến \"1-8 Sự dẫn lối của vì sao\""
   },
   {
     "cn": "奇波对决教学",
@@ -383962,12 +383957,12 @@
   {
     "cn": "晒干的夜冥菇",
     "jp": "干しノワルタケ",
-    "vi": "Nấm Hắc Dạtake Khô"
+    "vi": "Nấm Hắc Dạ Khô"
   },
   {
     "cn": "新鲜的夜冥菇切片后晒干。",
     "jp": "新鮮なノワルタケをスライスして乾燥させたもの。",
-    "vi": "Nấm Hắc Dạtake tươi thái lát rồi phơi khô."
+    "vi": "Nấm Hắc Dạ tươi thái lát rồi phơi khô."
   },
   {
     "cn": "可作为原料用作汤药制作。",
@@ -388467,7 +388462,7 @@
   {
     "cn": "按千代所说，妖刀会在夜晚进行活动，等待夜色降临，寻找妖刀的踪迹。",
     "jp": "",
-    "vi": "Theo lời Chiyo nói, yêu đao sẽ hoạt động vào ban đêm, đợi màn đêm buông xuống rồi tìm tung tích yêu đao."
+    "vi": "Theo lời Chiyo nói, Yêu Đao sẽ hoạt động vào ban đêm, đợi màn đêm buông xuống rồi tìm tung tích Yêu Đao."
   },
   {
     "cn": "",
@@ -388477,7 +388472,7 @@
   {
     "cn": "胧影在颤动，是弗利斯城的方向！立刻前往妖刀气息处。",
     "jp": "",
-    "vi": "Lung Ảnh đang run rẩy, là hướng thành Fleece! Lập tức đến nơi có hơi thở yêu đao."
+    "vi": "Lung Ảnh đang run rẩy, là hướng thành Fleece! Lập tức đến nơi có hơi thở Yêu Đao."
   },
   {
     "cn": "",
@@ -388507,7 +388502,7 @@
   {
     "cn": "妖刀事件告一段落，千代小姐在疗养院休养，去探望下她的情况吧。",
     "jp": "",
-    "vi": "Sự kiện yêu đao tạm khép lại, cô Chiyo đang nghỉ dưỡng tại viện điều dưỡng, đến thăm hỏi tình hình của cô ấy nhé."
+    "vi": "Sự kiện Yêu Đao tạm khép lại, cô Chiyo đang nghỉ dưỡng tại viện điều dưỡng, đến thăm hỏi tình hình của cô ấy nhé."
   },
   {
     "cn": "",
@@ -391312,7 +391307,7 @@
   {
     "cn": "获得小芽狐",
     "jp": "リーフォを獲得",
-    "vi": "Nhận được Leafo"
+    "vi": "Nhận được Leafox"
   },
   {
     "cn": "",
@@ -391867,22 +391862,22 @@
   {
     "cn": "你发现了卡在坑里的小芽狐，以及——正在踹小芽狐的苗鸡？！",
     "jp": "穴に挟まったリーフォを発見した。そこにはリーフォを蹴っているキャベッコもいて――",
-    "vi": "Phát hiện Leafo đang bị mắc kẹt trong hố. Ở đó còn có một con Cabbecco đang đá Leafo--"
+    "vi": "Phát hiện Leafox đang bị mắc kẹt trong hố. Ở đó còn có một con Cabbecco đang đá Leafox--"
   },
   {
     "cn": "先帮小芽狐解决麻烦，免得它被袭击了！",
     "jp": "まずはリーフォを助けて、襲われないようにしよう！",
-    "vi": "Trước hết hãy giúp Leafo để nó không bị tấn công nữa!"
+    "vi": "Trước hết hãy giúp Leafox để nó không bị tấn công nữa!"
   },
   {
     "cn": "不管发生过什么…总之先把小芽狐从坑里拔出来吧。",
     "jp": "なにがあったにせよ……とりあえずリーフォを穴から引き抜いてあげよう。",
-    "vi": "Dù có chuyện gì xảy ra đi nữa... trước mắt hãy kéo Leafo ra khỏi hố đã."
+    "vi": "Dù có chuyện gì xảy ra đi nữa... trước mắt hãy kéo Leafox ra khỏi hố đã."
   },
   {
     "cn": "小芽狐向目绒兔赔礼道歉，一起寻找些材料，修复好目绒兔的窝吧。",
     "jp": "リーフォはメロウミーに謝罪した。一緒にいくつか素材を探し、メロウミーの巣を修復しよう。",
-    "vi": "Leafo đã xin lỗi Mellowmi. Hãy cùng nhau tìm một ít nguyên liệu để sửa lại tổ cho Mellowmi."
+    "vi": "Leafox đã xin lỗi Mellowmi. Hãy cùng nhau tìm một ít nguyên liệu để sửa lại tổ cho Mellowmi."
   },
   {
     "cn": "过了一天后…",
@@ -391892,17 +391887,17 @@
   {
     "cn": "你发现了悲伤的红宝虫，居然又跟小芽狐有关？！",
     "jp": "悲しんでいるルビッツを発見した。またリーフォが関係しているなんて！？",
-    "vi": "Phát hiện một con Rubbits đang buồn bã. Lại liên quan đến Leafo nữa sao?!"
+    "vi": "Phát hiện một con Rubbits đang buồn bã. Lại liên quan đến Leafox nữa sao?!"
   },
   {
     "cn": "带红宝虫找到小芽狐，小芽狐表示自己这次很无辜啊！",
     "jp": "ルビッツを連れてリーフォを探しだした。リーフォは、今回ばかりは自分はまったく悪くないと主張した！",
-    "vi": "Dẫn Rubbits đi tìm được Leafo. Leafo khăng khăng rằng riêng lần này mình hoàn toàn vô tội!"
+    "vi": "Dẫn Rubbits đi tìm được Leafox. Leafox khăng khăng rằng riêng lần này mình hoàn toàn vô tội!"
   },
   {
     "cn": "小芽狐认识到了自己的错误，和小芽狐一起修复红宝虫的洞口吧。",
     "jp": "リーフォは自分の過ちを認めた。リーフォと一緒にルビッツの巣の入り口を修理しよう。",
-    "vi": "Leafo đã nhận lỗi của mình. Hãy cùng Leafo sửa lại lối vào tổ của Rubbits."
+    "vi": "Leafox đã nhận lỗi của mình. Hãy cùng Leafox sửa lại lối vào tổ của Rubbits."
   },
   {
     "cn": "等待到第二天。",
@@ -391912,12 +391907,12 @@
   {
     "cn": "苗鸡屯在窝里的红果不见了，附近还有小芽狐的毛发。怎么又是你，小芽狐！",
     "jp": "キャベッコが巣に保管していたエイプルがなくなってしまったようだ。近くにはリーフォの毛も落ちていた。どうしてまた君なんだ、リーフォ！",
-    "vi": "Số Aple mà Cabbecco cất trong tổ hình như đã biến mất. Gần đó còn rơi lông của Leafo. Sao lại là cậu nữa vậy, Leafo!"
+    "vi": "Số Aple mà Cabbecco cất trong tổ hình như đã biến mất. Gần đó còn rơi lông của Leafox. Sao lại là cậu nữa vậy, Leafox!"
   },
   {
     "cn": "小芽狐表示不喜欢吃红果，它要一起调查这件事，为自己正名！",
     "jp": "リーフォはエイプルが好きではないと言った。自分の疑いを晴らすため、一緒にこの件を調査する気だ！",
-    "vi": "Leafo nói mình vốn không thích ăn Aple. Để rửa sạch nỗi oan, nó quyết tâm cùng nhau điều tra vụ này!"
+    "vi": "Leafox nói mình vốn không thích ăn Aple. Để rửa sạch nỗi oan, nó quyết tâm cùng nhau điều tra vụ này!"
   },
   {
     "cn": "调查脚印，看看到底是怎么回事。",
@@ -391937,12 +391932,12 @@
   {
     "cn": "小芽狐敏锐地捕捉到了危险的动静…",
     "jp": "リーフォは危険な気配を敏感に察知した……",
-    "vi": "Leafo nhạy bén cảm nhận được một luồng khí nguy hiểm..."
+    "vi": "Leafox nhạy bén cảm nhận được một luồng khí nguy hiểm..."
   },
   {
     "cn": "小芽狐询问事情的真相，其他奇波也一并前来围观…",
     "jp": "リーフォが事の真相を尋ねると、ほかのキボたちも集まってきて様子を見はじめた……",
-    "vi": "Khi Leafo hỏi về chân tướng sự việc, các Kibo khác cũng kéo đến tụ tập xem tình hình..."
+    "vi": "Khi Leafox hỏi về chân tướng sự việc, các Kibo khác cũng kéo đến tụ tập xem tình hình..."
   },
   {
     "cn": "事已至此，先击退谜狼再说！",
@@ -391952,12 +391947,12 @@
   {
     "cn": "既然如此，就把场面交给小芽狐吧！",
     "jp": "それなら、この場はリーフォに任せよう！",
-    "vi": "Nếu vậy, hãy giao chỗ này cho Leafo!"
+    "vi": "Nếu vậy, hãy giao chỗ này cho Leafox!"
   },
   {
     "cn": "小芽狐很乐意和其它奇波们分享美味的苦阳果。跟上它们，一起寻找苦阳果。",
     "jp": "リーフォはほかのキボたちとおいしいユースベリーを分け合うのが好きなようだ。彼らの後を追って、一緒にユースベリーを探そう。",
-    "vi": "Leafo có vẻ thích chia sẻ những quả Uthberry thơm ngon với các Kibo khác. Hãy đi theo chúng và cùng tìm Uthberry."
+    "vi": "Leafox có vẻ thích chia sẻ những quả Uthberry thơm ngon với các Kibo khác. Hãy đi theo chúng và cùng tìm Uthberry."
   },
   {
     "cn": "与大家的误会终于全部解除了！虽然大家还是无法理解苦阳果的美味…",
@@ -394517,7 +394512,7 @@
   {
     "cn": "前往妖刀气息处",
     "jp": "",
-    "vi": "Đến nơi có hơi thở yêu đao"
+    "vi": "Đến nơi có hơi thở Yêu Đao"
   },
   {
     "cn": "击败埃齐奥",
@@ -394682,7 +394677,7 @@
   {
     "cn": "完成主线委托「离故土」",
     "jp": "メインストーリー依頼『故郷を離れて』を完了する",
-    "vi": "Hoàn thành nhiệm vụ cốt truyện chính \"Rời Xa Quê Hương\""
+    "vi": "Hoàn thành Ủy Thác Chính Tuyến \"Rời Xa Quê Hương\""
   },
   {
     "cn": "与缇缇交谈",
@@ -395922,12 +395917,12 @@
   {
     "cn": "与小芽狐缔结星结契约",
     "jp": "リーフォとスターリンクする",
-    "vi": "Tinh Thệ với Leafo"
+    "vi": "Tinh Thệ với Leafox"
   },
   {
     "cn": "选择小芽狐",
     "jp": "リーフォを選ぶ",
-    "vi": "Chọn Leafo"
+    "vi": "Chọn Leafox"
   },
   {
     "cn": "缔结星结契约后",
@@ -396957,7 +396952,7 @@
   {
     "cn": "采集夜冥菇",
     "jp": "ノワルタケを採集する",
-    "vi": "Thu thập nấm Hắc Dạtake"
+    "vi": "Thu thập nấm Hắc Dạ"
   },
   {
     "cn": "采集食材",
@@ -398417,12 +398412,12 @@
   {
     "cn": "",
     "jp": "リーフォを獲得する",
-    "vi": "Thu nhận Leafo"
+    "vi": "Thu nhận Leafox"
   },
   {
     "cn": "获得小芽狐",
     "jp": "",
-    "vi": "Nhận được Leafo"
+    "vi": "Nhận được Leafox"
   },
   {
     "cn": "获得焰哞哞",
@@ -399112,7 +399107,7 @@
   {
     "cn": "找到小芽狐",
     "jp": "リーフォを見つける",
-    "vi": "Tìm Leafo"
+    "vi": "Tìm Leafox"
   },
   {
     "cn": "驱赶苗鸡",
@@ -399122,17 +399117,17 @@
   {
     "cn": "拔出小芽狐",
     "jp": "リーフォを引き抜く",
-    "vi": "Nhổ Leafo lên"
+    "vi": "Nhổ Leafox lên"
   },
   {
     "cn": "帮小芽狐收集喵须草",
     "jp": "リーフォのためにネコヒゲ草を集める",
-    "vi": "Thu thập cỏ Râu Mèo cho Leafo"
+    "vi": "Thu thập cỏ Râu Mèo cho Leafox"
   },
   {
     "cn": "将喵须草交给小芽狐。",
     "jp": "ネコヒゲ草をリーフォに渡す。",
-    "vi": "Trao cỏ Râu Mèo cho Leafo."
+    "vi": "Trao cỏ Râu Mèo cho Leafox."
   },
   {
     "cn": "帮红宝虫解决烦恼",
@@ -399192,7 +399187,7 @@
   {
     "cn": "与小芽狐聊聊",
     "jp": "リーフォと話す",
-    "vi": "Trò chuyện với Leafo"
+    "vi": "Trò chuyện với Leafox"
   },
   {
     "cn": "与焰哞哞交谈",
@@ -400372,7 +400367,7 @@
   {
     "cn": "面对有架势槽的强大敌人时，与奇波一起星结合击可以大幅度削减架势条。了解学习一下吧。",
     "jp": "体勢ゲージを持つ強敵にキボとスターリンク攻撃を繰り出すと、体勢ゲージを大幅に削ることができます。",
-    "vi": "Khi tung Đòn Đánh Tinh Thệ cùng Kibo vào kẻ địch mạnh có Thanh Sức Bền, có thể bào mòn đáng kể Thanh Sức Bền của chúng."
+    "vi": "Khi tung Đòn Tinh Thệ cùng Kibo vào kẻ địch mạnh có Thanh Sức Bền, có thể bào mòn đáng kể Thanh Sức Bền của chúng."
   },
   {
     "cn": "奇波对决训练",
@@ -402287,7 +402282,7 @@
   {
     "cn": "您当前没有支线任务",
     "jp": "現在、サブストーリークエストはありません。",
-    "vi": "Hiện không có nhiệm vụ cốt truyện phụ nào."
+    "vi": "Hiện không có nhiệm vụ phụ nào."
   },
   {
     "cn": "当前状态无法切换",
@@ -404252,7 +404247,7 @@
   {
     "cn": "每日4:00自动补充",
     "jp": "毎日4:00に自動で補充されます。",
-    "vi": "Tự động bổ sung vào 4:00 hàng ngày."
+    "vi": "Tự động bổ sung vào 4:00 hằng ngày."
   },
   {
     "cn": "{0}s内收集所有光球",
@@ -404717,7 +404712,7 @@
   {
     "cn": "日活跃度",
     "jp": "デイリー",
-    "vi": "Hàng ngày"
+    "vi": "Hằng ngày"
   },
   {
     "cn": "领取结算",
@@ -406532,7 +406527,7 @@
   {
     "cn": "完成主线任务【{0}】后解锁",
     "jp": "メインストーリークエスト【{0}】クリアで解放されます。",
-    "vi": "Mở khóa sau khi hoàn thành nhiệm vụ cốt truyện chính [{0}]."
+    "vi": "Mở khóa sau khi hoàn thành nhiệm vụ chính tuyến \"{0}\"."
   },
   {
     "cn": "专心完成事件，稍后再前往其他地方吧",
@@ -406777,12 +406772,12 @@
   {
     "cn": "",
     "jp": "ボスキボは1日の挑戦回数に上限があります。（毎日05:00リセット）",
-    "vi": "Boss Kibo có giới hạn số lần khiêu chiến mỗi ngày. (Đặt lại vào 05:00 hàng ngày)"
+    "vi": "Boss Kibo có giới hạn số lần khiêu chiến mỗi ngày. (Đặt lại vào 05:00 hằng ngày)"
   },
   {
     "cn": "头目类奇波每日有挑战次数上限，次日凌晨 04:00 刷新剩余次数",
     "jp": "",
-    "vi": "Boss Kibo có giới hạn số lần khiêu chiến mỗi ngày. (Đặt lại vào 04:00 hàng ngày)"
+    "vi": "Boss Kibo có giới hạn số lần khiêu chiến mỗi ngày. (Đặt lại vào 04:00 hằng ngày)"
   },
   {
     "cn": "达到添加道具的数量上限",
@@ -406832,7 +406827,7 @@
   {
     "cn": "主支线任务",
     "jp": "メイン／サブストーリークエスト",
-    "vi": "Nhiệm vụ cốt truyện chính/phụ"
+    "vi": "Nhiệm Vụ Chính Tuyến / Phụ"
   },
   {
     "cn": "活动未完成",
@@ -407587,7 +407582,7 @@
   {
     "cn": "您当前没有主线任务",
     "jp": "現在、メインストーリークエストはありません。",
-    "vi": "Hiện không có nhiệm vụ cốt truyện chính."
+    "vi": "Hiện không có nhiệm vụ chính tuyến."
   },
   {
     "cn": "是否确认选择灵子：<color=#EF903D>{0}</color>？",
@@ -410592,7 +410587,7 @@
   {
     "cn": "每日",
     "jp": "デイリー",
-    "vi": "Hàng ngày"
+    "vi": "Hằng ngày"
   },
   {
     "cn": "再次切换角色，施放留场型星携技 {0}/{1}",
@@ -412817,7 +412812,7 @@
   {
     "cn": "每日{0}—— {1}开放",
     "jp": "毎日{0}――{1}に解放",
-    "vi": "Mở hàng ngày từ {0} - {1}"
+    "vi": "Mở hằng ngày từ {0} - {1}"
   },
   {
     "cn": "当前关卡建议 LV.{0}",
@@ -414222,7 +414217,7 @@
   {
     "cn": "{0}的星结成功率提升",
     "jp": "{0}の星絆成功率上昇",
-    "vi": "Tăng tỷ lệ thành công Tinh Duyên của {0}"
+    "vi": "Tăng tỷ lệ thành công Tinh Thệ của {0}"
   },
   {
     "cn": "是否放弃当前修习进度，重新开始{0}？",
@@ -414277,7 +414272,7 @@
   {
     "cn": "角色正处于主线任务进程中，完成对应任务以继续",
     "jp": "このキャラクターはメインストーリーのクエスト進行中です。クエストを完了してください。",
-    "vi": "Nhân vật này đang thực hiện nhiệm vụ cốt truyện chính. Vui lòng hoàn thành nhiệm vụ."
+    "vi": "Nhân vật này đang thực hiện nhiệm vụ chính tuyến. Vui lòng hoàn thành nhiệm vụ."
   },
   {
     "cn": "全部忽略",
@@ -421537,7 +421532,7 @@
   {
     "cn": "夜冥菇？？",
     "jp": "ノワルタケ？？",
-    "vi": "Nấm Hắc Dạtake??"
+    "vi": "Nấm Hắc Dạ??"
   },
   {
     "cn": "准备阶段 {0} 秒",
