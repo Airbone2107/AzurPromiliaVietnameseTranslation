@@ -403580,6 +403580,11 @@
     "vi": "Đang kiểm duyệt"
   },
   {
+    "cn": "",
+    "jp": "1月5日に、バージョン1.1へのアップデートを実施いたします。\n\nゲームデータの最適化に伴い、既存のデータの多くを上書きする必要があるため、\nダウンロード容量が大きくなります。\n\n事前ダウンロードは任意です。事前ダウンロード後も引き続きゲームをお楽しみいただけるよう、\n現行バージョンのデータの一部を一時的に保持いたします。\nそのため、事前ダウンロードを行うとストレージ使用量が一時的に大きく増加しますが、\n【アップデート完了後は、不要なデータが削除され、ストレージ使用量が大幅に削減されます】。\n\nダウンロード容量：{0}",
+    "vi": "Vào ngày 5 tháng 1, chúng tôi sẽ tiến hành cập nhật lên phiên bản 1.1.\n\nDo quá trình tối ưu hóa dữ liệu trò chơi cần ghi đè phần lớn dữ liệu hiện có,\ndung lượng tải xuống sẽ khá lớn.\n\nViệc tải trước là tùy chọn. Để bạn có thể tiếp tục trải nghiệm trò chơi sau khi tải trước,\nmột phần dữ liệu của phiên bản hiện tại sẽ được giữ lại tạm thời.\nDo đó, khi thực hiện tải trước, dung lượng lưu trữ sử dụng sẽ tạm thời tăng mạnh, nhưng\n【sau khi hoàn tất cập nhật, dữ liệu không cần thiết sẽ bị xóa và dung lượng lưu trữ sử dụng sẽ giảm đáng kể】.\n\nDung lượng tải xuống: {0}"
+  },
+  {
     "cn": "1月5日将会进行版本更新。\n更新后，可领取包含【自选五星】在内的海量好礼。\n\n本次更新，优化了性能资源与系统操作，整体体验会更加流畅，空间占用将【小于】旧包体，但会有较多旧资源需要覆盖更新。\n您可自行选择是否进行预下载。为保障您正常游玩，将暂时保留部分旧资源，并在1.1版本【更新后删除】这部分资源。\n\n下载资源大小：{0}",
     "jp": "",
     "vi": "Ngày 5 tháng 1 sẽ tiến hành cập nhật phiên bản.\nSau khi cập nhật, bạn có thể nhận vô số phần quà hấp dẫn, bao gồm 【5 sao tự chọn】.\n\nBản cập nhật lần này đã tối ưu hóa tài nguyên hiệu năng và thao tác hệ thống, giúp trải nghiệm tổng thể mượt mà hơn, dung lượng chiếm dụng sẽ 【nhỏ hơn】 gói cài đặt cũ, nhưng sẽ có khá nhiều tài nguyên cũ cần cập nhật ghi đè.\nBạn có thể tự chọn có tải trước hay không. Để đảm bảo bạn chơi game bình thường, một phần tài nguyên cũ sẽ được tạm giữ lại và 【xóa sau khi cập nhật】 phiên bản 1.1.\n\nDung lượng tài nguyên tải xuống: {0}"
@@ -412733,6 +412738,11 @@
     "cn": "拥有奇缘",
     "jp": "縁を所持",
     "vi": "Sở hữu Duyên"
+  },
+  {
+    "cn": "",
+    "jp": "事前ダウンロードに関して",
+    "vi": "Về việc tải trước"
   },
   {
     "cn": "预下载新版本",
